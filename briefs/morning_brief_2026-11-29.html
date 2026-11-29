@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尺度感知、合規邊界與分散式信任：在技術膨脹時代重尋設計與治理的真實根基 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-11-29</div>
+    <div class="headline">尺度感知、合規邊界與分散式信任：在技術膨脹時代重尋設計與治理的真實根基</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Technology is society made durable.</div>
+      <div class="quote-text-zh lang-zh-only">技術，正是讓社會關係得以凝固持久的載體。</div>
+      <div class="quote-author">— Bruno Latour, French Sociologist and Philosopher</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">歐盟 AI 法案過渡期倒數截止，宣告演算法黑盒子合規已無退路。</li>
+        <li class="flash-item">唐鳳直指生物辨識擋不住深偽，治理核心應轉向分散式網絡信任。</li>
+        <li class="flash-item">從建築縮尺到自然疊石，當代設計正以有機感反抗網格標準化。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/11/732922.html" target="_blank" rel="noopener">從建築縮尺玩轉感知：中山英之研究室以尺度重構空間與物件的想像邊界</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">建築という尺度で世界を想像する 中山英之研究室「縮尺彫刻・縮尺絵画」展</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/9a2fbc2778ccf75690fdbc3eb863a728.jpg" alt="建築という尺度で世界を想像する 中山英之研究室「縮尺彫刻・縮尺絵画」展" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">建築師最擅長的事情，從來不是單純堆砌混凝土，而是拿捏「尺度與人之間的相對張力」。中山英之團隊把建築製圖中的比例概念套進純藝術雕塑與繪畫，徹底拆除了實用模型與獨立藝術品之間的邊界。這件事之所以迷人，在於它提醒創作者：在空間體驗日益扁平的螢幕時代，重新調度物體的尺寸與視線距離，就能直接顛覆觀者的感知座標，把日常視角昇華為純粹的空間想像。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">The exhibition by Hideyuki Nakayama&#x27;s lab explores how architectural scale reshapes human perception across sculpture and painting. By transforming spatial models into autonomous artworks, the project bridges architectural thinking and fine art, prompting visitors to reconsider their physical and imaginative relationship with everyday space. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/11/732513.html" target="_blank" rel="noopener">旭川家具設計大賽回歸「起源」：在永續浪潮下用木質工藝探尋造物初心</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">「IFDA2027 国際家具デザインコンペティション旭川」作品募集中。テーマは「Origin」、応募締切は2026年12月11日</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/phUEQ5_W.jpg" alt="「IFDA2027 国際家具デザインコンペティション旭川」作品募集中。テーマは「Origin」、応募締切は2026年12月11日" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">三年一度的旭川家具大賞將主題定為「Origin」，在 AI 迅速生成造型與石化塑料充斥的今天，顯得格外有份量。這不只是一場材料工藝的較量，更是一次對造物哲學的集體反思：當碳足跡與循環經濟成為顯學，家具設計不再只是追求吸睛的輪廓，而是回歸木材生長週期的永續本質。能在時間沉澱下越用越有韻味、甚至能回歸大地的設計，才是未來生活空間的真正奢華。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">The 13th International Furniture Design Competition Asahikawa (IFDA 2027) calls for wood-based furniture under the theme &#x27;Origin.&#x27; Emphasizing wood as a primary material, the competition challenges global creators to reflect on craft fundamentals and circular sustainability, proving that timeless material integrity matters more than transient formal trends. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/pentagrams-50-year-book-design-rices-breaking-through/" target="_blank" rel="noopener">把校園雕塑摺成紙上紀念碑：五角設計為萊斯大學打造立體感歷史專書</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Pentagram’s 50-Year Book Design for Rice’s Breaking Through</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_breaking-through-pentagram.jpg" alt="Pentagram’s 50-Year Book Design for Rice’s Breaking Through" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">紀念專書最怕落入年表與老照片堆疊的檔案泥淖，但五角設計直接從萊斯大學校園裡的標誌性雕塑汲取靈感，把實體金屬的銳角與光影折射，轉化為封面燙箔與章節隔頁的立體幾何。這展現了紙本書在數位浪潮下的不可替代性：書籍不只是裝載文字的容器，它本身就是一座可以拿在手上觸摸、感受重量的微縮紀念碑，為五十年的校園集體記憶建立了極具儀式感的身分認同。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Pentagram&#x27;s design for Rice University&#x27;s 50-year retrospective book, Breaking Through, translates campus sculpture geometry into foil cover typography and decade dividers. The project demonstrates how physical publication design can capture architectural identity, turning archival institutional history into a tactile, monumental narrative experience. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/firaxis-games-brand-identity-inside-pentagrams-new-system/" target="_blank" rel="noopener">文明帝國背後的策略之火：五角設計用「火花與動態字型」點燃遊戲新靈魂</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Firaxis Games Brand Identity: Inside Pentagram&#x27;s New System</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_72.jpg" alt="Firaxis Games Brand Identity: Inside Pentagram&#x27;s New System" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">製作《文明帝國》系列的老牌遊戲公司 Firaxis 迎來品牌重塑，五角設計沒有走一般遊戲業慣用的霓虹電競感，而是以極簡的「四角火花」與如同火焰雕刻的可變字型為核心。這個視覺系統的高明之處，在於它精準捕捉了回合制策略遊戲「點燃思考火花」的智力快感。在 IP 橫跨主機、手遊與周邊的時代，動態且高識別度的字體系統，正是品牌維繫社群記憶最強韌的錨點。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Pentagram rebranded legendary game studio Firaxis with a four-pointed spark symbol and custom variable typography inspired by flame carving. Moving beyond typical gaming visual clichés, this modular identity system captures the intellectual spark of turn-based strategy games while providing dynamic flexibility across modern digital interfaces. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/lonalih-cairn-stacked-web-design-maximilian-kiepe/" target="_blank" rel="noopener">反抗無聊方塊網格：用數位疊石與失真字體打造詩意自然的沉浸式網頁</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Lonalih: Cairn-Stacked Web Design by Maximilian Kiepe</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_lonalih-hover-states.jpg" alt="Lonalih: Cairn-Stacked Web Design by Maximilian Kiepe" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">打開現在的多數網站，幾乎都長成了無聊的響應式方塊卡片。設計師 Maximilian Kiepe 為音樂人打造的個人網站，大膽借鑑了荒野中指引方向的「登山疊石」意象，把巡演日程與連結變成層層堆疊的岩石。透過 SVG 濾鏡帶來的手工微失真與深邃色調，網頁瞬間跳脫了死板的資訊看板定位，證明在演算法主導的規格化世界裡，帶有一點不對稱與自然手感的數位體驗，反而最能擊中人心。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Designer Maximilian Kiepe crafted an organic web presence for musician Lonalih, stacking links and tour dates like balance stones against painted backgrounds using subtle SVG distortion. This aesthetic rebellion against rigid web grids proves that human tactile gestures and poetic spatial layouts can revive personality in digital interaction design. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pT1hsUE1NU3BITk8xRy1DdTViZm43VmlzZWVHYlVQT1FZUDBYOXppd3FTQWVkaHdtYjFheUtUSFNtNTNycUxyRmtIT0J2Ul94V0UyajVyMlRZRi1pbjNEcktvcnVRUQ?oc=5" target="_blank" rel="noopener">餐桌透明化成日常：桃園以數據溯源與星等機制重塑市民信任的食安防線</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">從食材溯源到食安星級 桃園以數位治理打造透明食安新模式 - 食力 foodNEXT</div>
+            <div class="item-sentence lang-zh-only">過去的食安監管往往停留在「出事才開罰」的被動巡檢，桃園這套模式的突破在於把後台生硬的供應鏈數據，轉化為一般市民用手機就能看懂的星級評等與透明地圖。數位治理最難的不是寫程式，而是建立市場誘因：當透明度成為消費者的選擇依據，餐飲業者自然會主動優化源頭採購。用資訊公開賦權公民，比起單純派稽查員跑斷腿，能更根本地建立城市安全網絡。 <span class="src">— 食力 foodNEXT</span></div>
+            <div class="item-sentence-en lang-en-only">Taoyuan City utilizes digital tracking and restaurant star-rating systems to establish transparent food safety governance. By converting complex agricultural supply chain data into accessible consumer metrics, this initiative shifts regulatory oversight from punitive inspection to market-driven compliance, effectively strengthening civic trust in public health infrastructure. <span class="src">— 食力 foodNEXT</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNVNkSE8tXzJ0Y2FBcnBxSkU3aXNzaDZ4UHctVmdSdmVidUZPSGhKbFdUMG1WMDBlcVBwVkZ4UjRSS1ZmWjlXbHFodXpUY1hlSy05cVRIM1poWk1QY1liYmhib0xUaWhyMVNIblpXRmh4ZGJNRTBOZ25HbmhiWDg?oc=5" target="_blank" rel="noopener">生成式 AI 狂歡期落幕：歐盟法案倒數計時逼迫科技巨頭交出合規底牌</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">EU AI Act: 2 December deadline for older generative systems - CEO Magazyn</div>
+            <div class="item-sentence lang-zh-only">歐盟《人工智慧法案》針對舊有生成式 AI 系統的過渡豁免期即將在 12 月初畫下句點，這意味著矽谷習慣的「先上車後補票」打法在歐洲徹底碰壁。從訓練數據版權披露到演算法偏見審查，規範落地將引發全球科技巨頭的合規大洗牌。這對所有產品設計者釋放出強烈訊號：倫理與透明度再也不是產品上線後的公關點綴，而是系統架構必須在第一天就納入考量的硬性生存條件。 <span class="src">— CEO Magazyn</span></div>
+            <div class="item-sentence-en lang-en-only">The European Union&#x27;s AI Act imposes a critical compliance deadline on December 2 for legacy generative AI models. As the regulatory grace period ends, tech providers face strict transparency and copyright disclosure mandates, signaling a decisive shift from unconstrained model experimentation to mandatory accountability in global algorithmic governance. <span class="src">— CEO Magazyn</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxONUFvWDR1UWs3dVhyaTBiREVScTVxQnBaMWpPYS1XU2Q3YmRYX3c0dVplemhZVzBHYUxkbG1hOGZ0M1Rnb18zMTlWdXg1aWZjdHRONVBtUmxjZkxTWVdlRFphWVlScnQtNVZzdWotTkJFOHhoSWY3SXA0SWtHelIya2FHWU85cWNuX1U4dktlQTRmdUZEZkY1S24zZ3FLVDdFOEVjc3ctRlVLWEU4UThBU3FfTmZjN2hJMWkwQQ?oc=5" target="_blank" rel="noopener">非西方世界的數位自主權：納米比亞以國家策略搶先建立 AI 治理邊界</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Namibia: Outlines AI Governance Framework in Digital Strategy - Wansom AI</div>
+            <div class="item-sentence lang-zh-only">當大眾把 AI 治理的焦點全放在美、中、歐三大巨頭時，納米比亞主動將人工智慧規範納入國家數位戰略，體現了新興市場對「演算法殖民主義」的清醒警惕。非洲國家不再只是被動接收外部科技技術的試驗田，而是積極透過在地治理框架，保護本土數據主權與勞動市場。這項政策告訴世界：只有扎根於在地文化與社會脈絡的規則，才能防止科技紅利演變成更嚴重的數位剝削。 <span class="src">— Wansom AI</span></div>
+            <div class="item-sentence-en lang-en-only">Namibia has integrated an AI governance framework into its national digital strategy, marking a proactive move toward technological sovereignty in the Global South. By addressing data rights, ethical deployment, and workforce resilience, the initiative demonstrates how developing nations can avoid algorithmic dependency and establish locally relevant tech policies. <span class="src">— Wansom AI</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/public-safety/ai-powered-disaster-response-tech-expands-to-users-in-14-states" target="_blank" rel="noopener">無人機空拍加 AI 幾分鐘算完災損：公部門救災系統邁入精準救援新常態</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">AI-Powered Disaster Response Tech Expands to Users in 14 States</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/d1a153c/2147483647/strip/true/crop/1205x586+0+100/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2F5f%2F2e%2F050a4955467e89da94958ceab40f%2Fmexico-beach-hurricane-damage-drone-photo.jpg" alt="AI-Powered Disaster Response Tech Expands to Users in 14 States" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">大型颶風或洪水退去後的黃金救援期，過去全靠第一線人員冒險逐街勘查，效率極低。這款在美國 14 個州擴大應用的 AI 災損評估系統，利用無人機航拍影像結合電腦視覺，短短幾小時就能自動繪製出精準的受損熱點圖。這項技術之所以值得肯定，在於它摒棄了花俏的生成式概念，務實地將自動化工具嵌進最需要爭分奪秒的救災流程中，真正替公部門解決了生死交關的人力瓶頸。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">An AI-driven disaster response platform analyzing drone imagery has expanded across 63 agencies in 14 US states following recent hurricanes. By converting aerial reconnaissance into instant damage maps, the tool exemplifies how pragmatic automated computer vision can save emergency responders critical hours during humanitarian relief efforts. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2xiS1hlTk5RQk1fLXBUQWVjSXM3eDYwWjFvSExQRDVsU0JfWmRuUnJSTnJqMWFnVTFITDlpRWZWbXJUY01rLW9qcVNzLVhhdHhyQVpJbzl3RFprNENIV01nYl82S1J2Z0ppbmF0bVlJNGs3WmNzN2lfZ2JPUjJfUEpmbm5sWGNXaV9pNw?oc=5" target="_blank" rel="noopener">生物辨識治不了深偽假帳號：唐鳳指出的去中心化信任與數位治理新思維</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">唐鳳：生物辨識難以杜絕假帳號，以台灣為例提出數位治理三大啟示 - 加密城市CryptoCity</div>
+            <div class="item-sentence lang-zh-only">面對詐騙假帳號橫行，很多人第一反應是要求全面「人臉辨識或實名制」，但唐鳳精準指出了致命漏洞：在生成式 Deepfake 技術下，生物特徵一旦遭駭便永遠無法重置，甚至會反噬防禦系統。真正的解方不是打造更大的老大哥資料庫，而是透過多重分散式的社交信任憑證來確認真人身分。治理的核心邏輯必須從單點監控轉向分散式網絡，才能在假訊息泥淖中守護真正的民主韌性。 <span class="src">— 加密城市CryptoCity</span></div>
+            <div class="item-sentence-en lang-en-only">Former Digital Minister Audrey Tang warns that biometric authentication alone cannot curb synthetic identities and deepfakes, advocating for decentralized proof-of-personhood models. Drawing from Taiwan&#x27;s digital democracy practices, Tang argues that resilient governance relies on multifaceted social trust networks rather than vulnerable, centralized identity surveillance. <span class="src">— 加密城市CryptoCity</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-11-29 08:04:09 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,3492 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T00:04:09.406661+00:00",
+  "model_used": "Gemini 3.8 Flash",
+  "total_raw_articles": 348,
+  "total_verified": 310,
+  "total_failed": 38,
+  "selected_design": 5,
+  "selected_gov": 5,
+  "articles": [
+    {
+      "title": "What working with AI is doing to us",
+      "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-28T11:48:55+00:00"
+    },
+    {
+      "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-28T10:08:00+00:00"
+    },
+    {
+      "title": "The day after a holiday Japan doesn’t have",
+      "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-28T10:06:49+00:00"
+    },
+    {
+      "title": "The end of the interface is the beginning of design",
+      "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-28T10:05:49+00:00"
+    },
+    {
+      "title": "How I use AI as a solo designer",
+      "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-27T11:22:26+00:00"
+    },
+    {
+      "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
+      "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-26T12:18:31+00:00"
+    },
+    {
+      "title": "Things you’re not supposed to say on LinkedIn",
+      "url": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T22:34:52+00:00"
+    },
+    {
+      "title": "Future-proofing is dead and AI killed it",
+      "url": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T22:34:12+00:00"
+    },
+    {
+      "title": "Futures thinking as an everyday design practice",
+      "url": "https://uxdesign.cc/futures-thinking-as-an-everyday-design-practice-465146ee6db8?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-24T22:16:19+00:00"
+    },
+    {
+      "title": "Four hidden dimensions of effective teams",
+      "url": "https://uxdesign.cc/four-hidden-dimensions-of-effective-teams-be268c61cf44?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-24T22:15:00+00:00"
+    },
+    {
+      "title": "‘Pay attention and stay curious’: Réka Matyas on her charming little worlds filled with spotty dogs and polka-dog cats",
+      "url": "https://www.creativeboom.com/inspiration/pay-attention-and-stay-curious-reka-matyas-on-her-charming-little-worlds-filled-with-spotty-dogs-and-polka-dog-cats/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T09:15:00+00:00"
+    },
+    {
+      "title": "Pattern Coffee is what happens when a Belfast branding studio becomes its own client",
+      "url": "https://www.creativeboom.com/insight/pattern-coffee-is-what-happens-when-a-belfast-branding-studio-becomes-its-own-client/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T09:00:00+00:00"
+    },
+    {
+      "title": "Why Victorious Festival stopped selling its headliners and started selling Portsmouth",
+      "url": "https://www.creativeboom.com/news/why-victorious-festival-stopped-selling-its-headliners-and-started-selling-portsmouth/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T08:00:00+00:00"
+    },
+    {
+      "title": "Freytag Anderson serves up branding with bounce for a Scottish padel startup",
+      "url": "https://www.creativeboom.com/news/freytag-anderson-serves-up-a-brand-with-bounce-for-a-padel-startup/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T06:45:00+00:00"
+    },
+    {
+      "title": "Birds, browser windows and broken connections: inside Gigi Borgese’s drawings",
+      "url": "https://www.creativeboom.com/inspiration/birds-browser-windows-and-broken-connections-inside-gigi-borgeses-drawings/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "Why Camille Walala is transforming a metro station with 30,000 hand-made tiles inspired by basketball",
+      "url": "https://www.creativeboom.com/news/camille-walala-is-covering-a-lyon-metro-station-in-30000-hand-made-tiles/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T07:15:00+00:00"
+    },
+    {
+      "title": "Carling’s new identity is a badge of belonging inspired by its football ties",
+      "url": "https://www.creativeboom.com/news/carlings-new-identity-is-a-badge-of-belonging-inspired-by-football-clubs/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T07:00:00+00:00"
+    },
+    {
+      "title": "Show, don’t tell: Father explains what it does, with a film that lets the coastline do the talking",
+      "url": "https://www.creativeboom.com/inspiration/show-dont-tell-father-explains-what-it-does-with-a-film-that-lets-the-dungeness-coastline-do-the-talking/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T06:45:00+00:00"
+    },
+    {
+      "title": "Visa has a new look by Base Design. So what’s actually changed?",
+      "url": "https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T09:00:00+00:00"
+    },
+    {
+      "title": "Booms & Shakes: who’s moved where in November, from Neville Brody to Uber’s creative leader",
+      "url": "https://www.creativeboom.com/news/booms-shakes-novembers-biggest-creative-industry-moves-from-neville-brody-to-apples-agency/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T07:00:00+00:00"
+    },
+    {
+      "title": "Yungbld gives startup haircare brand Vollie a look that’s premium, but never precious",
+      "url": "https://www.creativeboom.com/news/yungbld-gives-haircare-brand-vollie-a-look-thats-premium-but-never-precious/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T06:45:00+00:00"
+    },
+    {
+      "title": "Atmospheric computer game invites you to unwind in the world of Brutalist architecture",
+      "url": "https://www.creativeboom.com/inspiration/atmospheric-computer-game-invites-you-to-unwind-in-the-world-of-brutalist-architecture/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T06:30:00+00:00"
+    },
+    {
+      "title": "What’s the answer to a sea of lookalike AI brands? A fossilised typewriter, a flight delay and hand-drawn cave art",
+      "url": "https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T06:15:00+00:00"
+    },
+    {
+      "title": "This year’s holiday ads have one thing in common, and it’s good news for creatives",
+      "url": "https://www.creativeboom.com/insight/this-years-holiday-ads-have-one-thing-in-common-and-its-good-news-for-creatives/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T09:00:00+00:00"
+    },
+    {
+      "title": "Luke McConkey on spreading a pandemic of joy and working with Uniqlo",
+      "url": "https://www.creativeboom.com/insight/luke-mcconkey-on-spreading-a-pandemic-of-joy-and-working-with-uniqlo/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T07:15:00+00:00"
+    },
+    {
+      "title": "Why are football clubs launching Christmas campaigns (and do John Lewis and M&S have anything to worry about?)",
+      "url": "https://www.creativeboom.com/insight/why-are-football-clubs-launching-christmas-campaigns-and-do-john-lewis-and-ms-have-anything-to-worry-about/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T07:00:00+00:00"
+    },
+    {
+      "title": "Maria Francesca Melis on embracing imperfection and the secret of successful brand collaborations",
+      "url": "https://www.creativeboom.com/inspiration/maria-francesca-melis-on-embracing-imperfection-and-the-secret-of-successful-brand-collaborations/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T06:15:00+00:00"
+    },
+    {
+      "title": "Pentagram’s 50-Year Book Design for Rice’s Breaking Through",
+      "url": "https://abduzeedo.com/pentagrams-50-year-book-design-rices-breaking-through/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T22:05:46+00:00"
+    },
+    {
+      "title": "Firaxis Games Brand Identity: Inside Pentagram's New System",
+      "url": "https://abduzeedo.com/firaxis-games-brand-identity-inside-pentagrams-new-system/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T20:25:42+00:00"
+    },
+    {
+      "title": "Lonalih: Cairn-Stacked Web Design by Maximilian Kiepe",
+      "url": "https://abduzeedo.com/lonalih-cairn-stacked-web-design-maximilian-kiepe/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T19:05:26+00:00"
+    },
+    {
+      "title": "Inside the Craft of the Finer Sounds Brand Identity by Gretel",
+      "url": "https://abduzeedo.com/inside-craft-finer-sounds-brand-identity-gretel/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T16:11:52+00:00"
+    },
+    {
+      "title": "Typography: 18 Years Inside The Latinotype Archive",
+      "url": "https://abduzeedo.com/typography-18-years-inside-latinotype-archive/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T14:03:54+00:00"
+    },
+    {
+      "title": "OMSE’s Ibiza Residency Brand Identity for Estrid’s Realm",
+      "url": "https://abduzeedo.com/omses-ibiza-residency-brand-identity-estrids-realm/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T04:04:38+00:00"
+    },
+    {
+      "title": "Ragged Edge Unveils the Tilt Brand Identity",
+      "url": "https://abduzeedo.com/ragged-edge-unveils-tilt-brand-identity/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T00:26:26+00:00"
+    },
+    {
+      "title": "Vivid Cereal: Nika Belskaya’s Graphic Design Multiverse",
+      "url": "https://abduzeedo.com/vivid-cereal-nika-belskayas-graphic-design-multiverse/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T22:03:56+00:00"
+    },
+    {
+      "title": "Sonny's Corner Brand Identity Is a Masterclass in Branding",
+      "url": "https://abduzeedo.com/sonnys-corner-brand-identity-masterclass-branding/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T20:17:09+00:00"
+    },
+    {
+      "title": "Inside the Büro’s Member-First Branding for NeueHaus",
+      "url": "https://abduzeedo.com/inside-buros-member-first-branding-neuehaus/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T19:04:58+00:00"
+    },
+    {
+      "title": "Hoai Nhan’s Brand Identity for MakeYourAsia",
+      "url": "https://abduzeedo.com/hoai-nhans-brand-identity-makeyourasia/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T17:50:54+00:00"
+    },
+    {
+      "title": "How Wolff Olins Reimagined the Decathlon Brand Identity",
+      "url": "https://abduzeedo.com/how-wolff-olins-reimagined-decathlon-brand-identity/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T16:18:39+00:00"
+    },
+    {
+      "title": "Editorial Design: Callum Abbott’s Zero-Budget Print Craft",
+      "url": "https://abduzeedo.com/editorial-design-callum-abbotts-zero-budget-print-craft/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T14:05:39+00:00"
+    },
+    {
+      "title": "The Hybrid Node-and-Text Web Design of Andrew Trousdale",
+      "url": "https://abduzeedo.com/hybrid-node-and-text-web-design-andrew-trousdale/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T04:05:11+00:00"
+    },
+    {
+      "title": "Branding: Biotic Brand Identity by Mucho",
+      "url": "https://abduzeedo.com/branding-biotic-brand-identity-mucho/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T00:27:07+00:00"
+    },
+    {
+      "title": "Inside Graphasel’s Packaging Design for Don Cherry Vermut",
+      "url": "https://abduzeedo.com/inside-graphasels-packaging-design-don-cherry-vermut/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T22:03:37+00:00"
+    },
+    {
+      "title": "Roboto Studio Unveils the Flowhub Brand Identity",
+      "url": "https://abduzeedo.com/roboto-studio-unveils-flowhub-brand-identity/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T20:10:51+00:00"
+    },
+    {
+      "title": "Branding: Modular Science for Parker Institute by Pentagram",
+      "url": "https://abduzeedo.com/branding-modular-science-parker-institute-pentagram/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T19:03:51+00:00"
+    },
+    {
+      "title": "De-extinction Brand Identity: Inside Koto's New Packaging",
+      "url": "https://abduzeedo.com/de-extinction-brand-identity-inside-kotos-new-packaging/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T16:19:14+00:00"
+    },
+    {
+      "title": "F37 Holborn: 1970s Signage Typography by F37 Foundry & Nomad",
+      "url": "https://abduzeedo.com/f37-holborn-1970s-signage-typography-f37-foundry-nomad/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T14:10:34+00:00"
+    },
+    {
+      "title": "BonTemps’s Book Design Sequences Cooking Notes Vol. II",
+      "url": "https://abduzeedo.com/bontempss-book-design-sequences-cooking-notes-vol-ii/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T04:04:05+00:00"
+    },
+    {
+      "title": "JKR Unveils KFC Bucketverse Branding",
+      "url": "https://abduzeedo.com/jkr-unveils-kfc-bucketverse-branding/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T00:10:03+00:00"
+    },
+    {
+      "title": "Branding: Sainsbury Museum and Art Centre by North Design",
+      "url": "https://abduzeedo.com/branding-sainsbury-museum-and-art-centre-north-design/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T22:06:30+00:00"
+    },
+    {
+      "title": "How DixonBaxi Reimagined the EA SPORTS FC 27 Brand Identity",
+      "url": "https://abduzeedo.com/how-dixonbaxi-reimagined-ea-sports-fc-27-brand-identity/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T20:12:44+00:00"
+    },
+    {
+      "title": "Inside Alphamark’s Split-Screen Web Design for Studio Plato",
+      "url": "https://abduzeedo.com/inside-alphamarks-split-screen-web-design-studio-plato/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T19:10:22+00:00"
+    },
+    {
+      "title": "PixelLoupe: An Open-Source Raw Photo Editor for Mac",
+      "url": "https://abduzeedo.com/pixelloupe-open-source-raw-photo-editor-mac/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T17:52:40+00:00"
+    },
+    {
+      "title": "Branding: The Whisky Exchange Brand Identity by Otherway",
+      "url": "https://abduzeedo.com/branding-whisky-exchange-brand-identity-otherway/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T16:19:12+00:00"
+    },
+    {
+      "title": "Edge Node 01 V2: Modular Cloud Industrial Design by BLOND",
+      "url": "https://abduzeedo.com/edge-node-01-v2-modular-cloud-industrial-design-blond/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T14:07:36+00:00"
+    },
+    {
+      "title": "Fix Studio’s Visual Identity for Puerto Rico’s IOC Archive",
+      "url": "https://abduzeedo.com/fix-studios-visual-identity-puerto-ricos-ioc-archive/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T04:04:04+00:00"
+    },
+    {
+      "title": "Porto Rocha Unveils the Kunsthalle Basel identity",
+      "url": "https://abduzeedo.com/porto-rocha-unveils-kunsthalle-basel-identity/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T00:12:15+00:00"
+    },
+    {
+      "title": "Poster Design: Maison Saint-Gervais Seasons by Dual Room",
+      "url": "https://abduzeedo.com/poster-design-maison-saint-gervais-seasons-dual-room/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T22:04:47+00:00"
+    },
+    {
+      "title": "Book of Birkenstock: Inside Bureau Borsche's Editorial Design",
+      "url": "https://abduzeedo.com/book-birkenstock-inside-bureau-borsches-editorial-design/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T20:15:30+00:00"
+    },
+    {
+      "title": "New Orbit: Ultra-Low Satellite Brand Identity by Manual",
+      "url": "https://abduzeedo.com/new-orbit-ultra-low-satellite-brand-identity-manual/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T19:04:12+00:00"
+    },
+    {
+      "title": "Inside the Craft of Pooch & Mutt Packaging Design by Robot Food",
+      "url": "https://abduzeedo.com/inside-craft-pooch-mutt-packaging-design-robot-food/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T16:19:24+00:00"
+    },
+    {
+      "title": "Stockholm Design Lab’s 1998–2025 Monograph Book Design",
+      "url": "https://abduzeedo.com/stockholm-design-labs-1998-2025-monograph-book-design/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T14:07:25+00:00"
+    },
+    {
+      "title": "Web Design: Tiger Dingsun’s Kinetic Stack Portfolio",
+      "url": "https://abduzeedo.com/web-design-tiger-dingsuns-kinetic-stack-portfolio/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T04:05:31+00:00"
+    },
+    {
+      "title": "Cara de Vaca Brand Identity Is a Masterclass in Branding",
+      "url": "https://abduzeedo.com/cara-de-vaca-brand-identity-masterclass-branding/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T00:11:52+00:00"
+    },
+    {
+      "title": "STOW: Precision Coffee Packaging Design by .raw",
+      "url": "https://abduzeedo.com/stow-precision-coffee-packaging-design-raw/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T22:04:48+00:00"
+    },
+    {
+      "title": "Base Design Unveils The Huntington Brand Identity",
+      "url": "https://abduzeedo.com/base-design-unveils-huntington-brand-identity/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T20:15:51+00:00"
+    },
+    {
+      "title": "Typography: ABC Areal by Dinamo Reimagines Arial for Are.na",
+      "url": "https://abduzeedo.com/typography-abc-areal-dinamo-reimagines-arial-arena/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T19:04:44+00:00"
+    },
+    {
+      "title": "Branding: Tula Global Brand Identity by BUCK",
+      "url": "https://abduzeedo.com/branding-tula-global-brand-identity-buck/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T16:13:33+00:00"
+    },
+    {
+      "title": "Philharmonia: Orchestral Brand Identity by Pentagram",
+      "url": "https://abduzeedo.com/philharmonia-orchestral-brand-identity-pentagram/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T14:05:07+00:00"
+    },
+    {
+      "title": "Juana Brand Identity Is a Masterclass in Branding by Made Thought",
+      "url": "https://abduzeedo.com/juana-brand-identity-masterclass-branding-made-thought/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T00:17:49+00:00"
+    },
+    {
+      "title": "How SomeOne Reimagined the Co-op brand identity",
+      "url": "https://abduzeedo.com/how-someone-reimagined-co-op-brand-identity/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T20:17:28+00:00"
+    },
+    {
+      "title": "Johnson Banks Unveils the RIBA brand identity",
+      "url": "https://abduzeedo.com/johnson-banks-unveils-riba-brand-identity/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T16:16:10+00:00"
+    },
+    {
+      "title": "Best of the Week: Die Grotesk, B416, and Sonny's Corner",
+      "url": "https://abduzeedo.com/best-week-die-grotesk-b416-and-sonnys-corner/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T14:09:13+00:00"
+    },
+    {
+      "title": "Inside Pentagram’s Brand Identity for Poetry Foundation",
+      "url": "https://abduzeedo.com/inside-pentagrams-brand-identity-poetry-foundation/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T04:04:42+00:00"
+    },
+    {
+      "title": "Insomnia Cookies Rebrand Is a Masterclass in Branding by &Walsh",
+      "url": "https://abduzeedo.com/insomnia-cookies-rebrand-masterclass-branding-walsh/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T00:17:55+00:00"
+    },
+    {
+      "title": "Sliding Tiles, a Sticky Note in the Wind and a Clock Full of Shapes: Building Loopsii",
+      "url": "https://tympanus.net/codrops/2026/11/28/loopsii/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T07:12:30+00:00"
+    },
+    {
+      "title": "Build Like an Agency, Think as an Individual: Introducing Neue Academy",
+      "url": "https://tympanus.net/codrops/2026/11/27/neue-academy/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T14:16:17+00:00"
+    },
+    {
+      "title": "A Year, One Sphere, Many Shapes: Houmahani Kane’s Portfolio",
+      "url": "https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T15:00:56+00:00"
+    },
+    {
+      "title": "Brice Deguigne ’26: A Three.js and WebGPU 3D Portfolio Built Like a Simulation",
+      "url": "https://tympanus.net/codrops/2026/11/25/brice-deguigne-3d-portfolio/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T14:35:39+00:00"
+    },
+    {
+      "title": "From Three Directions to Shipped Code: Designing with Agents in Paper",
+      "url": "https://tympanus.net/codrops/2026/11/24/designing-agents-paper/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T14:13:22+00:00"
+    },
+    {
+      "title": "Black Friday 2026: 10 Deals for Web Designers and Front-End Developers",
+      "url": "https://tympanus.net/codrops/2026/11/23/black-friday-deals-web-designers-2026/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T10:35:20+00:00"
+    },
+    {
+      "title": "新収蔵ミニチュア展　名人小林礫斎を支えた二人の中田",
+      "url": "https://www.japandesign.ne.jp/event/kobayashirekisai-tabashio/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T00:00:09+00:00"
+    },
+    {
+      "title": "【求人情報】「デザインの力で情報格差をなくす」を掲げる株式会社トルクが、PM／ディレクターなど3職種を募集",
+      "url": "https://www.japandesign.ne.jp/news/2026/11/91123/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T00:00:01+00:00"
+    },
+    {
+      "title": "五十嵐威暢 ―― プロセスと展開",
+      "url": "https://www.japandesign.ne.jp/event/igarashitakenobu-tamabi/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T02:25:27+00:00"
+    },
+    {
+      "title": "木の生命、かたちへ",
+      "url": "https://www.japandesign.ne.jp/event/georgenakashima-dougukan/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T07:05:16+00:00"
+    },
+    {
+      "title": "大髙正人展―建築と都市のヒューマニズム―",
+      "url": "https://www.japandesign.ne.jp/event/otakamasato-chibamuse/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T04:30:23+00:00"
+    },
+    {
+      "title": "“凝った本づくり”の印刷・紙・製本加工を特集、書籍『デザインのひきだし58』が発売",
+      "url": "https://www.japandesign.ne.jp/news/2026/11/91170/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T03:00:07+00:00"
+    },
+    {
+      "title": "デザインは作ってからが9割。揚羽・湊剛宏さんに聞く、社員の行動を変えるブランディング",
+      "url": "https://www.japandesign.ne.jp/interview/visionary-leader-minato/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T00:00:01+00:00"
+    },
+    {
+      "title": "「ADFデザインアワード2027」が12月18日まで作品を募集中！受賞作品はミラノデザインウィークで展示",
+      "url": "https://www.japandesign.ne.jp/news/2026/11/91161/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T04:45:38+00:00"
+    },
+    {
+      "title": "第16回「TOKYO ART BOOK FAIR」",
+      "url": "https://www.japandesign.ne.jp/event/tokyoartbookfair2026-mot/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T04:25:31+00:00"
+    },
+    {
+      "title": "「JAGDA国際学生ポスターアワード2026」作品展が、国立新美術館で11月25日から開催",
+      "url": "https://www.japandesign.ne.jp/news/2026/11/91172/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T03:00:56+00:00"
+    },
+    {
+      "title": "建築という尺度で世界を想像する 中山英之研究室「縮尺彫刻・縮尺絵画」展",
+      "url": "https://www.axismag.jp/posts/2026/11/732922.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T05:13:56+00:00"
+    },
+    {
+      "title": "「IFDA2027 国際家具デザインコンペティション旭川」作品募集中。テーマは「Origin」、応募締切は2026年12月11日",
+      "url": "https://www.axismag.jp/posts/2026/11/732513.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T01:16:30+00:00"
+    },
+    {
+      "title": "ル・コルビュジエの「B面」をたどる企画展。クルマ・絵画・音楽・写真から創造と思考を読み解く",
+      "url": "https://www.axismag.jp/posts/2026/11/731529.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T01:12:09+00:00"
+    },
+    {
+      "title": "大阪歴史博物館の「千日前の興行師・奥田辨次郎」展 。見世物小屋や曲馬興行の資料から、明治の千日前のにぎわいをたどる。",
+      "url": "https://www.axismag.jp/posts/2026/11/727183.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T05:08:00+00:00"
+    },
+    {
+      "title": "静嘉堂文庫美術館「THE MASKS：仮面に魅せられた人々」展。人がつくった人の顔。その魔力に迫る。",
+      "url": "https://www.axismag.jp/posts/2026/11/728489.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T05:09:27+00:00"
+    },
+    {
+      "title": "手首への振動でスマートフォンから意識を戻す、 シルバーブレスレット「Arc」",
+      "url": "https://www.axismag.jp/posts/2026/11/730331.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T01:11:00+00:00"
+    },
+    {
+      "title": "雲端安全聯盟提出AI治理框架整合指引，強調模型安全測試與執行過程可追溯性 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VcDZlYnYtc0pYMW1ranlIa1VEWVNMU1p5TkoyUnNmTnRteWQtUmlyWGN4Y0xkaG5DX0hnX3kzdEIyLUhxNkN6ZE5qbnVTUQ?oc=5",
+      "source": "iThome",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-27T00:22:04+00:00"
+    },
+    {
+      "title": "北市率12家企業赴泰參展「智慧城市展」 估3天促成逾2515萬美元商機 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iZW12dlJPMnVHSTYtZV9GWVJnX0VXLUdadzRHVHpweGI3dlRyQUwtRVdhRHBqdzJadzFsRXNyaFhLempLQjVMT2Nxa0FWMUU?oc=5",
+      "source": "鉅亨網",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T11:20:38+00:00"
+    },
+    {
+      "title": "紙上談兵難擋機器速度 外媒剖析AI治理即時防護關鍵 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNaXFPcmluTW90T093ekwxY3pqM2hQbUF0VmloODZwN0pEaFVNeXdFM3RhaHNHNVliaUtWWnA0ZjVJNGt0aU54OEtWTkZPeUpQWEJhWUh5Y3JyVGVmV29KSXo5YzkyNWNnSkcyNzZBMFNVZmtBQXVuX1UzWEMwSlFLeDVRb0xEb2hJLWV3Nk9zSEhtWVlwaV8xbXBma0NnYlBoN3VvUEdNZ01COXF5OGdoeGVxTmJDS045LW9VU1A2NTQ0WXlnSG9KOC1hT2hIYmloM1FwbVEtdS05czJHd3AwbXZlQjVSd3BTMHNLY3JMVnZBaGN4ZUYxdW1mVmpUUnlYSm1JUV9DMUhHVlBub3BWVlhVUVBDU04zaXNUZlR0bjBITWxULWkyQ3Z0ZlZWY2xmOW5IcjhINFZwdUVZQkNfNFRvaDNuTEYxdzRLa2p6OWNoX3RiQjVNZVRkU3puMWNOZTZmR290SnZfLU9HSi1yRVpB?oc=5",
+      "source": "商傳媒",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T17:12:47+00:00"
+    },
+    {
+      "title": "市府新聞稿-接軌智慧城市！北市116年無人機寒假營隊程控、FPV、空拍開放報名 - 臺北市政府全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd2JJSl90SHdBT0ZVQ0RGOXFNX1BDQXFKY0lZWUpwaXhSRnotV2gxV181eXFlczJCb1FQMVZCbGxid2h6M0l3aHJaS3NNTklqaWQ1VmdzbDB0c1EyMDNXSGpkRm9KRFFYQ0xQSzJudHc2Q0c1Zk5PMDZKaVdjU3lpWlo5SFFha2F0Qy1SSGx3YzVOZXhwdGZsTWt1ODRXS0Fx?oc=5",
+      "source": "臺北市政府全球資訊網",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-23T02:45:24+00:00"
+    },
+    {
+      "title": "泰國從觀光轉型AI大國 台廠緊抓智慧城市商機 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelRqbnBDazE4SjZlLTZRVWFtQ0s1V3ZUeGk3T3BJSmJPUThRQ2lwTWV1bXJQWTFib3JpTk1DdlBQalpzZG9VSnhGeklPbHBpYmVaUWlIV1o3dlRqWTBVR0JBdXZhMFpCSUd3UmEtbzEtNWF0eW1wa0RtWmJVRlp4U1VIa0pqQWVwdDNfT2Nn?oc=5",
+      "source": "DIGITIMES",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T04:12:00+00:00"
+    },
+    {
+      "title": "智慧城市愈連網愈危險？林宜敬揭台灣正切斷「不必要連線」 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rRDRKeUlYRHI3Z2t0Z1FmWDVUck1pU1FXc19TOVdyLUtWMTB3bFdRWEJvUFVDOVloZ1k1dkRxQ3k0LXM1Y3NIb1huNVc3TzNlMkVFNnJzZlpHaEktcEc40gFkQVVfeXFMUEVXZjZqMUk0UmJ0Ump1Q1ZuZ0VpcHdPcGdqdFNnMjRuX1RCejRZbWxHNUNQOHV5dms5Qk9xT2lZSnRsZExLOF9lSExKT1lWODlsQ1BoelMzaEVLZ25QV0hCRHBobA?oc=5",
+      "source": "自由財經",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T09:09:37+00:00"
+    },
+    {
+      "title": "Alteryx 發表 VURA 架構 為企業工作流打造 AI 治理層 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWC1UUkpxbEc4SHJZcy1KZGNKYXN4NWRVN0hZNFFoOU1qNTZGZXNVNXJSUkhGNk1nQkpCOVV3Vno2dzVvTHg0T2luSXBJMGJoSDVpTkdpVFh6VGhzakZCeFQ1Y3Qxc0Nza0I4cFlHRVVWaFRHdWFLVnFWbHp5bDh0bUR3QUdXZDRZbnZZbmdYYUl2d3l0ZXlSNG5VUGs3Mi0yNGF4SHJ5ZmljQkRrV1pSRFo3X2tBc2ZqZjh5VkJRZHdtdWI2WG0yM2J4ZlJZcDFWRHIwaEgtWEloYUN4UWxGRmFXd0hGVXFGZVpuZlE0bjZFOGtwNVh2TURiUUdyaWc?oc=5",
+      "source": "Yahoo股市",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-24T08:46:07+00:00"
+    },
+    {
+      "title": "北市組團參加泰國「智慧城市展」　估促成逾2515萬美元商機 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsNE1UV0tnajR5d3c4Um5oQVFES0JYVDFqbVNkZUxFTFRHNWVsMU1ZTXVBek5rc1lhWGZYUjdyMm1TRWtYZTY4RFN5cDhacEtSTHfSAVBBVV95cUxNZG8yMUdkN1JhdDhvd0loTXdkYjhhbGp1QUJNaFI3SU5mb0txZnF4amh5Y05oYktzeElySjRKa3FTcUQ2djc2SXg0UkJjaGZ2TQ?oc=5",
+      "source": "ETtoday財經雲",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T08:43:00+00:00"
+    },
+    {
+      "title": "北市首度組團前進泰國智慧城市展 12家業者3天敲進8.3億新台幣商機 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Sb21TUjFuWTRRa2IzdHZ5VkwxRHF5ZERnblJYa0NXU2NZUFhjd1p5bWJvT1FvczJZaXdZSWZJU2FXRWplNGtCR1lDMExiekNsVjlkQWYwOHRGSE9XUzBlbi1MTllNMDl3aWJQVkU2Wm9reFkyaUtKQXFB?oc=5",
+      "source": "BigGo 財經",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T12:05:00+00:00"
+    },
+    {
+      "title": "AI科技走進智慧城市！高雄資訊月聚焦產業應用 智慧杆、風力牆吸睛 - 樂上新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93d3hZUFNWOWtQU200NDVQTjJCeDBVZzIzSlVJLWZKTVUxbGFITnRUa1p3NXJJR0cxcHhLLU1FX3RfbjBacl82OXNiTUY?oc=5",
+      "source": "樂上新聞網",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T09:34:44+00:00"
+    },
+    {
+      "title": "北市率12家企業赴泰參加智慧城市展 預估洽談商機逾2500萬美元 - 環球生技月刊",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yMXZWMGJxOFBjMWFJV2FFMS1sa1FpOWFWdXQ3NTNHVS1DSmxWbzNTaFRvQlJjVXNZeVZuVWI3bWFieVRrMVBSaHlfTjhRcWk0LWVEOFhSMy1pT3ZEdjBRNExVaWFtYU0?oc=5",
+      "source": "環球生技月刊",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T08:16:30+00:00"
+    },
+    {
+      "title": "從食材溯源到食安星級 桃園以數位治理打造透明食安新模式 - 食力 foodNEXT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pT1hsUE1NU3BITk8xRy1DdTViZm43VmlzZWVHYlVQT1FZUDBYOXppd3FTQWVkaHdtYjFheUtUSFNtNTNycUxyRmtIT0J2Ul94V0UyajVyMlRZRi1pbjNEcktvcnVRUQ?oc=5",
+      "source": "食力 foodNEXT",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T16:04:20+00:00"
+    },
+    {
+      "title": "北市組團首參加泰國智慧城市展 估逾2,515萬美元商機 | 產業動態 | 商情 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14NkVjWUZMSHQxLU9kMlJWQ05YZ3owRTkzQm1nYWI5dE1yZXpITjNaMFFYVm9ySmlPLWxmRU1BbmpPQUdFOFNzRGJYYXFXN1V3UEhnVW03Q3ZzV2M?oc=5",
+      "source": "經濟日報",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T02:07:29+00:00"
+    },
+    {
+      "title": "《通網股》遠傳數位治理獲國際肯定全台唯一拿下BSI雙獎- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oX0J3TC1vMThEbW5SWEJ1SGtKMFFwclktOHRYak5fVk9yV2JnRDZKUGk1RDBHMDlFY0hxS0Y3Tnd0YVc3VTRNZUwxWVNMYnlaVXR1MEFiZk9wVF9uX3ZFMHZWZWNiZGtPbnc?oc=5",
+      "source": "旺得富理財網",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T09:01:34+00:00"
+    },
+    {
+      "title": "AI治理從制度走向安全驗證，BSI解析ISO/IEC 27090與42119新進展，強調企業須跨部門管理AI風險 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yXzdzeWZhU01SZVBzd3JYVzdRV0JNYUswZmU3bXNKZU0zUWhjcUl1T2RyS2dWVy1lSlRiRW1nQTZKdnhsNmg2NjdEUFZlQQ?oc=5",
+      "source": "iThome",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T13:02:51+00:00"
+    },
+    {
+      "title": "聯合國攜手世界新聞出版協會 打造全球媒體AI治理藍圖 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOWjVwejdxUHlHbDRpajJFYmNpdk5MTklFa2pfM2dER2M4eXpoYkljbko5LWxyWE83WFlyZi1Cb1VudldNYXpSVWtLUFZwT3hXZ1IycFM1NWlJaktmenA3UFlSUmhDS3o4QUxlNGhpbEtSV2pRblJCNzluQUZzWUo1WHpHNzVXQ1ZEdXgwaGdZaF9mUk0wc3pUX1dMS3JDUXhad0JNZmN0dm5nSXQtdHYydHBxNWlQX0gtanBWNEJhWDVnWDY0NGtUMWtmNUo4Tm1hbm1WZU1tWUdqVXh4ZVJldjloUkU1LTk0MHNpVlVvaG4tQkUtMkZDbTc5NlVFU3QxbFdtRm9rdVE2Vlozb3ZlRXJTZXFBdWw3S3podWduaEx3ejdrb3hYeFhRZ083X3Y4S1NTWkpNTFotaXQzanc5aFZnLThsTW00NXFONDUzWF9jRHhxdk9Mc25EV3FFaEdfSFBiVDlNWUszM2FrQzRMSnIwRDJCeXBKUU1VTzhRQXE1REczZEtvaHBHOA?oc=5",
+      "source": "商傳媒",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T08:26:13+00:00"
+    },
+    {
+      "title": "AI科技走進智慧城市！高雄資訊月聚焦產業應用 智慧杆、風力牆吸睛 - 樂上新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03Z0MzeWlER0hrWFdxZEV0REt3QWhIeDY2UzcxeWkzWW5hNTkycldPVHR6NEZ1cnVTbkYyaEVJVndOM2lTcW43UU5YYWU?oc=5",
+      "source": "樂上新聞網",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T11:19:35+00:00"
+    },
+    {
+      "title": "2026 BSI國際標準管理年會：聚焦 AI 治理與永續價值鏈 以國際標準助企業建立變局中的信心 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NbzlVTE9HOWlTVU1YaVg4MVFYdGlGVU81VDlmUEU0YkFkT0dSSXUzTWt2dmJlWW5xQXdGNzRFWXdBZWdsRjRwYndNWQ?oc=5",
+      "source": "iThome",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T05:00:55+00:00"
+    },
+    {
+      "title": "數發部建立風險分級與內控制度，協助各部會展開AI治理 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zNkVVMUhneXhDNDZtcVBFVFBnVkdfaWYzSHlKcmRBd1g5RS12Z3k3NzhtSXZTajl5NUVRVGF2WFYtX0JrNURIV1NtY2E4Zw?oc=5",
+      "source": "iThome",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "AI治理以人為本 陳建仁院長獲美國人工智慧倫理獎 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQZlNGNW9IWkN4c1RBVWhYSUdIZHVFUzE2X3JTckp1M0xHb0pkemloUFVvSy15c2dNODdIVTFNUldlZm8wY19KMVBHUmxiYnphQWh2R1hwX0tIT2puM3htNXNuaUx3VFVLLTN1OUV3TFRseFV3am1VUFZoLUxwSTRVVDhFcnd1OC0ySWFiam9VX21Id2Y1bkI5enhfV0thS1FyWjZyQl9iT29Zd1dLR3VQbHIydlBYTVFva0ctZUIydENwZDV3OEE5eVZ2T2ZvWHNGU1lPVjZmYXpEMEpQX244VHdhNjVxa2J2RG05bXpsVURSR0dKbEY0eHd0UG44dXhaMFpJY1h6VDZFUkcyNDZWVzgwbU9IQk5ZY0l6c2RTRnRvTy0td2ZWNFR4LWt4dG5rMkpVYnhjeTNySjJxd2xiVFZycVNzM0EySDF1Vko1aWFaaFU?oc=5",
+      "source": "Yahoo新聞",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T07:39:50+00:00"
+    },
+    {
+      "title": "投書：AI治理進董事會，企業競爭力再升級 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQclJCdEFQS0lqUDVMSHZCUEh4ckE0alVsc3llcXpTd1NZWGI2bnVmNWVEVWJXQjc5VjJvd0x0STNuNG15MzdvMDc5Y2dlMjRua29pdUZHZ3A5eEZkZ1R2SjNnTFktWk1MVFF0aVdTdWNKemhmUWhxR0pnVXI0ZXctWGJzRGlDaXFhS2VWdDNKZk5yVFRvWmVyb1BPZW5fTzluV1RJYmN6QzJZUFRibk9XWEFRdjQzTjR1Smh0MEZkVk4xZlJhbnNtUXZ3bjR5c0xWLTVxdW95LTFiOUxfU3FvRmdlUC1vcVE0alFIN0ZIaVVyaVo2bDB6VzJTbU1BQXNFcmx5YWMyWmt3WnJya28xX2l6MWYtcWZ0?oc=5",
+      "source": "Yahoo新聞",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T22:10:00+00:00"
+    },
+    {
+      "title": "桃園榮獲亞太永續行動獎及AI治理多項大獎| 特別企劃 - Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LY01HSlREdkh1dEJQQ19GdGxBNk0xdk1xcEtPbFBHcHdrSzFmVkJlQ0x3VFIxRS13dVRmQnlEN2lNNE9GWTFucg?oc=5",
+      "source": "Newtalk新聞",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T06:15:25+00:00"
+    },
+    {
+      "title": "新竹縣推出AI數位治理藍圖 轉型智慧城市 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2dDg1QjBrMDd6aGYzMU1OZ3JYSVZjNC15ZzFyeS0zQlpnbFFVWnRILUtET05vS242a2xRcTRwYjM1aXFnbUV0bHdZTkhOWFFWR3c?oc=5",
+      "source": "蕃新聞",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T11:25:08+00:00"
+    },
+    {
+      "title": "討論牆 | 投書：AI治理進董事會，企業競爭力再升級 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4YUlaTm1ST09KSEl6RGFmMHU4ZDItSlVUbFZZZk5SNm5sWXNTeGxxRi1XbmZVZV9saTFEeXp3czFKNlUybzlHZXJOYjctSlBRQjNLTkhKUWhKX3VBNFV2NUZPMWo?oc=5",
+      "source": "LINE TODAY",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T02:39:14+00:00"
+    },
+    {
+      "title": "北市率12家企業赴泰參展「智慧城市展」 估3天促成逾2515萬美元商機- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4cER2M3J6RUZCN3hzU3MyNGdxSTB6Y3Y4V1pzdEpjSjR2amRVSzRSZExoSExacThXYzFWcGlyTExIaHBxVWhJNjZkY0V1V1pmX1drYzVNdjg?oc=5",
+      "source": "CMoney",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T11:25:40+00:00"
+    },
+    {
+      "title": "Anthropic｜否認倡AI治理人類 - EJ Tech",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLWFKREgzVU94aG1KZGlzMXZCa0V6akdEZ29xQmhkVXlSYXhJcmgwNVFUNC1YZkpqM1lWYWljZ0RJVEw2SVN4Z2FQTldteUpxajljNjkxY28yYkNkTjRzYzF2bE1sVEQ5S3h6cFVaUDBMWElNVFNFQmw5bTlKcGNqbVF5Zi1OeU9BZ1RmWWZ5ZVFjbUZMVXZPS1R1Y0h0U3c?oc=5",
+      "source": "EJ Tech",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-27T02:23:16+00:00"
+    },
+    {
+      "title": "久遠銀海(002777.SZ)：自研的“銀海聞語”大模型已應用於醫療醫保、數字政務和智慧城市等領域 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUnYweWVnWjEwZUZBVVhjMGhwR20zcS10RjZnSXVUU1lrckJ2eDdwN1ZYdVRfaWtxWktmOHNiM0tLS2lQcWFjUWJPWmxyazgzNnFTcEdoenE2UGU0bUEteTViTURuQkN5MEE?oc=5",
+      "source": "TradingView",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T20:12:00+00:00"
+    },
+    {
+      "title": "從 AI 治理到 AI for Good：寫給 2100 年的「新文明契約」與世界公民行動 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41UXU5Zl9zUHZJSkMzRWFZQkM2cXBRMi1mMzF2bjYxS2F0WksyZHVIMTZROUFxUWZZZkYxYW5kSmR2ZlJtaF9ld25CNUZWSmdIQlE?oc=5",
+      "source": "蕃新聞",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-22T00:54:25+00:00"
+    },
+    {
+      "title": "華南銀行榮獲2026 BSI「數位信任領航獎」 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMZUFHT1VENXdRb09yM2N5cVV1VHdHc1cteGhYSmFBZkZaRDZZdWdiS3FzTzFRa0dLWTRac3NMUnkxakNRNnBkVmcycXFhUk1v?oc=5",
+      "source": "自由時報",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-24T07:26:00+00:00"
+    },
+    {
+      "title": "投書：AI治理進董事會，企業競爭力再升級 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xZzJpc3JOZ05jWTdyTnFwcjBkbU5MX3ZxUkhCUUIwaVR3Vmp6R1ZQUlVmOTZsM25JY0RJd3Rkd0JxNzdvQkEteDRwT0pUa0Z3MGs5UUVJQW1jdw?oc=5",
+      "source": "鏡新聞",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T22:10:00+00:00"
+    },
+    {
+      "title": "討論牆 | 北市率12家企業赴泰參展「智慧城市展」 估3天促成逾2515萬美元商機 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90cUxFczBJWldtSnJMZ3JFRUJTdGs4S29UaEZlbEFiblNVY0Y4M1BzemJ2T0lJMzB0dnJHdUFsaTZBQ1JhNlZRQmxQN3FDamhOZ2xyT2lPdlpUbVZVRFdJRDJwblg?oc=5",
+      "source": "LINE TODAY",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T22:23:34+00:00"
+    },
+    {
+      "title": "北市首度組團參加泰國智慧城市展 12 家業者預估創造 2,515 萬美元商機 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlbktVTHFZV1ZUSjhSU2hZdUJmdmxsaVJ6eUpQSlRNMDZCOWJXUU5KODJVX1QyY19VaFA2UVlPZkZSTTRsMnZxRjVSNHVUZGVadmc?oc=5",
+      "source": "蕃新聞",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T11:18:08+00:00"
+    },
+    {
+      "title": "臺北市政府參加智慧城市展 預估促成逾2,515萬美元商機 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aYmdPRFlaWlprYkdxR2lHSmw0eFhGYWk3bl9RNl9Mc2FtbHNFcW9vQk9rWHFqLUJ4VHRWbzJnOFZrR2lIemdyaG9HRnB1WkM0YlE?oc=5",
+      "source": "蕃新聞",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T09:12:50+00:00"
+    },
+    {
+      "title": "高德納預測：保險業2030年將超越監管機構 主導全球AI治理標準 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPRHgteVZTMVBrRVo1LTR2cW1PWTNvRWlXNlNGaVo1ZlBIbHNHQ2o2U3VuZ2ZjNElhVkNFTWppcmZNSHBKeEhXbXB1anZLUkN1OFFjX0NOaHJHSjBKZDZIdElCdi1sVzhHTl96UlVTWm1hd016OFQzclhYWG9KNno2RnByOG1jcGlwUmR4QjFzekhDS2hlVDhUZnlfVURVd2hwOW5OLURWLTlYQW1zSTFCS3d2bGs1TktPTlptU2xWTEo4OE5keTJPNHBkLXFNeFp2N3hkbFhzcnNSNklZanFsQjJzUTRyOTBtajZpQVBiZjBZX2h4UjB4VzdOZnd3bU5DSHAtdVcyOFZxZFZabjIyNWo4Rm1LN3dHSGtLOUVQVExZVDNCbVlmc1VTMG1qUTVkQ2gzLUtPQ2JTWWFpY3gyTFBoZFhnaUVEYVJKYUJHTk1SZTJmNWZ5RUZJcUJWZkkzbXNjTVQ2c2daU013Mm1TWVkxT2FFVlVZRV9PbExSRTJIbWV0YnJ3ODUxNm1VX0NMcEs0?oc=5",
+      "source": "商傳媒",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:07:27+00:00"
+    },
+    {
+      "title": "台灣 AI 資安新創產品進軍東京！SOSI 登 JETRO 交流會，攜手日立、富士通共探Physical AI 治理——聚焦實體場域AI Agent 權限控管與資安防護，現場將展示實機防禦機制 - Meet創業小聚",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ta0dBSGo3ZXc1c3BWZUNPRjRKLUdOdW5ZNUVKNmdPUEpOY0Jkd3E2UEtLc3RVY0xjRVlyeVBTN201TUtHbVYySTN3QTdWcHA3SzdLZVF1Y1c?oc=5",
+      "source": "Meet創業小聚",
+      "category": "gov",
+      "region": "tw",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-28T01:00:00+00:00"
+    },
+    {
+      "title": "六都共同倡議成立臺灣地方政府聯合會| 智慧城市| 城市外交| 六都 - 台灣大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUGFFVGJGZzRBQU5sUVluc3NtWk9UUHBVSGpnaElqV01NSDNOcEhSNU9fa2N3RjdUT0pEeG1CenVKcndvZVBrQkpKY2ZkeHJMQXc2V2hUc3hWcmk5UUc0SS1UYmtVYmFZT3dobDdpWl94cXI3blVTZzdYbEdoVndJOGxaOE0xUTdkSlE4LTNrMUV3bFYyOENtVnBlMTE5aW5zWkR5LVRhcW1aNkFISTBuTS1jZlZyZXNEb3pmelFzUlcyYzZyc2g5Z0ZOWGJSd185eWZYbmlITHU4UlExMFVlM1lyUHJReWhVSFg3UFFEeHUxOXF5eTVxTXd6bnNIY3A4N2dQT25sVEQ5ckoyY21CdGZSQUZndnJhbWhDT2d4LU9zaXc?oc=5",
+      "source": "台灣大紀元",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T08:00:00+00:00"
+    },
+    {
+      "title": "唐鳳：生物辨識難以杜絕假帳號，以台灣為例提出數位治理三大啟示 - 加密城市CryptoCity",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2xiS1hlTk5RQk1fLXBUQWVjSXM3eDYwWjFvSExQRDVsU0JfWmRuUnJSTnJqMWFnVTFITDlpRWZWbXJUY01rLW9qcVNzLVhhdHhyQVpJbzl3RFprNENIV01nYl82S1J2Z0ppbmF0bVlJNGs3WmNzN2lfZ2JPUjJfUEpmbm5sWGNXaV9pNw?oc=5",
+      "source": "加密城市CryptoCity",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T03:49:32+00:00"
+    },
+    {
+      "title": "久遠銀海(002777.SZ)：自研的“銀海聞語”大模型已應用於醫療醫保、數字政務和智慧城市等領域 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKTS1zTDQxUHN0dGtUWkhtbi1pV2d5ZmxvcDFqeGVoS002YnlKSkxZOGRiME0xMWNaTV9WTlpuTk1WcDllTDhleWFNRFlkVFk2MGQtaVV6dVF4cXdkSjIybEI1N3M1OXJkbkYw?oc=5",
+      "source": "TradingView",
+      "category": "gov",
+      "region": "tw",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T04:12:00+00:00"
+    },
+    {
+      "title": "A New Framework for AI Governance by Organizations - The Regulatory Review",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1NFV0Ntczk5N2t4LTB6SXFGb1BrWEZURTh2MDN2QWM5SlRxZGplVU84eHBZdFRMdWJCb183Tkd2WVZSSk0tUFlycjNPR2tiZEFNaWQ5MHlRLTh1bjBBNW54TVZVOF95dHRzZmlVbDJIZVhBaHJuaFRaY3daeWdkQXptT1NZN2xyclZMalJHQldJd2FpdmFNZmZBYkZic3FVRGc?oc=5",
+      "source": "The Regulatory Review",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T05:16:20+00:00"
+    },
+    {
+      "title": "Second Committee Approves 13 Resolutions, amid Divisions over AI Governance, International Trade - UN Meetings Coverage and Press Releases",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04OWMxMWV2b1QyNEt4WUtWVG9mc3NJYXlxdUZFelNRTEQ1TjZwS00yLXFFa2hwVnNsX2FnVElfZXlpTDRicVhqcElob1hjYWJzM1A1OHV4T2s?oc=5",
+      "source": "UN Meetings Coverage and Press Releases",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-24T05:00:00+00:00"
+    },
+    {
+      "title": "The hidden cost of manual AI governance - CFO.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XQ0ptLTlWRTM4eVEybnptU0xoa2pBR2xBNEZjekYtVUdnc0RjQ0pDUDI5R1hSWEhVb0N3YUhPY0VsUllpYTdZeXZEdGFJdzRNcFM1SkJDYlE4eFRTX2kwMEx2REpPNkZFWjB2bC1CSWhVeGpMVWhwTmg5cHo?oc=5",
+      "source": "CFO.com",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T14:07:37+00:00"
+    },
+    {
+      "title": "When nobody checks the work: What recent system outages mean for AI governance - IAPP",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWhSS3FqeERsamphVnhIZVZvVW5RT3hnNXA0dnc5TUZBMkZESE9SMGkzTHFZWTV4amRxN1p4YUh5dnMwRVpJSENTUk9jcm5SdUJoMFRsNjFlVXpMSm5oQmYwSXNMcDUxVUE4NHdlN2l1SU5ZNFlWdG1jdDc3MHBPa3dlci0tOThrN1FNT1ZrdTlYOENjUmxpVGp2X1ZHZzZLRVhz?oc=5",
+      "source": "IAPP",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T14:03:05+00:00"
+    },
+    {
+      "title": "AI innovation is accelerating. AI governance can’t wait. - Everbridge",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnMwSjAtMXpZWjZyekxsSk9iTV9KRl8tRDU2eEQtYjZoTXFmbTFMTFA4eExyLVBLY1VPQlY5RVZZSkxfdFgxNmV4UTNNbG5iTVpmVG1jazZlOEZ6TjlnaDhWNmxPeEdpemlKMENEeTJpNGVWQ2Z3WE5VZ09TVWZlcFJ6WDdRZmFKdFJLYm54bw?oc=5",
+      "source": "Everbridge",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T14:47:33+00:00"
+    },
+    {
+      "title": "AI Governance for Banks: Human Oversight, Full Audit Trails, and Decisions at Scale - Curinos",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2VCT3BULVpTOGs4RWd1b2VzYVdhV2FmQ0xKb1ByX2JJejZvdzVPYU9WSjJ6U3lNZTBfTjlUSXgtZWQzX0lQREdTZk1fWXNjMXBfdDNMajFrVjI2UXVjZ2FVTmlwZFNNQkVKVkNZNUdWVG9pU3dVc0ZySlJ4ZE51T3JsUkdVVXJ4TGp5czVPaU13Nm1pejFSaHZXZ3VpNlRrQVFvb1Vzck9GcGhQTjYxOXp2OUJnVjNZZkhmTmRRUDA?oc=5",
+      "source": "Curinos",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T08:00:03+00:00"
+    },
+    {
+      "title": "Microsoft’s Agent 365 tackles multicloud AI governance - InfoWorld",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3kzSU15OTJwVXQ3TXhsRjZhTm1KbFhhQ2R5Wjdicl94VEtfZ2RENEFDa0tvS1poZ0VSYjBfMkQzb1YzTXFLLXNwN21qQnJJajY4aGJZLWd2VG11RWlFTnQ5S1NPblNzOVExaF80WlJkT1lyc1BGOXBndVQyZ25RQUIyOEEtNF9RcDNJQ2x3NDZ0cVgyMzdfdGFhU0U1YmRwamc?oc=5",
+      "source": "InfoWorld",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T09:02:06+00:00"
+    },
+    {
+      "title": "AI governance has to follow the work - Health Data Management",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSzgwUk53NG1sNDlEM2lTbFc5eGN1NGs0RVNIVjJJMUI0Q3plclNDVWs4OWJNSk1yNjh2Q1UyOFVsTTJpQXVkd0JpV3drUUFtSmFEcVlpVHBvTXU5MUVYY2R4TkUxbkVVVGFkMi1USDNUdEpDQkkxRGpPWVltVW8xY214WTNaOFpnQVcw?oc=5",
+      "source": "Health Data Management",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-24T20:32:10+00:00"
+    },
+    {
+      "title": "Silicon Valley Can't Solve AI's Governance Problem by Itself - Santa Clara University",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDZGYmd5bnRpUkZUMEU4UDZDZlhUS0F0aUtsT1d3bFZnMkV3NGhYWWJWc2tyQjQ4S29SM3FHWnBpZWI3YkpBemh3SFBiNWt4RVdabHZ3b0VCRjhyTjEyQ2hPUnpjUFI1ME10eXdqeU1ONEZPZzlvbWt6UkhjSlpNSEdtUDhmLVp5RXB2a080cmZFWFhPQlJEcTlCUWZid29SZ0J3VUFwWlhWcW1obEE?oc=5",
+      "source": "Santa Clara University",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T14:15:15+00:00"
+    },
+    {
+      "title": "Who Gets a Voice in Global AI Governance? - Global Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTVGbFhmR2hFTXNGZ2JBejZORFcxa0NyX2dJT0txd1ZBZEZweFFiYkVkcF9nWDZmTXBEVk1EYkprMFdTQlBKUEVBSzY1R0kzNTRNU2V5aWstNVNUb3hNMXNXczZNcFBQMU94RnhkR3o2a0c2TF95dFluN2Zxb1k4YUVjdHNDWndEdWZ6bk01OTk?oc=5",
+      "source": "Global Policy Journal",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-27T00:00:01+00:00"
+    },
+    {
+      "title": "AI Governance Leaders Series - Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOUUljTVUwZnVnc09zQ1had0ZfSlBjR0I1MnJWb2lmSVJ1RDdERmhVZ3U5SzhjUUdYWlA5a3UwRERGaWZCTlFpYmQzTkJnQlpDelBsaEgzRWhqOHVLdmlkVjN4MGVCQQ?oc=5",
+      "source": "Council on Foreign Relations",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T21:07:33+00:00"
+    },
+    {
+      "title": "Governance Is the Missing Piece in AI Security - Sophos",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0N6eF9NUnJ6UUhkSUwyMUhldHBaQkQzck9qMFUtZGVkOG1aV0EtT2otVXI1TWhVTDFSZDhsTzJON2gzZnV4LW13ZjY1UzdyaTNQQURSakZaRU1ueGhtVE5CRjZsWlZsbERYQlEzT1A4bWZrX2pSTnZKMnJ5akZaN3BzOHdqLTZCZHBiQTNGVWlNZ3F1a25aZUNWc1hwUQ?oc=5",
+      "source": "Sophos",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T16:14:09+00:00"
+    },
+    {
+      "title": "AI Governance Must Get Technical as Agents Gain Autonomy - BankInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZm1CUDNGTVJrQm5WMWd0RXVaY3d2ekxnWTNtSDJIMnZXQkJCZ3o4RmhGcEQzWlFfVjJyNEVpTjU2U3htdUVjUHpPSzZRYkZaYUZOc3lVbkY0N25KT1RDZmVsanE1ZFRPcVBzREFfQmRUM0l1U2RlTkhDQktTMm9uaS1LeWc0dHQ4OGlJZEdqcTdra3pGUjJEWHBvY3N6UQ?oc=5",
+      "source": "BankInfoSecurity",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-27T17:22:08+00:00"
+    },
+    {
+      "title": "Child Safety Enters Election Debate in Spain as TikTok Faces Scrutiny - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUFFamdNY3R5NnBUR1pmU2VieHNwdVdmSXVkMDFCaVFrVkFOZkNIalc1WW5EUWZQV3AzV1lHVmdRVFhkdkt4SVJvVndzbHViOEFaSTE5UG8tYkk4ZEZ3SXk1N055TF9nMUhHTjUwX0poR0Ezc1M3Ync4bUs2bFlYRTB0MmhkY0E0UjMtb0V5Y1lLckZSRklkM1Z5SUhtT2Fm?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T13:07:07+00:00"
+    },
+    {
+      "title": "AI governance becomes a must-have for compliance in 2027 - FinTech Global",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHlSYkhzR0c4S0daSXFDQ24xdmZZUWlHZGRrRzAyWnY2WHdaRURpcWZueGpZRkNGVTh6LXU0aE9NRWw4aTIxQ0ZRYmo4OEhYYlQzSkNsMHgwekV2SFNhODJpb04zTks4QnUtVU8wVUw3OE1TQkJXTmdUWlowelNUUmJjTjFRRXVDbUtJRGQ0RndheGtPeFE?oc=5",
+      "source": "FinTech Global",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T12:24:01+00:00"
+    },
+    {
+      "title": "Mona Lew (’20): From Statecraft to AI Governance - The Institute of World Politics",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWJSVndqSkJsekJhVHRpdnFiM0JPOHVZZzZjOWp3MjFTT25nbVZHUnR1UEZFaDNZcUJIdUM4ZWxlWTRNSFZWMlVxbHZNSWRsQkhHejZGQnc5b181cDQwMFZXUnZqblRUZklDLXBMVmZaNUlROTV0Zl95RTByTlZwN2picFZNNGZJZGtILWVfTk1IbUdOZUQtQnhWZ2NfSUZP?oc=5",
+      "source": "The Institute of World Politics",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-23T17:42:43+00:00"
+    },
+    {
+      "title": "AI Governance in Latin America: Scaling With ISO 42001 - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHNnQXN5Ym43WjFoNk1aSklocHdnZTNhd2M4YUpNbkFteDZCNFdFd3JISU5XUEk4RVh5MzM0WktyWUowX3Z3dDBjcmVrUGhYUGZpM2RDd1lkX01rOFpSZnBhZDRjQXdISWZlWGNoeUdVZ0dUWFh5NllxUG41SmdPQVJBMWtwWjlqVWEtdUVIMnJtb0JzLXc?oc=5",
+      "source": "Mexico Business News",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-23T13:00:00+00:00"
+    },
+    {
+      "title": "Four universities co-host International Workshop on Technologies for AI Governance as Lingnan University plans an institute to track autonomous AI economic activities and its impact on financial markets - Asia Research News |",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjZ4a1V4YUhFbzMzQlc4RUdoN1lZRHN4WkRHeGphclRVZ3pFaU80ZTVVdGoyMWJIbHRqME90c2RGQ3VrMzczS2cwWjBVSWhWX3NVcV9Sa2NYb1BXTTMxaW00S01RNTJtQ3ZsZXdVeTVhOU5OVFpfQzJlRUNjem5NZWI5aGhudVRxQkpLVzRkSFk4c0xWQnU2eHFZSVVDOTJfX0MwWnZWSC1GZTVLY05TOHhmVkVjVEZJR1NVcGhMMWcydw?oc=5",
+      "source": "Asia Research News |",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T14:26:58+00:00"
+    },
+    {
+      "title": "Operationalizing AI Governance: Powering Agents and Models with AI-Ready Data - Database Trends and Applications",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRDhaUmN6N0hrMDJ4OWxlR1lWYmJiQ0hla281UzlzNjVlc1dsT3ZNNGFDQkZmVjVzUlVzWjBOd3o3VDVsNGNfbTI4dW1JTjdkNmlyTHRpSjRVRUl5aE9ucXNkd1c0Z1V2bm43Zk41VGFEUS1ZMk4yN2szblF1eHdDZEV3bVJhVFBHUnVSQ29IVDNJclBhMmk4OHBPbzVQZDFYTGVjRk9RZTVhdFQ5NmEyelhldm9tUQ?oc=5",
+      "source": "Database Trends and Applications",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T23:10:25+00:00"
+    },
+    {
+      "title": "Should Europe Replicate the US TikTok Deal? - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSnljcjNqdlhUbXZQalNJU3MzMjA5OC1lRGJTUE5kcUlUU0psc0lVb0U2bmJmYTVUR3RJVzZ6STRMNU9fQ2xjTEdxaVZKYzZYUlp3NTVTYmNBNnhYTVFXRjFOc1oxNFNxV2FhOURXSnJTZnFqNVE?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T21:32:02+00:00"
+    },
+    {
+      "title": "Seven key features of AI governance platforms - InfoWorld",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU0tVTkxfQnhodlpsZGlETVdvY0R1RE4zdTdfV0pheDhQR3hoWmItdWlRNXhqRXZqclJkT21KSk9TbWo5V2RTU09RQVNteUVqbWdtc2JlbG96MGxVNTZUbnJuaEZrZTJTUC1JNEZVUmZpNlBtblEwb2dObjNEdGpqdXVzRFBqVEk0OVR1Y0V3M2t2XzJ6SVNZ?oc=5",
+      "source": "InfoWorld",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T09:02:01+00:00"
+    },
+    {
+      "title": "AI governance starts with existing controls — but can’t stop there - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVV9xZzhnZzdCMXZDdDc0TTJnQ0ZKYXpjdy1xVE40cFNtVEVkTGVoWkVlRkdORjItSWZJOEpxZzU3VVc4YnNrWU94RTVCQVgzZ3JBdlpVblNTRFJpLTZtS25tYmRUNU8tV1JFR09zTzA1MW5naC1FT0NpXzFLQkJ4SHpKYlk2dEd4d0xlbWM0azRPNThwNmtCZDhKMjk1ZF96Um9IV2xn?oc=5",
+      "source": "TechTarget",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T18:15:07+00:00"
+    },
+    {
+      "title": "Johnson Lambert launches AI governance and third-party risk practices - Captive Insurance Times",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ3lUcG02YkNrcjNVUGVzS2xGVUQ5UDZNLURMVjQxbHA0NFdjT0x3QUw4anVvZ1RZQTFTRkg1NWhqY1FnN1V0NW5mdWlFNW9JZ3NpZ2xKeHhpSG91Z0F4aUZqb0hPVllOV2EyMTZERm5iTnpGakZUa2lEYTFYUXBPalFBN1RQem9uLVU0R1hWeEJ2ZnY2S21uZkVOWGhhR3V6VkowaTBXZFc5RUk3TVFwSmtkc2hUQWZNTmtzemx3MFJBZ3l1VUl0UDVEZmd5dThadE5rX2NXNEttVWZISmxB?oc=5",
+      "source": "Captive Insurance Times",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:12:17+00:00"
+    },
+    {
+      "title": "Why AI Governance Is Becoming Cyber Insurance’s Next MFA - CISO Mag",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazB5N3FvLVZCSDhTUTM4TXg1UjZEXzJ4S2p0OEZCM1JiSUVka2p4NkxpVndBZmdiNjE4OUZwX3k1Ym9tbk10Q2l6U2VSTmNlQXkwelY5Z044U0MtUE5fcllkQW5ka0J1cm1hUmZzSHN4TnJmaGh3Z2Jad1lZYlhiLVhBNWtWdHlmWExpS0QzUEJINEJkMTg2R3BuS1QtRlVoY2fSAacBQVVfeXFMTmd1QU8xM0xTa3c5ZkhBdHhxeWRLa1hZaUhqSWd1bEtnX2I5Q1poRzh1czl6emFlNVRBTS1kTVRmckIwUGdFTGtrZnEwUlV6WW8xRkpnSXIxTFZ4ZV9TOUhUbk5UT2dJS1VkUUFaWF9Uek4zbW1rSDFZZjQyb2hPQ2ZKcDU0UXhMYmZhVHBCQ3Z6VDRZOGlPRnhHVVhCNW9IWFRSd2tHQ3c?oc=5",
+      "source": "CISO Mag",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T04:38:01+00:00"
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei Calls Claims of AI Governance “Absurd”: 8 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS3Nob2hfMFNKeERWOFFLd2phamdsdC1VRm1HZ0N2Nkg3ajBDUE5Bb3UwWlp0RVNBVlRsZGFpUzVudUp3U2dhQmRnakdUQzRmYnNQZk9sZU1aa0RpT0dELWtjSGVFSDd3ZkZVMzAwMVZIRkF2Z3JSRjRIeEdTbnZ3TWtiT2ttREp5WC0wVkpNSUNZNHd4MHV2bWw3bmN1NzlzYWp2SlFURGVzSkJMSGVFcHlZWWo0R0l6OEQyTmhjcEdHOG45b0ZqdkdHMDNwWTFZRXc0?oc=5",
+      "source": "NewsCord",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T23:26:05+00:00"
+    },
+    {
+      "title": "What Will a Supplementary Protocol to the UN Cybercrime Convention Achieve? - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGpuNDlPbkptREdIMlhLY3piOS1JSWdUMjlJZlg3cDc1N0t5emY0NlBMcWJ3YWNMMmF2MXlXcTlmUE5ITUNjeG5MSWxscC1nY2Q4Uk55TkxfcUVCeTdidlc4UzZzblZqZW1US1dJRXlvYWNqRFlBRENZT1hBQTdKT1RSN0lESUkxeUVNeTYtZXpxNnBsTVRUT3hMcGpLelhE?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T14:26:10+00:00"
+    },
+    {
+      "title": "ExcelMindCyber Adds AI Governance Training as It Builds the Best Cybersecurity Bootcamp in the US for Career Switchers - markets.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa01fQjB3SDg3akMyQ1ZPcEtLQ05tNUFnblFobTdIMVc2U29OQThVSkFMWkFRQ19udmw3aWd3WWQwUmhrVUdQQ2JhdWRqaV96WVI1Wkk4clpBYnZkUW9TSzQyUllGeXZYakUxMDM0bGptLVlFQ1g4NmlrdkF4OW40Zm9kTjNURFpMYS10ZkhLTklzZV9SUmFZU3pEYUJNUTdaZDZYOGNPVzFXbVN5aWJCcV93aU5lajVxbEdoQXZGcEhRUzRtaVZVUW1BVkZrTXZHNjFmYm8wLTlPVHJrM2dreEdIVldwdzdzU2w0MzZwZGZkamkwRjNUYml6SE5YcW96Q3BhNXBoSHk?oc=5",
+      "source": "markets.businessinsider.com",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T12:11:45+00:00"
+    },
+    {
+      "title": "Layer 0: The Missing Layer in AI Governance - CDO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2dDZHphN3ZRRDZEcVlQaEk1TG5uRGNOM0hlLXJGM21qT29kTTFuc2xOMjliMkJlazdST01QZlM0WndzejVNVERLbndPZ3dwel9yWlNidlF2SmNiSFl2YVUyMVRWMjhPVXBXWWpZLUZXZlRXbWtuMF9oM3FiT2tnV1g3U1lTVWstZXM2bXBn?oc=5",
+      "source": "CDO Magazine",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T13:00:00+00:00"
+    },
+    {
+      "title": "Character.AI’s December Bankruptcy Sale is Too Soon to Protect Kids’ Data - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDhWcGpWRGdFckpjSnFpb2hlOEZPdnVITEtqY1ZCaUxRX0ZrOXc3bFZwN2JrMHlqaTNWNVBjNUh0alNxUF9zUklIaUMzV0w4aVo4U3B1YUplNHdHTTNOVmZqSGZrMWd1bTJmWTJDX3cybnhBaEtVdEFqU2pmVlQ2VTAyYnVuRU1KT3JVMmRyeW81cW15QjlaNFln?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T14:25:55+00:00"
+    },
+    {
+      "title": "AI Regulation Is Evolving: 4 Governance Questions - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWTBWVWZFRVNySTBaYk00dTZXdUgzTjJBUjRWM2xobWtwc3lpTlVXWkhwbXdYR1BMdDVPLWZyVEh6ZGp5X2RjRjVTbUtYNnRkMWFISm5pRGo1UjRYcVJPQzZUWUx0QnlSNmYwN0NuRTNfc20tN3hPRFdWWTFfbDJyV3pBWVRJUzFsSm1xUlRn?oc=5",
+      "source": "shattered.io",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T17:15:00+00:00"
+    },
+    {
+      "title": "Exiger CEO Brandon Daniels & Tech Leaders Set AI Governance Principles at the White House - Wash100",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1EyWGF1NE9OMW1aZE5kTU1sMzZkY1F1dXlvRy1RaHNjenc4XzhNTENXQWltdWV0SF9QS3J2d0hKOE1fN2MxVlVKMHZrNzBtbkFBcG9vY05lNlY4MF9qbVAzUlVzajB0TkdWZXh2TnJvOVVNMmRZanF3dmZTVERJb1RDMVg?oc=5",
+      "source": "Wash100",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "Riverain Technologies Launches aiStream Analytics, Bringing Bialogics AIQ Framework and AI Governance ClearRead™ Suite - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYXhtLXhSUm5iUzlKaEh4OWZxTGwxMG1zVU14R3duQTBfYnlJbmdtM01SUDUyLXF5dGVsekloSnNHdFFWQmZ0LXp5cWV5WmxjOTF0bG83OUwtcFQxRHVfaWFfNTNWUHNLaG95RjlKdkpWX3l5SDQxWDlaVFk3YUpSYTdselAzX2dLQktOUWg3ODAtMk03b2FGcFVHV25aS0xyQjNZYU5fLV9RTm1JNmpyaEdMRGhiUjhvWEJwal9Uc1JyT1ZOcmVBcEo5LTVGVXVOWUZKTVBXNXh2d2JqQ0tpeHhQMWNuMHNPUlNnUjFlbFhMOFJ6VmVxZjAxNEVlWkJkVVE?oc=5",
+      "source": "The Detroit News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:37:33+00:00"
+    },
+    {
+      "title": "Governors Propose Federal-State Framework for AI Governance, Seek to Preserve State Authority - CDO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM1Y4dGVqcUlFdTRQUE40ZnBQWDFUdEl5YUlnZG9jMy1YZV9STGtqX3FidmdqTDRjcVZpeW1QaERSalcxMVRNMnNhRXRZd3JQdlNCdjR4SWUzMTVHX0JwM0NOVml4TDRsd2NHa0xySDNLR1FjUFo5LVJNYkhoV2NjMWJ1aEJNLXh2R24zZmZHOEVrSVhxcWVpdzJXSWpUSWZwY0JXTkJOTFBqYVVXZEdsT1lHWTNvSEYxY3FRNmpLbFBaUGRPNjBsMVRSN2kyT2VpUXQ1V0ltVjBQVERp?oc=5",
+      "source": "CDO Magazine",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-23T12:14:00+00:00"
+    },
+    {
+      "title": "Pushing back on North-South AI governance narrative - Asset Publishing and Research",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVRPYWNld2o3TWZzSktxNXphaW40dmFpV0tJMV9jV2U3WG5zaVJTdU1Cd0puTmFvWm5FM3hMeTB5aFBnbm5tb2h0YUtUOFQxeTlpYlhVZmNpaXM4WlFzaDJJNWhWZ2xhX3piZWhZamVMcWoyYXpXLXNfaVNfbE4zT0Z5UjBZRk9JbnFabXFGMXhhenFEeWFSblVn?oc=5",
+      "source": "Asset Publishing and Research",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T04:41:15+00:00"
+    },
+    {
+      "title": "Barbados and United Nations to co-host Special Summit on AI Safety on 23 November - Welcome to the United Nations",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSXUtRjM5RTA0NG1KNkttd0FBMEhrcWdTb3piSEdMaWpSQ3R2czB1c2RiazVfX3hsVkJhSVM0cjJHQmVZMnVqMlB4cU9NY3EwQ3drRVE2V05DWEsyLTBtQi1PVGt1aGlPYWprX2tJalktMnlQWnA1RjRKcjdQSUlSLVZMd3h6QWpCRlFlclV6aWhwN1ROSDdTOGp2S2JwRW1uZXlNTks3NXFnNTJBYUlyWU92WGFXRzFHVjZodXdLd1JKQW1pa2NQNA?oc=5",
+      "source": "Welcome to the United Nations",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "Dmytro Khutkyy Gives a Lecture on Digital Governance for KSE University Students - Київська школа економіки (KSE)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlZRWC13ZjNmQkhrU3FldENHR2VSVy1MdjNndGJRR0c3SEZsd3MzMEp6SkNGb0FCNzNtSWRNZVJjcGhxMTdxaWhjVTBfc2F5VF9BM3cwRmdHSHpiWU5lZDJYUXFqV3pYVXlSREFoSW5pdXhweGZseU9hTTkzZFc2dHFGYXF4cTY1NW5LUVRWNDFtand2MU9aNG5vRzZ2enp1UFBCSGRNRQ?oc=5",
+      "source": "Київська школа економіки (KSE)",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T13:19:07+00:00"
+    },
+    {
+      "title": "AI Governance Is Having Its Data Governance Moment - IT Brief Asia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGFIWk1vMHZSSEU5NjBsVFd5ZDFkeHlUSU12VDhOUUxONmJjM3F4cnN4bFZORFp0M01uQkZnZk04dFphYV9WZlJuZ1VLbzhaR1BxMmtCVkxWaXQwSldxNGZRZVdZWGpfT1V3eGdkdDRrdHI5dEZWdm1zNmlsczhYYWJvbw?oc=5",
+      "source": "IT Brief Asia",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T03:59:00+00:00"
+    },
+    {
+      "title": "AI Governance Integrations, Platform vs Stack | Kovrr - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEhFTUlhcC1pUjFKUGx4SFlNVEZYQkRTeGFMdE8yR0pUczlMeWk0VTgzUzhWaE9zN2RpVGZublNmTzhWMUQtcG5oRS1RTWt0UFBhTm1La21paVI5OGpFMXF4YUxhdUt3dVRULUI3c3VUcFlRUUhVdlpMeWhmWnkxNkJYUkZvZUtpRi15SUJwZ1luQmc?oc=5",
+      "source": "Security Boulevard",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T17:16:01+00:00"
+    },
+    {
+      "title": "WSO2 rebrands as Choreo Labs to focus on AI governance - Portal ERP",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdlMwcjJwTXRBVm1aU2N2WUhaU3hzUVNYN0g5eTMyc3g4Ml9YRExYcW5wY1JNVXVORGVGZWtWWXFaRG15MXdwMUY1RURQOTVDSGQ1TlZCbU9WMjhGbHoxeFhjdFdUNGZmZVY3TkhPai1iMHhmaUtDaGxhbUlkTHdqc0d2dGJ6NW5pZFJreg?oc=5",
+      "source": "Portal ERP",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T01:10:33+00:00"
+    },
+    {
+      "title": "AI committee in Australia presents 46 recommendations for AI governance - Digital Watch Observatory",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FbjE3VHh1ZEQ4dzREU0tmOUNSck5JOGdHQ2F4bUNscHdqME1QXzk2bnlIVnpxLVNMWEVfWFFDUjJlMldkNElvME5nMHBzWHY1c2RTeVNPdWZhQmpsbnV2RUZwMFhNbDFzNWxZN2JLRXk0SjJtS3RjQ0pSekc?oc=5",
+      "source": "Digital Watch Observatory",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T12:58:37+00:00"
+    },
+    {
+      "title": "AI Standards Announces Verifiable AI Governance Platform for the Proof Economy - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdURxYmdJeGg5azRnZjZJR0IyaVRCZmMtb0N6aWpTOTFRZnJ1YW90YjJYLThRMU9BbTVoSVRyVWJwUkNNNVUteld4VXAyM3RZbHBnSUJfWkZZelZkYWt0bFh2U1ZnUWZCZVV3aVcxM0cyRW5vMVpHdklsWk5MUlU0RnZCeW5EWU1JSm5meWJSaWdReFgxei16dEtkRkZzYkd6V1h5dHdwOXFWVWp3dzNtZ0JoT1Q3MzRqalpsSTRpZ3p2WGR6Wk5ORlp3?oc=5",
+      "source": "USA Today",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T08:14:02+00:00"
+    },
+    {
+      "title": "Somebody call the US government’s IT guy - Tech Brew",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YUmZpQS1pTi1qbmNpdUdhTnJWUF8xNDVkMzZwaFFTUlNVMUl6NHA5Mi1SSDhXVy1SMDlqMzVLM2NBakJVZVRUWkdYMFZJWl9CVWI2aHliODRjTGlQUmduR2hPcndXampxdHdfR2gzU3o3ZjdWSWdZWUpvM3c?oc=5",
+      "source": "Tech Brew",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T19:05:00+00:00"
+    },
+    {
+      "title": "How Wipro, PwC and bp Solve the AI Governance Trust Gap - AI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDcxc014Vlc3cnRpQ0xuQUFFRTJFWnhQNV9zcTdVbmhSY0VFTFFVRThxb3QxTWlYZERLd3FDY0xkc1ZwMVRmYUdqaXRfTjg5b29KMktVcXpZQnhCTFl2M1luOTlRbFBrRTRrLWdlNWUyTzlTRzZRZUpKU3lpUUhUcE5PWm55UjRaeFE?oc=5",
+      "source": "AI Magazine",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T11:52:43+00:00"
+    },
+    {
+      "title": "Anthropic CEO Warns Against Human Surrender to AI, Backs Democratic Governance - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONXJwbmctQm5pVGxWQUVVbzBqTVczN1RwMVMzM0FVa3RrZVFIc3ZPS2RxWFFKNHFzZW03OHYxQ0U4dU5FcnhjTnhkcjBpd0JaaEZEXzFsTzNMZmtfRzllTUNzT19jYVNHS2NYOGJHRzZKN3dxZU1XcXozakVKcGZWdlVIQlVScmlfY3hTME04eFpWOWFGMERkV1YwSzcza0VKYkdOb1R6SUNFY0NLMWhJcVdrdnF4d3hpNWRsNUF4NVhCdEpiVTZVXzJR?oc=5",
+      "source": "Open Magazine",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-26T03:53:25+00:00"
+    },
+    {
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXFIRlRpQkkyY0F5YUVjb1RmN1g2cUdPWHJ3ZkhTVnVzcVNJaG5QY0lHRlV1cEdBNmFqWHQ3c0lpWEU1RGlLanphd1pPbmZjc0dvME9UcXFsNWNSTWJ0VDNsTmcyWGVNaG1lRzAwTEMxNXVycHc3YjItWkVXRXFiNDRZeWVWVEZzZ2NLd2FCOHVhSGVVTEJDMTEwdG1JVVRJdDBVSzQyS0lhY1Q5MnNYZmZFdmVWUlR2TmhzdG1R?oc=5",
+      "source": "Ars Technica",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-23T21:30:44+00:00"
+    },
+    {
+      "title": "Workday Expands AI Governance With C1.ai and Honeydew - Workday Blog",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ0lkTGYyVzI1R041djhFOU5XSGNPZlhCTzdoNkhpRGtCSWxqZ2dSMy1vUktyYm5wSFMyS2xJNk55UVV0am1qNmR1ellDTERZbGtuc1VEMDBTWEZicDhFTWpUdmR6WVFoZlozNVZZTGdwQXpRbnY4bFBWNm5RLVZ2U1JGTVBpOEVvUndxTV9HYjNnTDQ?oc=5",
+      "source": "Workday Blog",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T11:00:00+00:00"
+    },
+    {
+      "title": "Lawrence Wong: No single country can decide on global AI governance - ThinkChina",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjFDeFJqakJibG5BZ1FjMkZ4dzhRWS1PN1JZYTdaRkhPYmtURnlxWmNyX3FRX0hoZ0tKZGU2V3NTdFFkaVZnc0dOdFJrNl9PYTZRWVAwb2NuaGc1TTRqaUczRFdjbFpxQm1vN3dQWW56Z2I4aHVjdFQxZHREcGVWRWxxS0FueU0wVWFyazh0eEgybmhWQTFiSXhyMmlUM3c?oc=5",
+      "source": "ThinkChina",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T08:59:25+00:00"
+    },
+    {
+      "title": "Yoshua Bengio backs global AI governance as Guterres puts oversight on the to-do list - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9tUFpYc19ocTUzUWJhX0s2djBNX0VIeE1CVmlnQTRRUnltQ1NYMXQ2VEYtSEI0WERabFc4YVhMYlA3UQ?oc=5",
+      "source": "Digg",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T16:13:32+00:00"
+    },
+    {
+      "title": "Insurers to drive AI governance by 2030 - Insurance Asia",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLWpWVDVSUUFrTmR0UGREbi1iQWh2d0xRWHpXY2xIUC1KTWZoOTFVZ0kwOG1MRDYxV2YtNk5MZ1R4SDZZNXNDME1NTmZmS0ZNYU5LbUlORGZBVTdnTEJGd3dRcndyRlRIc3pwRjhZR2F0Y2JNVjBwM1Y1MUFieVZ0bnhJOEo?oc=5",
+      "source": "Insurance Asia",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T21:00:00+00:00"
+    },
+    {
+      "title": "China, Singapore seek closer cooperation on cross-border data flows, AI governance - MLex",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3gweldwTzVEbS1Sa19FTlFDTzFpbWJGYnUydHZBN3ZpeFZjREhmamRnb1FUUEpVX0diUUp4YV9KcmdjZHc3VnQ4eWU2Ynp3ZWZ2VXVaY0VHMld2bUd4LUtwSDgtRjk0ZW1leG12QVRNWFpfZWdLY3lqQS1icjJ4ZWpUbE9WSl9aTmQxbFpSa01rX29LVUhId215TG5RQ3c5RUw4V01CQm5idDNLeERPd09MVnFwZmtzcGdoeEZfWGrSAVpBVV95cUxPZ09lUjFhQ3dEQ0RQR3E2NzRBQklZRWJrakE5ZVNhR3JNMzZRU18zNVR0bVdCQ0lvRnFpenhhYkdobVo5akN2Y1VDTkxfaDl6NzRaV2Y4UlR6aWc?oc=5",
+      "source": "MLex",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T05:59:05+00:00"
+    },
+    {
+      "title": "Accountability By Design: TRAI Proposes A New AI Governance Framework For Telecom Operators - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON0FuOV9nUDQzaXcwOHIzV0JaektGVkNtRlduQ19pc0otLU5EejI3Z3prU0NsN0hrNV9wMVp1WjNtRjQ3c01TeDNEbmd6LXZsM2pyOHJOME1pdmNlV3pOckdlZERZQ1E0cXB3ZXJXbzFsdF9kUTFEdXZ4V3ZhbFMtaktHRTQ1TGd1RXZuSldNV3NvdVdwMllWWTZKaHFqVHFvYmVNMmRTaWVhTHFoNWlCVFVrYWFWZEJfQnN0ZDMwaG15eFlDc3V6Wkl3bG5DZU41bG5PX3lEWVFvMjJnT2c?oc=5",
+      "source": "Legal 500",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T16:09:55+00:00"
+    },
+    {
+      "title": "Disseqt AI Announces $8M in Funding to Expand AI Governance Platform Into the UK - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTFaZ1FXVjl4VU9mOVJiVVRvdkQ1TFpMUTU0TzJwVlF2SnlCZXRCWjQ2QlhRZ0E3UjZUenZPNHdKRjNwSGRIUlJRa21GV21MYlpKX1F2VXllTEhyOUY4R2J4eDMzRUc2SDdXVzB5Ym1pcm5ydnpLLWFfOTI4ajFsRFFDSnN2bi1vcTM0bWJub2FGZWhSTTBBTmcyYldxOHNmaVgybGZKa1RHOUx2MmRHY2tMRF9YWUdX?oc=5",
+      "source": "AI Insider",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T08:52:03+00:00"
+    },
+    {
+      "title": "AI optimism and geopolitical risk shape 2027 investment outlook - Investment & Pensions Europe",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWZNOGNTeEJQamhOa0xuRUlqd2EwN1BZY0dSMlBmTjQyOUVYREdIVTZ1Tnd4VjNldmRfSnBHeFpqam1xS0trTm54Q3hMYXQ4cTJsY3FrSVhILXQ0M3FpaG1MdndFWEpSUFl4MTZGR2pEOF9nUGR6R0U0ZEd6T2NJMG80T0Y5cnlhRnp1REVvaXVxX1VQQmRXZFRIdDVhVFUzSF9JS3Nkb2pmcGVNdVZhRVhLbFNFbHM?oc=5",
+      "source": "Investment & Pensions Europe",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T22:12:59+00:00"
+    },
+    {
+      "title": "China leads push for first international standard on generative AI governance - Ecns.cn",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HcHJpbnZlU0l0anNGWG1rLUdtaktDaEJzaWtDZkNfOTV6SzdEbGxxQ3FJaC1KeFZhdEI3aUp6QjJBM0xFQW56b0laZGU0REJHRFB3RG83ZTNwODFfTFNxZGRaT2d3OEl5dXBlZU5CRmZ0eXgtakxUV2t3?oc=5",
+      "source": "Ecns.cn",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T18:43:23+00:00"
+    },
+    {
+      "title": "Enterprise AI Governance: Build the Foundation Before Deploying AI - สถาบันบัณฑิตพัฒนบริหารศาสตร์ (NIDA)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0ZfQXR6azh0MWRMWUtXeXRjaFFHZV8xVEdGZUJOWjJnRWZBTFZVanN1ZW1PWUM2NHlxSlA3d1ZaQXltQjBROEpFSE44VjFmUndIeU4wdXJXR1Y3Y1FXazY2NXUxbURHd0ExWk1pblpVRnpFdk5SdHVIVUZPTHNxTkZXLW1zZHJJV2U4TQ?oc=5",
+      "source": "สถาบันบัณฑิตพัฒนบริหารศาสตร์ (NIDA)",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T05:45:13+00:00"
+    },
+    {
+      "title": "AI Governance, Explainable AI, and the Future of Compliance Management - Complinity",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWjMxT3pZVFMtbDFEcWFNalBrRXRlZ2U1cmxuVW9td0E0NnJQOG9GY1FaSVV2VzFUamxINnFYTjBRaDJNY2FSQUJfNjJoZ1daajFTMEZfd0w4YzBoNEpjbDVJLWM3NXpFWDJtYkdqLWVuVmFidzV1M0hzWlV6MXpnaTZrWUFUc2xaMUl0Z1dNWHgyTVJLaEcxSllqbTBBLW1PdXEteFd4UmVfXzlM?oc=5",
+      "source": "Complinity",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T11:39:45+00:00"
+    },
+    {
+      "title": "Polish Company Law: A Founder's Guide to Digital Governance Costs and Set-up - Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2JMOFF6bzczWWZYREpjWmo5MnprdkVOUndncnZLZ0ZaY3BtRmRVUUhiRi1zY1VDZXM0Z0xBd3E3c1VQc3o0enp2ckVvblltWFFPbl9hb0ZrM0RKNWpTRlcwaTdxakx2YUFGVUF1LUVYdk5NX0VKZFBZR09ERWFEbERjMDhKWjR4ZUdpZEhIOGV0UEd1dDNz?oc=5",
+      "source": "Global Advisory Experts",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T04:59:10+00:00"
+    },
+    {
+      "title": "Governing Together: AI Governance in Pakistan: Policies, Progress and Global Relevance (w/ The AI Collective) (w/ The AI Collective) - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZVlmS0R0MlFfNkwxMkc1UEJQUS1DNEItaDZvdTA4dl92cF9wRmRCVkY0T0NYZXE2QnR2SkdnN1JadmltQnZhTnVDYlJoUjBvTlRDaXVTdEg3S194djFnUnJqaXR4aEMxM1pWVEd4S251ZEFVX0ZhbXRHZzRKakhNZEJGU1c4T1RnQjlkeUhYd3haOWNQZUtmVGloSWxOMFFPWUt1anVRMXg3ejRiMUFzY1o3UWV4dF9SdjZtSEFseDVXNnkyM1ZDLXVTcTc5Y3lhWHNVYWxkaHNpV1dWVVBNY1JVVERmeXMxTVBPaDZWZmFnbWdtd1FVTV9uYW4xV01HYWFMUGN0RlM4ODROODllemxtWnZydWVreUJzOA?oc=5",
+      "source": "Superpower Daily",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T10:11:08+00:00"
+    },
+    {
+      "title": "US Tech Policy Toward the Middle East After the Midterms - Arab America",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU0FuN3lYM1ZBQlFIeWpVTGZzSHIySC1SanZHTi1RaFVqTjVvc0NqTWpCbnROREtURnh5TnZBTTVuZGJXem5MMWhiSXBEbmpFb3ptWTdpS1MzSHRTdVBIREhVVWpSZXF3REtrSE51dUFQTFlSYm9pUVlNR2t6eTgwaktlU1kwQXNZUGFORm8zY2IyaGRYeHpV?oc=5",
+      "source": "Arab America",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T07:05:36+00:00"
+    },
+    {
+      "title": "AI governance must remain democratic, humans should not surrender free will to systems: Anthropic CEO Dario .. - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRFNTU1NhVGVMTndBbTdQTXBlN2d1NGRMMzJldUxhUEd5MG5DcVp2X19SOVgwbzlIQXlLWVVUSzBMRzdhR21PM21aV0M3X2VXRXpid0ZzY3J6QjhYVUlLc1BuOGxXUDBNWWQzdDlYTW5aV1o4UGFRN2VxcEpWYnpONXM3MHNGY2JOa0kxN2xvNE1JNmxwWUx3Mk1lOV8ya2E4UGE0amdxVXZCTEk1TjgxWF8zS2lzMnAzVC1WamdTOWNRZDNSdklZRHN4UFh3WHNVMzZxSmQzOGJKeklfU1ZVR3JObVo4eGFQZUJEUU8xNUtXdTZibFJPNk1XQzFwR1ppcU83SWNONm0waXpDcVF6MUdiXzHSAZoCQVVfeXFMTXpILVBkdDZNQ0pCZDF3LVhCWUlyaUtmdGthSmhBb01mdXpVdm9hLXlGVE9rUkd6NjFSdlh0OWxGdS1qeEZaX0x4VGt4LVE3bXgtRnFPR3FFM01DR05yanpyVGp2bDEyajZzM3RURnlsWTRqUnp5RnFObXpJM1NVWm5fcFRocEx4bUFma016STRRR3VRODEzTzZ6RzRaUlZHQ1VoQTg0Q3h3Qi1jQUtCYmZnN1E4RmI0VDJ4Rk1Falp2RzZudkd2ZTJBVG9tZ0NuQ1owd24yNnhPMEVodEJ0d0ExTW9ycXgwcU1yU2RjdU9kS0JYdjJVMjUydEdZdGk5ajF5WW1hRDhodGw4ZEtQMm1vNWxFQWdaV3Z3?oc=5",
+      "source": "ET Enterprise AI",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T14:56:55+00:00"
+    },
+    {
+      "title": "AI Governance: 7 in 10 large companies report AI risks, and JumpCube shows it can be adopted safely, fast and seamlessly - EIN News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWElLNFhORzBhUzNHd3JlLXUyTVdCWHF6eEZDX1lpRFlWTTVPQ0Y1TVRyTnFWRDdndGlsWkNBLXBaRXNIQXZ1OXFpVVM2cVFyenBXV3Exa3NfT1FNbGRMaFFSdFJvNEw1cHVnNDhGRjBZVm5EVWgwY1JVOThjSWNKUElmX3BLZlFWZ0dLcVJhZUVfT1A5dW9oYVNjeVgzMEk0c0tOVjJQSmdVV2V1SlpFY0x5MW5hNDE2c0t1Tnp2eV81V2Q0WDBNU2U0czlUay1kWHh5eDRyVXpEd1ZRSmpFX1pFeEZwUXFXTkRqTG91cHk?oc=5",
+      "source": "EIN News",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T05:35:00+00:00"
+    },
+    {
+      "title": "Thailand: Strengthening AI Governance and Digital Identity Interoperability - OpenGov Asia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPajItVndHczFPeXR6T2x2Z1hDOTdvdF9QUFcyc041VkR5ZzJIeGFiQ19QV3huRGFkQmRfZ1ctd3dHeDIxaFowZm5CdEJXUEswOGNJeDNwMjNXeUxyOFB4S3lNY2JpREFFZUhsTnoyMnZqRlB2ZFpqdXVMdGk5RTlVVG1LMDRlWWdQSUVHOE10bTBIdUFacTNfdG9VYUNaWnhx?oc=5",
+      "source": "OpenGov Asia",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T17:52:22+00:00"
+    },
+    {
+      "title": "VORTIQ-X unveils AI governance scale for institutions - SecurityBrief Australia",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVJMd0dBdTV0eVB2NTJSZDQ4T2lQZUw4MnIxQkZUNUtOWUdISXd4ZkplUkZWWDFTSlJuTEZEZFVuMnFRNnAzRUh6QVVubUdZMWNOWE9RTC00NFFLblVMUFlZc1J6YkxaNUZjMU1HT3VVOHZPam9lbEItcWtGdDVGQXpWS3kzdDJicXBrZEhscG9HZw?oc=5",
+      "source": "SecurityBrief Australia",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T08:00:00+00:00"
+    },
+    {
+      "title": "Separate missing evidence from unfinished AI governance work - IT Brief UK",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFIzUk9lMWZHdXo4TnJOdko5ek5JUUVLZDRaZEZTci1mLTZjc0ZfMVZVZURqOXRuemF3SkJNWU9mNGNza3pSbnFGbXppbmFzMzBBVVJxZmVNS2tLcXVmY3dYM2RYNE50Q1RJYlVFdy1rM2F5Yk5mMWV4OWw1T21ZaXY3WmtSNVBRZl9OWlFMMl9Fdw?oc=5",
+      "source": "IT Brief UK",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "Nvidia shares extend slide as AI, governance concerns pressure valuation - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbU5kNFpJOTNiTmxZS2xtZjcxcHdfZ3ZCNDFDYmxhQ2dTUFNHZ2dTclljRUJITW9tZFpBSlpYMjZBVlNVYlR1VFRDTEh6M2Q0eTI5X3lGRk9zRng5N0g5WWpDRWNyZEc4RDZaenNFdFhDamhQQW5NQ0p2THp2dWRFdDBNTmh6MkNSZnBnWQ?oc=5",
+      "source": "Traders Union",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T12:41:34+00:00"
+    },
+    {
+      "title": "India warns against using tech for strategic one-upmanship, calls for inclusive AI governance - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0FHRFE3T1lnMmloLVY5R21XLTEzTEM3aFkydEVRUGIxRXBDRFc0bDBad25fNGd0c19TWDZEYjBVWHFNd0xNdURyNFE3NnVDTEVfa1FsZV9fSnY4eWtxU1hpamhMb1VGLXE1UjB6UG5zT2lBUzJ3cnNuYWg2eVphNHdkaTZWTHhxYU1IbkpkZDNBV2Y0RXVYY2phRHZOcTV0T3RHcmxXZm1SQ212WlVKMnRJS2VLbmpOaTk0VkkzZVJjUzJfNmhTOVhzRGR4dFV5YjQyV3BpYWljTXNpU2g5ZHNUc2Fxd9IB7AFBVV95cUxObFo5ZEpUUktYUGJfOGliZ0U0ZW82cFVXT3ZqQ1dmNU9tYzJXOEE5MXZVdzlvcGpZN1VtZEgxUTcwZEUycTIwa1ZxMF9iZllWdzgxb25nZHYxdVJNM0J4czhKWUVtbkdpd095RVpQQVZSSVR5NE43UUpOXzFHUW1ibjBPME8tT2FUZXNNaFBnenpRb2RMMk5EWnp6VVBRN2tDUEZfc0JkM1Bwa1hGV1doMEFxNlBSdzNtQmNlNTFwTE9iNVV5Zk5rUHpOaDhsZTRVVEJISTBIcEd5QW9IVFNOSzkwUGI5VGw5WDFjMw?oc=5",
+      "source": "The Hindu",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T05:23:03+00:00"
+    },
+    {
+      "title": "AI Governance Bill to Supplement Existing Sectoral Laws - SME & Entrepreneurship Magazine",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xZkVtTzhrN2NXYjNWci01ZFk3WkY3NlllUmtBXzByMFNWTUdOdU9VOTlWRDFXZmZZX1dWT0dSejMtMEJmaHJBUEo4MzE5a2Y1UnpKa1lrR1FaeXd4SHl5UEVuZjBKV1R0eDRNSGlEck1lTzJPMTlyUURRZDd3Zw?oc=5",
+      "source": "SME & Entrepreneurship Magazine",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-27T10:00:00+00:00"
+    },
+    {
+      "title": "Four Universities Co-Host International Workshop on Technologies for AI Governance; LU Plans an Institute to Track Autonomous AI Economic Activities - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPTlFNVVM1bkpLZUl0LWtkMGdrTm01NEc2M1pMTnc5UzlIOWtvd2puUno3LVlMZ1hHQVVmUzBUTjZCV1NtVGdWa2JYR241QzJEa29penh5Q3VkeHBKMm9RWFhWZTZ2dDl0SllRNW5HLVZGVk9IcVJndm5NaHpCTkxWZXgtZHV4RGlORmNlX1ZfQlVLVGp3U2MxTklGMUxCanYyQ3dyalpTUmlKZzFXZ0piajlzcDU2WVA4bVdJa1k4OG5NTmJwV3dWb2s3NHlsWE91Z24wZk5ZbzVOUy1QTWpBTWltRGJoeDF3QlExRU5OQXVobldHbm1sNWx4VklENFNqcW5iZExMVHc3U1pnUGthSHVlMG1XOENZNzdoSHZZaEFMTDFtRUE?oc=5",
+      "source": "巴士的報",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T04:01:31+00:00"
+    },
+    {
+      "title": "The Morning Show: Rules before scale: Islamic crypto, Jurong's office test and AI governance - Asian Business Review",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVXQ5SEdyNDlnakVlam9RcDBnTFZoZXh5UkFjT29DaEdhWmF4ZFFSUWhNLVJ2QlcteEkzVEljZWl0WGNaWms1aVM4QW5zbkpwV05uenp4bjA5aFViMk9TMHJJZmNjc0c3dFN4Yjl3bFNaVGl3WHF0bDhNZmhPanRvUzFxb1h4TmpsbUJfU2VscjZHejl3cm5uSFBkVkM4RFoxNDV2U3dkV2tZOTNtN1dwVlg2ZWZmTTA?oc=5",
+      "source": "Asian Business Review",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T09:11:00+00:00"
+    },
+    {
+      "title": "AI Governance India 2026: A Practical Compliance Checklist for Businesses - Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3B0RGpfeFhkZVhINGVRNE1XY3ZSY05YRlY4dEhrTUVJUHJ4d25SWkxYMFBHcjhjZWt3UlozREFCVV83a0lMRlo4VlAzMW56cWhDeFluMjkxeDFGbWV4QUhhLVFMSFY5d1NucW5OX2h4aTY0Xzk5V0pMZWNvM0ZMM3BqUTJ3UlhxbDNkaw?oc=5",
+      "source": "Global Advisory Experts",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T09:09:47+00:00"
+    },
+    {
+      "title": "AI governance framework aims to strengthen business security - ITWeb",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWZtZnFYUjcxR3hSZkF5ODAyd095Q0VTYldaeEduNGpuWTNqVnk5NmJubjE5Q3M5V3U4S2ZRalBYU1M2a1Frb2U3UURiMXNxVGgtYUs4SlhVNHk4a0tFb21PcWxvOURfMTA5NXFIWGtwTGs1VTFzRlAtbUFKeVd1WkVsUloxd0x4S1RaY3Exak1BdjdIcHZXcU96a3h0S0JSUjNnSjlOWTA5dFEtZlE?oc=5",
+      "source": "ITWeb",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T09:45:00+00:00"
+    },
+    {
+      "title": "UN Co-Chairs from Saint Kitts and Nevis and the Republic of Korea Launch Preparations for 2027 Global AI Governance Dialogue with First Informal Member State Consultation - SKNIS",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbHJ0MXY1dWxjUU5zWmVMQ3JQVFVlU3RRUkJPTFFrcXF2X1g4WXJNbnFibHE3N0Y1SzZucUdkeE9YMHBMaDNDQU9jZloydFRnVkFfN2VaR2gtSThSNTFBd3BqWnNldkZ3YjE3ZHRJM0ZfRkZ0NXZ1dEh2cGZodElvWHFsWEZXRUxNWng5Tl9vU0NUX2NfWTZpOGtGbWI0QWZVekZrVG8yd3NRUnQta3R4djh3MDVPM1k1ZWVpZHNYQWJ0cFMza2FldkxTcXN4X1ZsSHFoN1drZEdnQ2ZCcWNYNHA5QlBDT3YxbWVGTEJVOFFSbkZnSWtjbGRwMVZZcEJmeFhLcUhpYmtScTJ0MWtIWTVzdjNLczhvOGtIWEcyQWFzNlZicE1mQ2dBWE5DQWM3?oc=5",
+      "source": "SKNIS",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T15:50:00+00:00"
+    },
+    {
+      "title": "\"Automate tasks, not democratic responsibility\": Council of Europe helps municipalities use AI prudently - www.coe.int",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYldjQUMwdVF2Qzlwd0FPWk9QbVVqSzZUQjFqZUdyWW1zWUZFTnRJTlp6cnFTSy1WdGlaU2thYWZfZVA3WWlQWVY0WkZSSTlxTnNUa19MYktxbkktQnJHSTF5Z19WTnJ3dFduTkE0ZlpTR3ZOb3R4NFdSWldCR0xhOGk5N3I2T2ZHeF92X0R2TU1ORmVaX2NNdk1acUktejZkXzU5R0xJLXY4WktPdks1eTg2MVpSbWRCUm5sMW1OX0p2VEdQUWdWWDdSMzVmNVRDZGxoS0podXBiMnVzaEs2YnV3YWZVOTJjdHc?oc=5",
+      "source": "www.coe.int",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T19:32:45+00:00"
+    },
+    {
+      "title": "3 Stocks for Investors Tracking AI Governance After Nvidia’s Rebound - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdkljOVYwVGNoY3pEXzYxTEpnR0RjeDZSX2ZOVWhVZExJc1M0N2FNX1h6MUVTUHptTjFULTV1M0NZZnlLQ01PWFpwYWdqZ0xoMl80anFnR0hCZzNtRjQwVE5nN09iSVRPMnUzS2V4eHV1cXJnTTBwMDRROWJBY19SLXRBc3Rlc3RVWGowLXpKZVdMQU9DbnlXbG5vVTQ5SjNsbWRxUkp0dnhxMUYxWk12MHZPeU5WQ0Q0OHA0Zk1KNNIBxAFBVV95cUxPX0dMbmItQXJvWThQWTVSV0FKYUVjRVFlRDhzWUFYLU9sRF9mUkJLZjNtOW53VEtGUm5WcXRjUzBHbnZHX3NoVlVSRE80cHdHMThUTElqeFRRWEE3alB6N0E3WDBSdWtDcHE2M09mUVJVNy04N2h2MnIzWHNIRHlDcjhmbG1UZzhlMFhoSEFPYzVEaXJSRjZxcFBiQVk5Tlgyb0ltUVZoVWQ5WmJtUlVFV2d3Vi1Ha0pZQzg0aHN4UF9HQjFV?oc=5",
+      "source": "Simply Wall St",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-24T18:10:41+00:00"
+    },
+    {
+      "title": "Council of Europe Urges Responsible AI Governance at UN Security Council - Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KT3B6UmVZWHBrbHVsbHRTRlNnLUFKQjZFY3FEUURiV1FMXzhjcmwyMWE5dElGMnZZNGxXOGhKQlhpWnFubF9ZU1lWRFlfam1yVy10Z0Utc05NODFCbXRMZUN3M3cwZVF4eTVWd1I3NElseU45MkJ1anJ6MFJBMXc?oc=5",
+      "source": "Mirage News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T13:30:00+00:00"
+    },
+    {
+      "title": "Who owns the agents? Why marketing and agency teams need an AI operating model - The Drum",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2ZZS2lzSEphOUpXeE92dkJlRkFXOVg2ZjZmQmpOc215b3hGbzhaLWk0Y1V4YUZqRGE5VmU1c0ljdkZGaUN4MzhZcEdJRFYtZ3VvcXh4cEZHalU0eHJpTm1CSk9uUkZyVV9Va1BSVXJrUzN6SnN0T2oxNFZsZ290eFVBT1FwSkpWSUw2Q0VCLWNLZ0s3UUtZbWhkd1ZxaUNhRVZibl93U0l6UQ?oc=5",
+      "source": "The Drum",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T17:23:37+00:00"
+    },
+    {
+      "title": "UPSIFS Workshop 2026 AI Governance: India Plans Responsible Adoption - Wansom AI",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1ZIVi1xR0lab0JKRzRRV25McS1MeWpQZlVGeXJoZG1IZS15RkppTmVxLUlEM0ttQjd4TTlGZXRUdDdDbGctOWhuZFlXSHhoaHBLQnpUSDRRREdMZjV2ZExiVkFFYjlTZGd5SE9ZUGRBU19WM2E1WWZiekhVUmJ5XzZnSHJrZDhISk1yNnJZR1djUHNreGJvQjRZajlRTmZRVDQ3YXdtLUx3N2dWcXJVX0xTbm9IalNQc1owWVJn?oc=5",
+      "source": "Wansom AI",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T05:30:47+00:00"
+    },
+    {
+      "title": "GTA 6 Launch: How Gaming Shapes US Tech Policy - New Wave Magazine",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWE8wS1N4NWNrbTd0NDVFRHEwLWlscmt0UU1GSmQ2dmRNYVlxcHpRVkJSVjBYU05yczVBUl8xMVV6LTlyT1pMLXUxMUJTb2tiTmhtUkJfdlhYbjJ3U2UzWHQ0QWs2V3ZNOXRmYWFzTHpqS1Z2dGZTWnlQQ000Q19Lc01jeFJtRktaMUJaQ3FUcFNReGFqVVJxdERtaVJrOW1RdHdieWtOOVFORVBKNTdPcWJSdURBUQ?oc=5",
+      "source": "New Wave Magazine",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:22:14+00:00"
+    },
+    {
+      "title": "AI Governance Spending Could Lift Willis Towers Watson Stock And Its Peers - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUm1odGdzY1BiR053Vk9DbWF5djNWdzAwTlhNV3RGeHJGdnJMN2dpcXFJVm9SeXZ5RWtJX0FyNzRLek83dXprdHVjWUpCdjVNNEV3WGhzM3NaYzVPdmI2NnlrN1RtQkxQX1FtMFpNSnNtelY4TzBTRk9EZkZkRnJFYUxSZWtERDJsVHZWUnpERlIxV2c2SDZ1UTV5MXJwSHBNb3dZdmxFQnVSQTdUQ21pOTBOVVdIbzhMMEpzRkFwc3ROZ0FwSDgyVE5mQjRoaXJEN3RvbjFn0gHbAUFVX3lxTE04cHlOUVQyczl3QzBoVjJOMFlsb0FocXR6c0M2Z3RfbmtPZVk3T0ZibGJqV0FQMXBUdTVCUDJlS3BCMGp6Tzg2endILXhFN2lONkhWUWktZVR2MkJjYjgta1djZUdiSzJIMC1sTDhJZFYxRU91QjU0U3FZcC1uTUdGYU9OUFdiOUU0aXVJbXBhLS1Cc2ZwRWpTUUlONE9kTVJncjNTSGxpdHpzUV9INEJtNV81bU9zc3hQSUZrRVRvZDdrSE9uX094T0J3ODZiSi1tYklidVB4WWFnMA?oc=5",
+      "source": "Simply Wall St",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-22T00:12:13+00:00"
+    },
+    {
+      "title": "Nvidia (NASDAQ:NVDA): Leadership Returns to Focus Alongside AI Governance - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMWFzVmxTWC1JMnZrNm11MnpVOWlyeWQtY0xhYlJEOUhYRXF1SFMxanMyeHRSREtzYllJM2pCNEhId0xHcFQ3blVab2kzN0dVNEROc1hwZHpjTXpKVENzWDhKcmVXNUFVNlE2NnZSVndjTEc4LVM4OFBMUUlGMG9oeTdFS1RFcFpqUUdkczQ3ejVtZzRCMzJVRmQycTMxaEtTMzZxLXNDN1NncFlrTFl4bjlVYUcybTRYenlKemRR?oc=5",
+      "source": "Kalkine",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T11:16:00+00:00"
+    },
+    {
+      "title": "AHPI calls for trusted, interoperable and secure digital healthcare with strong AI governance at InnoHEALTH 2026 - Express Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTlVNREFBSWlWU3FQYzZXZ3VCbGJhenFFR0Y0R0RBMWFRSElIc2FWeFh6M1JtXzhDU2dHX3hBU0Zvc0JpU0J6a2g3MlRlZUFCVVRqcUJ2MVdRZ2gwbkhHSjhySndLM21aeC1aZ1FHd0tzWWd4RnNZM0ZIbkZNdG5qSWZVRklpRWk4NDRoVkJzQ3I2a05PTXZleVJMeWpqNXQ3N2xmWU9oQnc1b3FQV3YzMGtCVktYRWVHTnlpZmZJNlpNUWw0Zml3bjVmaTRsTmlUdXBQbTA3aXRFX0x3RFNkZm9WbWROTzJieDBkem9R?oc=5",
+      "source": "Express Healthcare",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T08:46:38+00:00"
+    },
+    {
+      "title": "PM Modi unveils MANAV Vision for ethical, inclusive AI governance at India AI Impact Summit - DD News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSWZTWk9DWnJnWjRyY21SZnBqMmw0RGtXTnluM0RoaDhDZjd4M01RU195TzVnVi1JWkJMcmlIeU9PaC1JTTRZODJVaFVVd2M0Y1otaGJfYjY5SUxCWFJQQll4QjlhRUZVMDVfT0ZUcmc4Q3lKdnM1amZXcE5oNEp6dEpJVUJYTVM1b3ZDbEluOTRuTDhVMk9meUpMU1NkS2p4TmZxRmFldTh0cWhELV9LTm5WbzJkclU?oc=5",
+      "source": "DD News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T06:34:24+00:00"
+    },
+    {
+      "title": "Nigeria advocates risk-based approach to child online safety and AI governance at Global Privacy Assembly - Tech Review Africa",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYkt2T0pGYzJScWFZY2UtMWNITThzZ0VJNmdibDhlSHZNeVRkTFlqMVN2UlpmWkpINnVRR3F4RkgzZ3NzcnRmeTB2ZEdlOVJVVXBkR05pamM0Z2dKenVub1BtX3U5d0xCOTRsVUdRZ05OWmQzWmR5SkZJMXZKUHFhS0lLdGpNYlhGZnFSbzdZTWR1UnY1SGdvZkgyd2YyWlo5Nk1iazI0YjV4VUFDY1BTT3EyUWdhOTVDMWNwdTl4cnExaDFQQWhmMjdCS18zZUpoTnliU2NPWFJLQklo?oc=5",
+      "source": "Tech Review Africa",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T17:39:36+00:00"
+    },
+    {
+      "title": "Namibia: Outlines AI Governance Framework in Digital Strategy - Wansom AI",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONUFvWDR1UWs3dVhyaTBiREVScTVxQnBaMWpPYS1XU2Q3YmRYX3c0dVplemhZVzBHYUxkbG1hOGZ0M1Rnb18zMTlWdXg1aWZjdHRONVBtUmxjZkxTWVdlRFphWVlScnQtNVZzdWotTkJFOHhoSWY3SXA0SWtHelIya2FHWU85cWNuX1U4dktlQTRmdUZEZkY1S24zZ3FLVDdFOEVjc3ctRlVLWEU4UThBU3FfTmZjN2hJMWkwQQ?oc=5",
+      "source": "Wansom AI",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T06:00:00+00:00"
+    },
+    {
+      "title": "Four in five developers in Southeast Asia and India now work under AI usage limits - ET CIO",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWlBvTUdHUHZIQ3dqZm9oaDd4TnhXRFgyNDBlZ3pZZ0h3RUg0REVwXzdkUGtwV1pFTzdjZjYwYTRmVVZ6Ykw1NjM0YUZqX2dMeWY1ZjAyVEJYRkh6el9hNnBMWEtyb0lNZzNxaks1OXUyLXBtbkMwR1FqNFdrenUtb2FRUFVaR2xyRVhSN1pKUDJGSXRhSmhnSUZLZnh5ampwZHdSVjhtWHI4Rm9yakQyeFNsM20zWWZCaHdFbHRYc2VFSFJJSkp3eF8wQV80T216WHN4NDFqa2Ftdi1oMEwzNUJfNkN2cHAwY285aGlTblhGTGR50gH6AUFVX3lxTE0wUlMwSkIwOUxadjdsclhLalVvWDJYbjdsMWJZcVM0WTV5RFZyQWVwazRKaFBUWUxwNVZlVFVSMVhVUTB5cldVRmlsdEVZZzBTaVkteXU2ak9rYmdYX1FQMEx2eEVVYVh3cGY3a2tZNHd5NGxTaFBPc1pjMGxHMldlUndIMUNVb3IyR3JmREtJeVYyUmlEaG9YMC1tYlVGZ1NRRzRndndrWG1SRDYzRVJIU3VSM2pzSThacmtIWndUeGhKYmRTOUdVbHlnaGl3eTRUSjBjb0tad2prenk5NlRqUUltWlA3TUZoZUZvcl9CcDZmTmUzdmwtVXc?oc=5",
+      "source": "ET CIO",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T08:30:00+00:00"
+    },
+    {
+      "title": "Kevin Joseph discusses AI governance, change leadership and legacy at Old Mutual - CIO South Africa",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZG9sYm9mMEFNWUFrTzdyMkF6QWk1U1VhWHAyNnA4SVpHMTNxMnk3b1Y1ejN4QXZmZG1scWtyOFNIN25rMEdobzBiNXRIcXlGY2N0VWlhazVoTFlaTmZKWEJOR1pzQ0VCX3M1MnB6a3JiYzBWeUplcTROX2lEZ3JXd2tuWkt5cWVCNFdNT2ZBODl1THc0c1hTVlM2OEp1Ry1aajBuM1N0X2EwUUNERkJj?oc=5",
+      "source": "CIO South Africa",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T11:17:14+00:00"
+    },
+    {
+      "title": "Tech, policy and investment leaders from 120-plus countries meet in Dubai to drive clarity on AI’s shifting priorities - EIN News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc1pHNmxrTzJteEdwa29nREk2bFpSSWZBWVRRaXg1bHZwM2MzaXNOcXhPdnJHbExLNjhONm9uN1A1NXdsWThBdjhJeWp4b3ZOcUh0YnBISmxWZVhJUkJuMUVpZTFNRUFRSUVaTXBHYWNpZGFwQXFvejFBZk92T2VBRURKXzhOM1h0WU5lanVUbVRDempveHVMRFo0UUhtY3J1UjJOYUdTQnVON1VheEdQZ1RaVW1JREpsdU1NV3lFN2FMaTZYdF9ZdXpEQnNuZEhXM0ZiMnhYVHVEYjFNbXBJS01RY19rdzU0eHU1RDdtUHE?oc=5",
+      "source": "EIN News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T12:59:00+00:00"
+    },
+    {
+      "title": "AI governance struggles to keep pace with bank adoption - Singapore Business Review",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORnpwV283Q0V1YlZYMEFLdWJoU0tYVzg5UjF0RnhtM0hKcnpCVmRTSVJJeEFJeTk5NGFKT1lhb01nLXBvdmI0dHFPblZBTUp5SDVxVEJNWGdjYUhUeXcyaS0yZ0pBSVZtMEJnaUNKaFBMQ0hsaUJycmNDTVN4MTYyXw?oc=5",
+      "source": "Singapore Business Review",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T01:12:27+00:00"
+    },
+    {
+      "title": "Maharashtra aims to complete digital governance reforms by January 26, says CM Fadnavis - ET Government",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaGFDMFd4UGUzelJ5RkkxbFFfeTN4NV9UOEJSWXBCQnUtUV94RWI1TzdGYVdWQmk1Tk1iZFF1NnJjZExtcTNQS0otdVpfbmcwLU9DNHpqWUY2WWEyeER4QVlnN2ozNXhVYjU3WEhpeHA2RHhyeDQwUHBtNXFwMFFFdVlNcTFCOHFkUlFTSUFyemdiQ2RZM0U3UUlDQ3FtalpNUkhnQ1RyQXpQWW0yS0xjZkJOdnZpT28yci1YWGFrYXBYWDZuNGlOUkhXNnNxc2hXQWZMVVhJdGdTb0E0MWJEZ2xZVTNzQUdzQzIzVUFxVWlYQdIB9wFBVV95cUxNSWJ6a0RDTk5ja0NRWDNwYTNlaUROUTdKZTRfbjFXRGNoZkFfTHRTMHRyM05oQWEwYllSbWk1empRQmpndXRUVlFmMDR4NFFrYVAxVFJZTE1UNkh4NzRNcXpJNUhoOFdoc1RvcGh1RVZCNENWN3RCSEJGUHUzWUhGUWNPYjJhN2J2SUdTSnVNT1pZdHktWlMyWkRBYTMtc0hjQy1KeUVER1l4NGtCdmJkSHRySFpWeWlQVlFWLUVtdHJCcGRDaVlvUFZMZk1SY3pqcUVsZE1xMUdRUVlCQ3hkR2JuN3o4ejYtUnlhU1UtMHdmLXhlejhJ?oc=5",
+      "source": "ET Government",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T16:18:20+00:00"
+    },
+    {
+      "title": "Belarusian MFA sees potential for cooperation with China in strategic planning, digital governance - BelTA – News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbUJiUEZyeFNVV0dGVmV1XzY0MTBjdmtfcmlpMU5uelJHazhhRFFyVldOZW9PT2hfTy1zRWx5MXRNVm1YLWYwVU5ZZ3RkUHBMelEzUnhLbThrbzVrdDdGZUhjNm53TFVxSnZNcWY4dUVkcHpheGRPRGNpTEdTSXM3RlpndV94X2FiOVpoNDQwNHZMcWVyaElPQjFZUDdEeWFlWkViNnkxd3ZpWHpZZlI1WVl4TXd2NnBxS25KZm5wbGpaeF80TUxJU0w0NGxWNkR6ckFwZVpSWUFGeWRZZWc?oc=5",
+      "source": "BelTA – News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T14:18:00+00:00"
+    },
+    {
+      "title": "European Parliament Supports EU Cities’ Bids to Host a New UN Structure Dedicated to AI Governance - Informat.ro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSzJQcl9DSFhIbHdZQU1jbnZVSURlOEtrbWZ4TVlUY3BVU2d2MlpBdGVDV3hBRkxpTVdvQXlTNkt1NjdRRmkyaFhIdlVaenhIcExSSV9GSkVTNXQ3MzlnTnQ2RFBPSzQ5YlRxOWJib2dVdlBjTHI5MjhJc01IYVZOTGNDOHZpclh3NzFISHRnaHVJME5xRHlpTV9VVnltNGtiamhrZTN0LS14RWtWc2lBbGgwUXoxald0OVVzUkVZcWFSTklYVHlDc0l3?oc=5",
+      "source": "Informat.ro",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T09:17:56+00:00"
+    },
+    {
+      "title": "H.E. Sam Sethserey Delivers a Presentation on AI Governance in Cambodia at the 10th Regional Symposium in the Republic of Korea - ក្រសួងប្រៃសណីយ៍និងទូរគមនាគមន៍",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNHEtTXd5OHRSam9keEw3SEtVTGc3ZndDdWhvdG1WZkRtc2cwRGRGSGZ3b2UtbXBBME9KZlBvdTRjd0hhQ2J4ZzBkR2d2YWtRLWpleDZGNUNFQXoyTFJiaW9xQ3F4TlVKRktCRjZlRXdWMWhiVC1GcEdMdkRJV2JtNng3QTEwMlBYaW1DVDFkZTJMQzBrLUc4R21TSFlWcmR3enQzNnFzWUJWc3BaUHZqMFB1X0tlQVRYZUxKT2ZDU1ZaclpOeWNQQ2xwVVpBSXJYOHhXb3R0RU1JVE5CZDZsVHRzaVFZcjM0VzlrUWNXaw?oc=5",
+      "source": "ក្រសួងប្រៃសណីយ៍និងទូរគមនាគមន៍",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T07:48:00+00:00"
+    },
+    {
+      "title": "Geneva: Morocco’s Experience Highlighted in Discussions on Responsible AI Governance - | MapNews",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUC1Fb0NPR0kxVGV4OVlsUXJ6REs3cmQtWUl1WTFQdHdNYzJJX0VmQ3lKNm5TZk5wT3FFRFdYWXFacEJXQWF3bGZCcllod0dIZW5Qa2ZhSTBsM1g2TmV5ajFYdkRiOWlBS3F1OVpOTlNkNlQxRDIwOFdTVkpYTVdXWnY3MU1JMXRLNXNud2lwd2hrcXE0dXFsYTd0QkZXN1NVcEJOcXRtTWYyTzdwdUtibm9hZC1tckpTQjNpZWZILTg3NDhYQXlj?oc=5",
+      "source": "| MapNews",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T12:01:03+00:00"
+    },
+    {
+      "title": "Singapore and China deepen digital cooperation on cross-border data flows and AI governance - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY0lDVWhUS3BsdjVuS0ZLYk9YYXVZcVJtbU5oeXdiWmpqcXZRUWwxNXJNLWZwS05qa1BleW1HMFVMOUY4NHF1ZTBwbUVqNy1zR2FRTDBwUmlkZ0ttdHZqdEFHOG5nN1Y4S3Fma3dtRmJKVlM0cldjUHd5eWEzc01Fb25PUVZFX3JfUnF3TGxMU0JkRlNrQ1E5QXJhNUhiMklYck5sUUlTSWFwem1OYlFmY2ZiYTRqc3lGWjlVVklFRlgza0RPNEE4QVRubVE?oc=5",
+      "source": "联合早报",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T09:54:30+00:00"
+    },
+    {
+      "title": "University of Dubai, AIJRF announce guide to agentic AI governance - www.wam.ae",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUg5X2tISmozbzVZQURsVGtMT3Ntc2JOd2JJbjA4TjV2YXNxZExRVHJadUlPdUF4WmhVazN3bnlFZVhPdU5MZlhFUFgwclBNNjhLUHRESlExSVZlOXR2SGN6VHFIY0pjLUp3OEU5VVdpbWlpbW9oVGc4ZEhxQ0FBR1NvdXZPOEZHUXVn?oc=5",
+      "source": "www.wam.ae",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T07:36:43+00:00"
+    },
+    {
+      "title": "AI Governance Bill will introduce incident reporting mechanism to identify emerging risks - NST Online",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEszWDZ1d08tcUc1V2QwVmlJTjRZYnZvdGcyaW1JVVhVcFdUaXBKMC1vODB1Q3lRVnRmRGFCSWhuZF84cE96c01ocnNpNUNNMGNpUEZKVFJlRml2b3FMc3RYellrUEdNMUt0ZWZWZEZiVUltOGtJS2ppZnN5ejZYZi1vQnV1N1JucFAwSDNaVHFqaG5GdzZEM0tVZEZObHNMNDkzQUJKdXdSZTZUWnhDaDkweUlVX2czNkl4VzFiONIBxAFBVV95cUxOYVBwUG42WEZYT0ZGXzVOaFVwWXJkQ0NKY2RYSlVVSFl1UnZoblZmNWtfaWtFRjFjdEV4TG9SZFNsNFNzeC02YXhLUGJ1d0NYcktveEEyMVU5eXFWNy1zV0ZsQXNJTUhuMms5ZzVGNnF5Skd3cDhPNjhUdi0wUHpxdkFXOXgyWXNOT0F6cnJPc21IbEQ3YVVSWjBxSDh2MGFIX2Q1aFA0VmRTOUs2cFVNSXV3Z0Nwdk9JZnNaUWhmUnV3RU12?oc=5",
+      "source": "NST Online",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T10:19:53+00:00"
+    },
+    {
+      "title": "Anwar says AI Governance Bill to complement cybersecurity, data laws - NST Online",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDhYV0Z5LUxnTm5LUENIUnhjUExYX1E3M1NqY2VLY196VGJ4OHlwc1VVZVQzUFBTdmxRcmxBYnM3N0NWeE9IdjVCUGxJSjJhUENEaHB5WS0teUhib2hXcUFKSE5Va2dtY3NfeHNUVjVBWTQ0R0syZ09DcWJzZmlWZFZpTW1jcy00YTJIUXdVVnFqUER6VUdvYW9aNDAtODVpVnk1SlVtR0ZiR211OUJJZXZxazlvZ9IBuwFBVV95cUxPQ1B5WklsSVZiV1FtbTFFN3BxVzh2a1BqOVU0Ukg1cWxoWDYzbHdmcC1oaUVrZU52UFFScW8zeUszT3VZMHVhbWZ6dUFKVWNJZl9raVNnZ3V5VmVnUlBYM3dUVVVSdjJrZ2lLaldWNjNlWGxHWkNIdDF1S2xSQkNiNnNRNmxUV05OVDNMNzd6bVFGZXFCeVpaeUJWRURSS0FPQVFiYmZkTGROclNwRTM2WmwzNTN0QkE1d2pN?oc=5",
+      "source": "NST Online",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T05:26:48+00:00"
+    },
+    {
+      "title": "PM Wong responds to Jensen Huang’s reinstatement; says no single country can decide global AI governance - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3JNOFltYzBBWUFGRVBJckJkSnRkMUJTQ0xnSTBDeEtTczU2Znl0QXFRNlpwN3pMdU4ycGdQSVF4T3R1M3gwclRPb2pxTV9sN1hTdk1rVjRicE9ULXBKQ1luU0s5NVY2VFRwYlhZRzlMQ3lJMldLd05JeFFnQjhNMEhUa2cxT3FLSEFGcnJHalZXb213UGZ0MUxuXzFqYWktWUZ5ZVQyeGhpWVk2aDNVdkhoUjRKYjY0Z1BPdGMwaHk5bm9aM2M4U21uc3F1dDhOaVc3MGxxODJ0N2M?oc=5",
+      "source": "联合早报",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T06:12:12+00:00"
+    },
+    {
+      "title": "India Warns Against Strategic Misuse of Technology, Calls for Inclusive AI Governance at UN - The420",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZnd3VUNQX3ZUdFppcXdvT0J5U0ZPUkIzZnU2b1JwRjZVSFo3endyaDBVVG5YX2IzN183LV9OV2s3VXQxRjRacHlMajJxTWRoeUxpd0tjblE4ZkJNWlA3VVpxX1h4T1o2LVNPRQ?oc=5",
+      "source": "The420",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T06:37:54+00:00"
+    },
+    {
+      "title": "Union Minister Dr. Virendra Kumar, along with Shri B L Verma Launches ‘SAMAVESH’ and New e-Anudaan Portal to Strengthen Digital Governance and Inclusive Welfare Delivery - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5bl8zSFNoT3VPQXdWS0xmcEdlYU5MWWZYYzE0d1pvZmNnVXppWTFoU2paY002TUtYeUNMTUlLbmE0LVk4VDkxTmlOVGJsLU8waGp2bmp4Sm9NRTZOejQtVDYxc0l6dFU5?oc=5",
+      "source": "www.pib.gov.in",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T13:19:00+00:00"
+    },
+    {
+      "title": "AI governance becomes a must-have for compliance in 2027 - FinTech Global",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHlSYkhzR0c4S0daSXFDQ24xdmZZUWlHZGRrRzAyWnY2WHdaRURpcWZueGpZRkNGVTh6LXU0aE9NRWw4aTIxQ0ZRYmo4OEhYYlQzSkNsMHgwekV2SFNhODJpb04zTks4QnUtVU8wVUw3OE1TQkJXTmdUWlowelNUUmJjTjFRRXVDbUtJRGQ0RndheGtPeFE?oc=5",
+      "source": "FinTech Global",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T12:24:01+00:00"
+    },
+    {
+      "title": "Global AI Regulation: EU AI Act, U.S., UK, China, And Key Compliance Risks For Companies - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbzB2SU1tR0RNLTVXaE5sdC10Rm9xbXF1QTVYMG9seHpram1oaW1FVlI1TTAxX3Nvam05VTkyajJGOXUzT1VDMFJOdHJPNzlHYjNNTk5JMGVONWhBVkJPSVZ1dFRkSXUwbG03Ri1VR0FVTnhkeFJTSXR5S1JoUDBVQVlvV3VEaTNRNkdPVnVtLXF0bG1HWE83UTBKRDY5WV9hLWNhc3RDWFRxQWduLTJQVVBoMlAtbFlnTG9JQmRvWEFYUFNHMkFvbEFwY3VqdDU0LTd2dzJVNHRoQWQw?oc=5",
+      "source": "Legal 500",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T18:59:22+00:00"
+    },
+    {
+      "title": "Second Committee Approves 13 Resolutions, amid Divisions over AI Governance, International Trade - UN Meetings Coverage and Press Releases",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04OWMxMWV2b1QyNEt4WUtWVG9mc3NJYXlxdUZFelNRTEQ1TjZwS00yLXFFa2hwVnNsX2FnVElfZXlpTDRicVhqcElob1hjYWJzM1A1OHV4T2s?oc=5",
+      "source": "UN Meetings Coverage and Press Releases",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T05:00:00+00:00"
+    },
+    {
+      "title": "Separate missing evidence from unfinished AI governance work - IT Brief UK",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFIzUk9lMWZHdXo4TnJOdko5ek5JUUVLZDRaZEZTci1mLTZjc0ZfMVZVZURqOXRuemF3SkJNWU9mNGNza3pSbnFGbXppbmFzMzBBVVJxZmVNS2tLcXVmY3dYM2RYNE50Q1RJYlVFdy1rM2F5Yk5mMWV4OWw1T21ZaXY3WmtSNVBRZl9OWlFMMl9Fdw?oc=5",
+      "source": "IT Brief UK",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "A New Framework for AI Governance by Organizations - The Regulatory Review",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1NFV0Ntczk5N2t4LTB6SXFGb1BrWEZURTh2MDN2QWM5SlRxZGplVU84eHBZdFRMdWJCb183Tkd2WVZSSk0tUFlycjNPR2tiZEFNaWQ5MHlRLTh1bjBBNW54TVZVOF95dHRzZmlVbDJIZVhBaHJuaFRaY3daeWdkQXptT1NZN2xyclZMalJHQldJd2FpdmFNZmZBYkZic3FVRGc?oc=5",
+      "source": "The Regulatory Review",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T05:16:20+00:00"
+    },
+    {
+      "title": "When nobody checks the work: What recent system outages mean for AI governance - IAPP",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWhSS3FqeERsamphVnhIZVZvVW5RT3hnNXA0dnc5TUZBMkZESE9SMGkzTHFZWTV4amRxN1p4YUh5dnMwRVpJSENTUk9jcm5SdUJoMFRsNjFlVXpMSm5oQmYwSXNMcDUxVUE4NHdlN2l1SU5ZNFlWdG1jdDc3MHBPa3dlci0tOThrN1FNT1ZrdTlYOENjUmxpVGp2X1ZHZzZLRVhz?oc=5",
+      "source": "IAPP",
+      "category": "gov",
+      "region": "eu",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T14:03:05+00:00"
+    },
+    {
+      "title": "Governance Is the Missing Piece in AI Security - Sophos",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0N6eF9NUnJ6UUhkSUwyMUhldHBaQkQzck9qMFUtZGVkOG1aV0EtT2otVXI1TWhVTDFSZDhsTzJON2gzZnV4LW13ZjY1UzdyaTNQQURSakZaRU1ueGhtVE5CRjZsWlZsbERYQlEzT1A4bWZrX2pSTnZKMnJ5akZaN3BzOHdqLTZCZHBiQTNGVWlNZ3F1a25aZUNWc1hwUQ?oc=5",
+      "source": "Sophos",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T16:14:09+00:00"
+    },
+    {
+      "title": "Who Gets a Voice in Global AI Governance? - Global Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTVGbFhmR2hFTXNGZ2JBejZORFcxa0NyX2dJT0txd1ZBZEZweFFiYkVkcF9nWDZmTXBEVk1EYkprMFdTQlBKUEVBSzY1R0kzNTRNU2V5aWstNVNUb3hNMXNXczZNcFBQMU94RnhkR3o2a0c2TF95dFluN2Zxb1k4YUVjdHNDWndEdWZ6bk01OTk?oc=5",
+      "source": "Global Policy Journal",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T00:00:01+00:00"
+    },
+    {
+      "title": "Four universities co-host International Workshop on Technologies for AI Governance as Lingnan University plans an institute to track autonomous AI economic activities and its impact on financial markets - Asia Research News |",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjZ4a1V4YUhFbzMzQlc4RUdoN1lZRHN4WkRHeGphclRVZ3pFaU80ZTVVdGoyMWJIbHRqME90c2RGQ3VrMzczS2cwWjBVSWhWX3NVcV9Sa2NYb1BXTTMxaW00S01RNTJtQ3ZsZXdVeTVhOU5OVFpfQzJlRUNjem5NZWI5aGhudVRxQkpLVzRkSFk4c0xWQnU2eHFZSVVDOTJfX0MwWnZWSC1GZTVLY05TOHhmVkVjVEZJR1NVcGhMMWcydw?oc=5",
+      "source": "Asia Research News |",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T14:26:58+00:00"
+    },
+    {
+      "title": "Microsoft’s Agent 365 tackles multicloud AI governance - InfoWorld",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3kzSU15OTJwVXQ3TXhsRjZhTm1KbFhhQ2R5Wjdicl94VEtfZ2RENEFDa0tvS1poZ0VSYjBfMkQzb1YzTXFLLXNwN21qQnJJajY4aGJZLWd2VG11RWlFTnQ5S1NPblNzOVExaF80WlJkT1lyc1BGOXBndVQyZ25RQUIyOEEtNF9RcDNJQ2x3NDZ0cVgyMzdfdGFhU0U1YmRwamc?oc=5",
+      "source": "InfoWorld",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T09:02:06+00:00"
+    },
+    {
+      "title": "AI Governance for Banks: Human Oversight, Full Audit Trails, and Decisions at Scale - Curinos",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2VCT3BULVpTOGs4RWd1b2VzYVdhV2FmQ0xKb1ByX2JJejZvdzVPYU9WSjJ6U3lNZTBfTjlUSXgtZWQzX0lQREdTZk1fWXNjMXBfdDNMajFrVjI2UXVjZ2FVTmlwZFNNQkVKVkNZNUdWVG9pU3dVc0ZySlJ4ZE51T3JsUkdVVXJ4TGp5czVPaU13Nm1pejFSaHZXZ3VpNlRrQVFvb1Vzck9GcGhQTjYxOXp2OUJnVjNZZkhmTmRRUDA?oc=5",
+      "source": "Curinos",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T08:00:03+00:00"
+    },
+    {
+      "title": "EU AI Act 2026 Compliance Clock: Buyer's Guide - Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFVlOF9sVTg5YmdNekVOZDBoMHF2ZzVaZTkwWEppZkxNZVhGaWI5QlgxWWlUa3E0NnJIcmFZaHJsZDg1cENjdndYS2dMU3E4QkhaemRzMVJ4RFBFXzBOdDd5Wk1GY3RCWjVha0ZLQlRuQVlwSHdWalZIOE5LaUlUT2Z0YTMzNmlLdHZFclV3?oc=5",
+      "source": "Global Advisory Experts",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T09:59:11+00:00"
+    },
+    {
+      "title": "AI Governance Leaders Series - Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOUUljTVUwZnVnc09zQ1had0ZfSlBjR0I1MnJWb2lmSVJ1RDdERmhVZ3U5SzhjUUdYWlA5a3UwRERGaWZCTlFpYmQzTkJnQlpDelBsaEgzRWhqOHVLdmlkVjN4MGVCQQ?oc=5",
+      "source": "Council on Foreign Relations",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T21:07:33+00:00"
+    },
+    {
+      "title": "Disseqt AI Announces $8M in Funding to Expand AI Governance Platform Into the UK - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTFaZ1FXVjl4VU9mOVJiVVRvdkQ1TFpMUTU0TzJwVlF2SnlCZXRCWjQ2QlhRZ0E3UjZUenZPNHdKRjNwSGRIUlJRa21GV21MYlpKX1F2VXllTEhyOUY4R2J4eDMzRUc2SDdXVzB5Ym1pcm5ydnpLLWFfOTI4ajFsRFFDSnN2bi1vcTM0bWJub2FGZWhSTTBBTmcyYldxOHNmaVgybGZKa1RHOUx2MmRHY2tMRF9YWUdX?oc=5",
+      "source": "AI Insider",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T08:52:03+00:00"
+    },
+    {
+      "title": "Child Safety Enters Election Debate in Spain as TikTok Faces Scrutiny - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUFFamdNY3R5NnBUR1pmU2VieHNwdVdmSXVkMDFCaVFrVkFOZkNIalc1WW5EUWZQV3AzV1lHVmdRVFhkdkt4SVJvVndzbHViOEFaSTE5UG8tYkk4ZEZ3SXk1N055TF9nMUhHTjUwX0poR0Ezc1M3Ync4bUs2bFlYRTB0MmhkY0E0UjMtb0V5Y1lLckZSRklkM1Z5SUhtT2Fm?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T13:07:07+00:00"
+    },
+    {
+      "title": "Accountability By Design: TRAI Proposes A New AI Governance Framework For Telecom Operators - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON0FuOV9nUDQzaXcwOHIzV0JaektGVkNtRlduQ19pc0otLU5EejI3Z3prU0NsN0hrNV9wMVp1WjNtRjQ3c01TeDNEbmd6LXZsM2pyOHJOME1pdmNlV3pOckdlZERZQ1E0cXB3ZXJXbzFsdF9kUTFEdXZ4V3ZhbFMtaktHRTQ1TGd1RXZuSldNV3NvdVdwMllWWTZKaHFqVHFvYmVNMmRTaWVhTHFoNWlCVFVrYWFWZEJfQnN0ZDMwaG15eFlDc3V6Wkl3bG5DZU41bG5PX3lEWVFvMjJnT2c?oc=5",
+      "source": "Legal 500",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T16:09:55+00:00"
+    },
+    {
+      "title": "Polish Company Law: A Founder's Guide to Digital Governance Costs and Set-up - Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2JMOFF6bzczWWZYREpjWmo5MnprdkVOUndncnZLZ0ZaY3BtRmRVUUhiRi1zY1VDZXM0Z0xBd3E3c1VQc3o0enp2ckVvblltWFFPbl9hb0ZrM0RKNWpTRlcwaTdxakx2YUFGVUF1LUVYdk5NX0VKZFBZR09ERWFEbERjMDhKWjR4ZUdpZEhIOGV0UEd1dDNz?oc=5",
+      "source": "Global Advisory Experts",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T04:59:10+00:00"
+    },
+    {
+      "title": "Seven key features of AI governance platforms - InfoWorld",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU0tVTkxfQnhodlpsZGlETVdvY0R1RE4zdTdfV0pheDhQR3hoWmItdWlRNXhqRXZqclJkT21KSk9TbWo5V2RTU09RQVNteUVqbWdtc2JlbG96MGxVNTZUbnJuaEZrZTJTUC1JNEZVUmZpNlBtblEwb2dObjNEdGpqdXVzRFBqVEk0OVR1Y0V3M2t2XzJ6SVNZ?oc=5",
+      "source": "InfoWorld",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T09:02:01+00:00"
+    },
+    {
+      "title": "EU AI Act Healthcare Netherlands: 2026 Hospital Guide - Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1ZjUExEcXJYOFJzQW1mOFpsTE90Um9Vdk9heGVUV211NjRyUGp4UTJWRWhDSHNia04ycDNhcTJhbldfVlluRE9vQW1CTFBBZlRlVl9BRGNaVi1Bbk9Cai1sLU5PcDBJTF96V0dDSHVCZFA2b1paNjJLZHdDN24yZFI5STRoYmItS1pzU2h3VG4yMGwzM2c?oc=5",
+      "source": "Global Advisory Experts",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T07:38:49+00:00"
+    },
+    {
+      "title": "EU AI Act Contract Clauses Germany: Cost and Plan - Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnlJVi0wSS1yeklUMS1JbXlxa2dkdHZLcWZJUnNRZ01TWXYzRXdoZmlNeWFtZHU1dUxFdVczVDc0ZFJURFRHNWNKVEYydHg2dExmelk4UHZadmdMbFpibkxxdHVzelRrRTZXMTY2MlFwakZBanNMWXRydUZrYUNPdnp0NUR2cUJRN09xMHZFZGswOE1QOHlDRw?oc=5",
+      "source": "Global Advisory Experts",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T03:47:57+00:00"
+    },
+    {
+      "title": "Johnson Lambert launches AI governance and third-party risk practices - Captive Insurance Times",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ3lUcG02YkNrcjNVUGVzS2xGVUQ5UDZNLURMVjQxbHA0NFdjT0x3QUw4anVvZ1RZQTFTRkg1NWhqY1FnN1V0NW5mdWlFNW9JZ3NpZ2xKeHhpSG91Z0F4aUZqb0hPVllOV2EyMTZERm5iTnpGakZUa2lEYTFYUXBPalFBN1RQem9uLVU0R1hWeEJ2ZnY2S21uZkVOWGhhR3V6VkowaTBXZFc5RUk3TVFwSmtkc2hUQWZNTmtzemx3MFJBZ3l1VUl0UDVEZmd5dThadE5rX2NXNEttVWZISmxB?oc=5",
+      "source": "Captive Insurance Times",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:12:17+00:00"
+    },
+    {
+      "title": "Dmytro Khutkyy Gives a Lecture on Digital Governance for KSE University Students - Київська школа економіки (KSE)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlZRWC13ZjNmQkhrU3FldENHR2VSVy1MdjNndGJRR0c3SEZsd3MzMEp6SkNGb0FCNzNtSWRNZVJjcGhxMTdxaWhjVTBfc2F5VF9BM3cwRmdHSHpiWU5lZDJYUXFqV3pYVXlSREFoSW5pdXhweGZseU9hTTkzZFc2dHFGYXF4cTY1NW5LUVRWNDFtand2MU9aNG5vRzZ2enp1UFBCSGRNRQ?oc=5",
+      "source": "Київська школа економіки (KSE)",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T13:19:07+00:00"
+    },
+    {
+      "title": "The hidden cost of manual AI governance - CFO.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XQ0ptLTlWRTM4eVEybnptU0xoa2pBR2xBNEZjekYtVUdnc0RjQ0pDUDI5R1hSWEhVb0N3YUhPY0VsUllpYTdZeXZEdGFJdzRNcFM1SkJDYlE4eFRTX2kwMEx2REpPNkZFWjB2bC1CSWhVeGpMVWhwTmg5cHo?oc=5",
+      "source": "CFO.com",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T14:07:37+00:00"
+    },
+    {
+      "title": "AI governance starts with existing controls — but can’t stop there - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVV9xZzhnZzdCMXZDdDc0TTJnQ0ZKYXpjdy1xVE40cFNtVEVkTGVoWkVlRkdORjItSWZJOEpxZzU3VVc4YnNrWU94RTVCQVgzZ3JBdlpVblNTRFJpLTZtS25tYmRUNU8tV1JFR09zTzA1MW5naC1FT0NpXzFLQkJ4SHpKYlk2dEd4d0xlbWM0azRPNThwNmtCZDhKMjk1ZF96Um9IV2xn?oc=5",
+      "source": "TechTarget",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T18:15:07+00:00"
+    },
+    {
+      "title": "Barbados and United Nations to co-host Special Summit on AI Safety on 23 November - Welcome to the United Nations",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSXUtRjM5RTA0NG1KNkttd0FBMEhrcWdTb3piSEdMaWpSQ3R2czB1c2RiazVfX3hsVkJhSVM0cjJHQmVZMnVqMlB4cU9NY3EwQ3drRVE2V05DWEsyLTBtQi1PVGt1aGlPYWprX2tJalktMnlQWnA1RjRKcjdQSUlSLVZMd3h6QWpCRlFlclV6aWhwN1ROSDdTOGp2S2JwRW1uZXlNTks3NXFnNTJBYUlyWU92WGFXRzFHVjZodXdLd1JKQW1pa2NQNA?oc=5",
+      "source": "Welcome to the United Nations",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "China, Singapore seek closer cooperation on cross-border data flows, AI governance - MLex",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3gweldwTzVEbS1Sa19FTlFDTzFpbWJGYnUydHZBN3ZpeFZjREhmamRnb1FUUEpVX0diUUp4YV9KcmdjZHc3VnQ4eWU2Ynp3ZWZ2VXVaY0VHMld2bUd4LUtwSDgtRjk0ZW1leG12QVRNWFpfZWdLY3lqQS1icjJ4ZWpUbE9WSl9aTmQxbFpSa01rX29LVUhId215TG5RQ3c5RUw4V01CQm5idDNLeERPd09MVnFwZmtzcGdoeEZfWGrSAVpBVV95cUxPZ09lUjFhQ3dEQ0RQR3E2NzRBQklZRWJrakE5ZVNhR3JNMzZRU18zNVR0bVdCQ0lvRnFpenhhYkdobVo5akN2Y1VDTkxfaDl6NzRaV2Y4UlR6aWc?oc=5",
+      "source": "MLex",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T05:59:05+00:00"
+    },
+    {
+      "title": "Should Europe Replicate the US TikTok Deal? - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSnljcjNqdlhUbXZQalNJU3MzMjA5OC1lRGJTUE5kcUlUU0psc0lVb0U2bmJmYTVUR3RJVzZ6STRMNU9fQ2xjTEdxaVZKYzZYUlp3NTVTYmNBNnhYTVFXRjFOc1oxNFNxV2FhOURXSnJTZnFqNVE?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T21:32:02+00:00"
+    },
+    {
+      "title": "AI Governance Is Having Its Data Governance Moment - IT Brief Asia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGFIWk1vMHZSSEU5NjBsVFd5ZDFkeHlUSU12VDhOUUxONmJjM3F4cnN4bFZORFp0M01uQkZnZk04dFphYV9WZlJuZ1VLbzhaR1BxMmtCVkxWaXQwSldxNGZRZVdZWGpfT1V3eGdkdDRrdHI5dEZWdm1zNmlsczhYYWJvbw?oc=5",
+      "source": "IT Brief Asia",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T03:59:00+00:00"
+    },
+    {
+      "title": "How Wipro, PwC and bp Solve the AI Governance Trust Gap - AI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDcxc014Vlc3cnRpQ0xuQUFFRTJFWnhQNV9zcTdVbmhSY0VFTFFVRThxb3QxTWlYZERLd3FDY0xkc1ZwMVRmYUdqaXRfTjg5b29KMktVcXpZQnhCTFl2M1luOTlRbFBrRTRrLWdlNWUyTzlTRzZRZUpKU3lpUUhUcE5PWm55UjRaeFE?oc=5",
+      "source": "AI Magazine",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T11:52:43+00:00"
+    },
+    {
+      "title": "ISO 42001 vs. the EU AI Act: Which Should a SaaS Company Tackle First? - Database Trends and Applications",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1JSYVFDVzNHQVZZWXFIdXpXSUlxbk9xQzRMOElDMmF2MGRGM2RPckN5SkJvQTJmUE05alVlREFfbmFNakVZa08zYnVuQjFVQzZidlk5c2pnaFB0eTJNWmVoVFB3dzhaS2piS09LRTJKSnV1d3gyV2YxX3k4b296UkpyX2E2RFV6ck9femFPWXJSQWd4amRpdUxPclMyWEhIT2ZmZWMza0wzSE9KSEdPSDJnRUpjYUlGR0c5dlV2ejhXZXc?oc=5",
+      "source": "Database Trends and Applications",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T19:30:23+00:00"
+    },
+    {
+      "title": "AI optimism and geopolitical risk shape 2027 investment outlook - Investment & Pensions Europe",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWZNOGNTeEJQamhOa0xuRUlqd2EwN1BZY0dSMlBmTjQyOUVYREdIVTZ1Tnd4VjNldmRfSnBHeFpqam1xS0trTm54Q3hMYXQ4cTJsY3FrSVhILXQ0M3FpaG1MdndFWEpSUFl4MTZGR2pEOF9nUGR6R0U0ZEd6T2NJMG80T0Y5cnlhRnp1REVvaXVxX1VQQmRXZFRIdDVhVFUzSF9JS3Nkb2pmcGVNdVZhRVhLbFNFbHM?oc=5",
+      "source": "Investment & Pensions Europe",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T22:12:59+00:00"
+    },
+    {
+      "title": "AI committee in Australia presents 46 recommendations for AI governance - Digital Watch Observatory",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FbjE3VHh1ZEQ4dzREU0tmOUNSck5JOGdHQ2F4bUNscHdqME1QXzk2bnlIVnpxLVNMWEVfWFFDUjJlMldkNElvME5nMHBzWHY1c2RTeVNPdWZhQmpsbnV2RUZwMFhNbDFzNWxZN2JLRXk0SjJtS3RjQ0pSekc?oc=5",
+      "source": "Digital Watch Observatory",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T12:58:37+00:00"
+    },
+    {
+      "title": "Pushing back on North-South AI governance narrative - Asset Publishing and Research",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVRPYWNld2o3TWZzSktxNXphaW40dmFpV0tJMV9jV2U3WG5zaVJTdU1Cd0puTmFvWm5FM3hMeTB5aFBnbm5tb2h0YUtUOFQxeTlpYlhVZmNpaXM4WlFzaDJJNWhWZ2xhX3piZWhZamVMcWoyYXpXLXNfaVNfbE4zT0Z5UjBZRk9JbnFabXFGMXhhenFEeWFSblVn?oc=5",
+      "source": "Asset Publishing and Research",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T04:41:15+00:00"
+    },
+    {
+      "title": "\"Automate tasks, not democratic responsibility\": Council of Europe helps municipalities use AI prudently - www.coe.int",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYldjQUMwdVF2Qzlwd0FPWk9QbVVqSzZUQjFqZUdyWW1zWUZFTnRJTlp6cnFTSy1WdGlaU2thYWZfZVA3WWlQWVY0WkZSSTlxTnNUa19MYktxbkktQnJHSTF5Z19WTnJ3dFduTkE0ZlpTR3ZOb3R4NFdSWldCR0xhOGk5N3I2T2ZHeF92X0R2TU1ORmVaX2NNdk1acUktejZkXzU5R0xJLXY4WktPdks1eTg2MVpSbWRCUm5sMW1OX0p2VEdQUWdWWDdSMzVmNVRDZGxoS0podXBiMnVzaEs2YnV3YWZVOTJjdHc?oc=5",
+      "source": "www.coe.int",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T19:32:45+00:00"
+    },
+    {
+      "title": "Who owns the agents? Why marketing and agency teams need an AI operating model - The Drum",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2ZZS2lzSEphOUpXeE92dkJlRkFXOVg2ZjZmQmpOc215b3hGbzhaLWk0Y1V4YUZqRGE5VmU1c0ljdkZGaUN4MzhZcEdJRFYtZ3VvcXh4cEZHalU0eHJpTm1CSk9uUkZyVV9Va1BSVXJrUzN6SnN0T2oxNFZsZ290eFVBT1FwSkpWSUw2Q0VCLWNLZ0s3UUtZbWhkd1ZxaUNhRVZibl93U0l6UQ?oc=5",
+      "source": "The Drum",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T17:23:37+00:00"
+    },
+    {
+      "title": "Operationalizing AI Governance: Powering Agents and Models with AI-Ready Data - Database Trends and Applications",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRDhaUmN6N0hrMDJ4OWxlR1lWYmJiQ0hla281UzlzNjVlc1dsT3ZNNGFDQkZmVjVzUlVzWjBOd3o3VDVsNGNfbTI4dW1JTjdkNmlyTHRpSjRVRUl5aE9ucXNkd1c0Z1V2bm43Zk41VGFEUS1ZMk4yN2szblF1eHdDZEV3bVJhVFBHUnVSQ29IVDNJclBhMmk4OHBPbzVQZDFYTGVjRk9RZTVhdFQ5NmEyelhldm9tUQ?oc=5",
+      "source": "Database Trends and Applications",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T23:10:25+00:00"
+    },
+    {
+      "title": "Layer 0: The Missing Layer in AI Governance - CDO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2dDZHphN3ZRRDZEcVlQaEk1TG5uRGNOM0hlLXJGM21qT29kTTFuc2xOMjliMkJlazdST01QZlM0WndzejVNVERLbndPZ3dwel9yWlNidlF2SmNiSFl2YVUyMVRWMjhPVXBXWWpZLUZXZlRXbWtuMF9oM3FiT2tnV1g3U1lTVWstZXM2bXBn?oc=5",
+      "source": "CDO Magazine",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T13:00:00+00:00"
+    },
+    {
+      "title": "AI Governance Must Get Technical as Agents Gain Autonomy - BankInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZm1CUDNGTVJrQm5WMWd0RXVaY3d2ekxnWTNtSDJIMnZXQkJCZ3o4RmhGcEQzWlFfVjJyNEVpTjU2U3htdUVjUHpPSzZRYkZaYUZOc3lVbkY0N25KT1RDZmVsanE1ZFRPcVBzREFfQmRUM0l1U2RlTkhDQktTMm9uaS1LeWc0dHQ4OGlJZEdqcTdra3pGUjJEWHBvY3N6UQ?oc=5",
+      "source": "BankInfoSecurity",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T17:22:08+00:00"
+    },
+    {
+      "title": "Four Universities Co-Host International Workshop on Technologies for AI Governance; LU Plans an Institute to Track Autonomous AI Economic Activities - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPTlFNVVM1bkpLZUl0LWtkMGdrTm01NEc2M1pMTnc5UzlIOWtvd2puUno3LVlMZ1hHQVVmUzBUTjZCV1NtVGdWa2JYR241QzJEa29penh5Q3VkeHBKMm9RWFhWZTZ2dDl0SllRNW5HLVZGVk9IcVJndm5NaHpCTkxWZXgtZHV4RGlORmNlX1ZfQlVLVGp3U2MxTklGMUxCanYyQ3dyalpTUmlKZzFXZ0piajlzcDU2WVA4bVdJa1k4OG5NTmJwV3dWb2s3NHlsWE91Z24wZk5ZbzVOUy1QTWpBTWltRGJoeDF3QlExRU5OQXVobldHbm1sNWx4VklENFNqcW5iZExMVHc3U1pnUGthSHVlMG1XOENZNzdoSHZZaEFMTDFtRUE?oc=5",
+      "source": "巴士的報",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T04:01:31+00:00"
+    },
+    {
+      "title": "Why AI Governance Is Becoming Cyber Insurance’s Next MFA - CISO Mag",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazB5N3FvLVZCSDhTUTM4TXg1UjZEXzJ4S2p0OEZCM1JiSUVka2p4NkxpVndBZmdiNjE4OUZwX3k1Ym9tbk10Q2l6U2VSTmNlQXkwelY5Z044U0MtUE5fcllkQW5ka0J1cm1hUmZzSHN4TnJmaGh3Z2Jad1lZYlhiLVhBNWtWdHlmWExpS0QzUEJINEJkMTg2R3BuS1QtRlVoY2fSAacBQVVfeXFMTmd1QU8xM0xTa3c5ZkhBdHhxeWRLa1hZaUhqSWd1bEtnX2I5Q1poRzh1czl6emFlNVRBTS1kTVRmckIwUGdFTGtrZnEwUlV6WW8xRkpnSXIxTFZ4ZV9TOUhUbk5UT2dJS1VkUUFaWF9Uek4zbW1rSDFZZjQyb2hPQ2ZKcDU0UXhMYmZhVHBCQ3Z6VDRZOGlPRnhHVVhCNW9IWFRSd2tHQ3c?oc=5",
+      "source": "CISO Mag",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T04:38:01+00:00"
+    },
+    {
+      "title": "How the EU AI Act and Equality Law Address Discrimination in Automated Decisions - Devdiscourse",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2V1MUFFV2lmQ0lCNWljYmZBeloyNHFkb1lKcFFWOTJ2cl9GbEt6enhVRXRiQld0dzlRUDlsajNDSjRRaW1FbkkwR0NrME1JcDFad1g0X1BNbV9SVi03S1N1bGFvMDlkZms4TWc0dVJGQVAzREFwNVZ4ekMxSUE3REZjdGdGTnJGSEVqUmhXMjNoOU5DdEUtdHBHZXl5MWlGTUVCdUd5UDZhM1l1WExDWDgzZ2pfZkEzVlBZTDUwdEZIdHlMd2xMd24wZmhWN0k0R2fSAdcBQVVfeXFMT0gycU9TNkVzSXNSd2gzajZUSkhKOE1VZDJDQlJHSHZlWW11Y3lLX2hYeXluSWoxOENYSmR0VHY3bGlnMEd3dE9Zb1JIYWljRDlPOTFsUGMxbmZmTHpocnluRUxSbUEtdEIzQkpXRkQydzg4M011Wk4tcjZHRHJqcF9PUFoyRVdQUTBwN0lyTWYxZDEwM0o4Z2hxc3lwMnhTeWhTR1JjSFJoQW5wQWRGS2NJSC1UdFY3cXZKak55T2FUQzhkM25XOFZBbk1PcGRZWDAzcE9iNUE?oc=5",
+      "source": "Devdiscourse",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T08:57:49+00:00"
+    },
+    {
+      "title": "WSO2 rebrands as Choreo Labs to focus on AI governance - Portal ERP",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdlMwcjJwTXRBVm1aU2N2WUhaU3hzUVNYN0g5eTMyc3g4Ml9YRExYcW5wY1JNVXVORGVGZWtWWXFaRG15MXdwMUY1RURQOTVDSGQ1TlZCbU9WMjhGbHoxeFhjdFdUNGZmZVY3TkhPai1iMHhmaUtDaGxhbUlkTHdqc0d2dGJ6NW5pZFJreg?oc=5",
+      "source": "Portal ERP",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T01:10:33+00:00"
+    },
+    {
+      "title": "Building Trustworthy AI Datasets in Europe: What the EU AI Act Asks of Training Data - Business Review",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSFZyXzMyYzJ6NGxiWjVtU2d6bWtxTmMtbXFGQ3BKdEFXMGdCQnBsU2pqYUpTUlp5X1h4aGZIV3RBODlwdTNVQlg0SjU3VDkzQmZnS2lBam8zcUNCWnp0eV9BV2l6a1g2VG51NWpUbFlOZkJuakR1clR0V2tvNGdjTkRUMjFob0VGYU1heG5WR0Y1cmthZ2J6U0ctMEt6R3FKeUVSS3psZ2VjV3hpZGcxZDRTRkNiMnh6Ym1UeXVQSQ?oc=5",
+      "source": "Business Review",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T17:50:54+00:00"
+    },
+    {
+      "title": "EU AI Act: What Changes Now vs. What Starts in 2026 - BankInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMG1QU0lxTVd0R3d6MVFXamRiR184WnlVUmRnc3NNTWxSbWRrVXhocmlHaEpaWTY3U3BpTEhDUExXaE90NHdfSkdvWE45eW1RNHVCWXIwc012aVNlaDhCSm9wc0Uwb1IxdEtCUWo2aW44UXR4Z2xNOWNaMDBRUDR3VlRNU3NqRDBRcGZHSm0xdGxjQXRSTVJvX0tOeGllVzBrbUhSRA?oc=5",
+      "source": "BankInfoSecurity",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "AI Governance in Latin America: Scaling With ISO 42001 - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHNnQXN5Ym43WjFoNk1aSklocHdnZTNhd2M4YUpNbkFteDZCNFdFd3JISU5XUEk4RVh5MzM0WktyWUowX3Z3dDBjcmVrUGhYUGZpM2RDd1lkX01rOFpSZnBhZDRjQXdISWZlWGNoeUdVZ0dUWFh5NllxUG41SmdPQVJBMWtwWjlqVWEtdUVIMnJtb0JzLXc?oc=5",
+      "source": "Mexico Business News",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T13:00:00+00:00"
+    },
+    {
+      "title": "Anthropic CEO Warns Against Human Surrender to AI, Backs Democratic Governance - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONXJwbmctQm5pVGxWQUVVbzBqTVczN1RwMVMzM0FVa3RrZVFIc3ZPS2RxWFFKNHFzZW03OHYxQ0U4dU5FcnhjTnhkcjBpd0JaaEZEXzFsTzNMZmtfRzllTUNzT19jYVNHS2NYOGJHRzZKN3dxZU1XcXozakVKcGZWdlVIQlVScmlfY3hTME04eFpWOWFGMERkV1YwSzcza0VKYkdOb1R6SUNFY0NLMWhJcVdrdnF4d3hpNWRsNUF4NVhCdEpiVTZVXzJR?oc=5",
+      "source": "Open Magazine",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T03:53:25+00:00"
+    },
+    {
+      "title": "Mona Lew (’20): From Statecraft to AI Governance - The Institute of World Politics",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWJSVndqSkJsekJhVHRpdnFiM0JPOHVZZzZjOWp3MjFTT25nbVZHUnR1UEZFaDNZcUJIdUM4ZWxlWTRNSFZWMlVxbHZNSWRsQkhHejZGQnc5b181cDQwMFZXUnZqblRUZklDLXBMVmZaNUlROTV0Zl95RTByTlZwN2picFZNNGZJZGtILWVfTk1IbUdOZUQtQnhWZ2NfSUZP?oc=5",
+      "source": "The Institute of World Politics",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T17:42:43+00:00"
+    },
+    {
+      "title": "Nvidia shares extend slide as AI, governance concerns pressure valuation - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbU5kNFpJOTNiTmxZS2xtZjcxcHdfZ3ZCNDFDYmxhQ2dTUFNHZ2dTclljRUJITW9tZFpBSlpYMjZBVlNVYlR1VFRDTEh6M2Q0eTI5X3lGRk9zRng5N0g5WWpDRWNyZEc4RDZaenNFdFhDamhQQW5NQ0p2THp2dWRFdDBNTmh6MkNSZnBnWQ?oc=5",
+      "source": "Traders Union",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T12:41:34+00:00"
+    },
+    {
+      "title": "Somebody call the US government’s IT guy - Tech Brew",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YUmZpQS1pTi1qbmNpdUdhTnJWUF8xNDVkMzZwaFFTUlNVMUl6NHA5Mi1SSDhXVy1SMDlqMzVLM2NBakJVZVRUWkdYMFZJWl9CVWI2aHliODRjTGlQUmduR2hPcndXampxdHdfR2gzU3o3ZjdWSWdZWUpvM3c?oc=5",
+      "source": "Tech Brew",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T19:05:00+00:00"
+    },
+    {
+      "title": "AI Governance India 2026: A Practical Compliance Checklist for Businesses - Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3B0RGpfeFhkZVhINGVRNE1XY3ZSY05YRlY4dEhrTUVJUHJ4d25SWkxYMFBHcjhjZWt3UlozREFCVV83a0lMRlo4VlAzMW56cWhDeFluMjkxeDFGbWV4QUhhLVFMSFY5d1NucW5OX2h4aTY0Xzk5V0pMZWNvM0ZMM3BqUTJ3UlhxbDNkaw?oc=5",
+      "source": "Global Advisory Experts",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T09:09:47+00:00"
+    },
+    {
+      "title": "What Will a Supplementary Protocol to the UN Cybercrime Convention Achieve? - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGpuNDlPbkptREdIMlhLY3piOS1JSWdUMjlJZlg3cDc1N0t5emY0NlBMcWJ3YWNMMmF2MXlXcTlmUE5ITUNjeG5MSWxscC1nY2Q4Uk55TkxfcUVCeTdidlc4UzZzblZqZW1US1dJRXlvYWNqRFlBRENZT1hBQTdKT1RSN0lESUkxeUVNeTYtZXpxNnBsTVRUT3hMcGpLelhE?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T14:26:10+00:00"
+    },
+    {
+      "title": "Council of Europe Urges Responsible AI Governance at UN Security Council - Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KT3B6UmVZWHBrbHVsbHRTRlNnLUFKQjZFY3FEUURiV1FMXzhjcmwyMWE5dElGMnZZNGxXOGhKQlhpWnFubF9ZU1lWRFlfam1yVy10Z0Utc05NODFCbXRMZUN3M3cwZVF4eTVWd1I3NElseU45MkJ1anJ6MFJBMXc?oc=5",
+      "source": "Mirage News",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T13:30:00+00:00"
+    },
+    {
+      "title": "Silicon Valley Can't Solve AI's Governance Problem by Itself - Santa Clara University",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDZGYmd5bnRpUkZUMEU4UDZDZlhUS0F0aUtsT1d3bFZnMkV3NGhYWWJWc2tyQjQ4S29SM3FHWnBpZWI3YkpBemh3SFBiNWt4RVdabHZ3b0VCRjhyTjEyQ2hPUnpjUFI1ME10eXdqeU1ONEZPZzlvbWt6UkhjSlpNSEdtUDhmLVp5RXB2a080cmZFWFhPQlJEcTlCUWZid29SZ0J3VUFwWlhWcW1obEE?oc=5",
+      "source": "Santa Clara University",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T14:15:15+00:00"
+    },
+    {
+      "title": "Thailand: Strengthening AI Governance and Digital Identity Interoperability - OpenGov Asia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPajItVndHczFPeXR6T2x2Z1hDOTdvdF9QUFcyc041VkR5ZzJIeGFiQ19QV3huRGFkQmRfZ1ctd3dHeDIxaFowZm5CdEJXUEswOGNJeDNwMjNXeUxyOFB4S3lNY2JpREFFZUhsTnoyMnZqRlB2ZFpqdXVMdGk5RTlVVG1LMDRlWWdQSUVHOE10bTBIdUFacTNfdG9VYUNaWnhx?oc=5",
+      "source": "OpenGov Asia",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T17:52:22+00:00"
+    },
+    {
+      "title": "AI governance framework aims to strengthen business security - ITWeb",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWZtZnFYUjcxR3hSZkF5ODAyd095Q0VTYldaeEduNGpuWTNqVnk5NmJubjE5Q3M5V3U4S2ZRalBYU1M2a1Frb2U3UURiMXNxVGgtYUs4SlhVNHk4a0tFb21PcWxvOURfMTA5NXFIWGtwTGs1VTFzRlAtbUFKeVd1WkVsUloxd0x4S1RaY3Exak1BdjdIcHZXcU96a3h0S0JSUjNnSjlOWTA5dFEtZlE?oc=5",
+      "source": "ITWeb",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T09:45:00+00:00"
+    },
+    {
+      "title": "VORTIQ-X unveils AI governance scale for institutions - SecurityBrief Australia",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVJMd0dBdTV0eVB2NTJSZDQ4T2lQZUw4MnIxQkZUNUtOWUdISXd4ZkplUkZWWDFTSlJuTEZEZFVuMnFRNnAzRUh6QVVubUdZMWNOWE9RTC00NFFLblVMUFlZc1J6YkxaNUZjMU1HT3VVOHZPam9lbEItcWtGdDVGQXpWS3kzdDJicXBrZEhscG9HZw?oc=5",
+      "source": "SecurityBrief Australia",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T08:00:00+00:00"
+    },
+    {
+      "title": "Insurers to drive AI governance by 2030 - Insurance Asia",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLWpWVDVSUUFrTmR0UGREbi1iQWh2d0xRWHpXY2xIUC1KTWZoOTFVZ0kwOG1MRDYxV2YtNk5MZ1R4SDZZNXNDME1NTmZmS0ZNYU5LbUlORGZBVTdnTEJGd3dRcndyRlRIc3pwRjhZR2F0Y2JNVjBwM1Y1MUFieVZ0bnhJOEo?oc=5",
+      "source": "Insurance Asia",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T21:00:00+00:00"
+    },
+    {
+      "title": "AI Standards Announces Verifiable AI Governance Platform for the Proof Economy - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdURxYmdJeGg5azRnZjZJR0IyaVRCZmMtb0N6aWpTOTFRZnJ1YW90YjJYLThRMU9BbTVoSVRyVWJwUkNNNVUteld4VXAyM3RZbHBnSUJfWkZZelZkYWt0bFh2U1ZnUWZCZVV3aVcxM0cyRW5vMVpHdklsWk5MUlU0RnZCeW5EWU1JSm5meWJSaWdReFgxei16dEtkRkZzYkd6V1h5dHdwOXFWVWp3dzNtZ0JoT1Q3MzRqalpsSTRpZ3p2WGR6Wk5ORlp3?oc=5",
+      "source": "USA Today",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T08:14:02+00:00"
+    },
+    {
+      "title": "AI Governance Integrations, Platform vs Stack | Kovrr - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEhFTUlhcC1pUjFKUGx4SFlNVEZYQkRTeGFMdE8yR0pUczlMeWk0VTgzUzhWaE9zN2RpVGZublNmTzhWMUQtcG5oRS1RTWt0UFBhTm1La21paVI5OGpFMXF4YUxhdUt3dVRULUI3c3VUcFlRUUhVdlpMeWhmWnkxNkJYUkZvZUtpRi15SUJwZ1luQmc?oc=5",
+      "source": "Security Boulevard",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T17:16:01+00:00"
+    },
+    {
+      "title": "GTA 6 Launch: How Gaming Shapes US Tech Policy - New Wave Magazine",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWE8wS1N4NWNrbTd0NDVFRHEwLWlscmt0UU1GSmQ2dmRNYVlxcHpRVkJSVjBYU05yczVBUl8xMVV6LTlyT1pMLXUxMUJTb2tiTmhtUkJfdlhYbjJ3U2UzWHQ0QWs2V3ZNOXRmYWFzTHpqS1Z2dGZTWnlQQ000Q19Lc01jeFJtRktaMUJaQ3FUcFNReGFqVVJxdERtaVJrOW1RdHdieWtOOVFORVBKNTdPcWJSdURBUQ?oc=5",
+      "source": "New Wave Magazine",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:22:14+00:00"
+    },
+    {
+      "title": "Still fit for purpose? Putting the EU AI Act to the test - Business Post",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdm1WYmdmQmJWOURITUxhZi1uYjdsUmgyZTZiMTVYQ3dnTGxkSmVOMnNZN0pVZms2WXlXbk5vM3FQOWJOOTh0bEZWMmNKdHFkcVBWWGVyNHlkbGdHOWtEWnNoWmhCWXhpUWhCS1BpRVBPdFpvRnJ1Y3NfNzFHVVNNXzZIMGVNa2FBZVp3VXI1aS1VRk0?oc=5",
+      "source": "Business Post",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T12:58:21+00:00"
+    },
+    {
+      "title": "AI governance has to follow the work - Health Data Management",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSzgwUk53NG1sNDlEM2lTbFc5eGN1NGs0RVNIVjJJMUI0Q3plclNDVWs4OWJNSk1yNjh2Q1UyOFVsTTJpQXVkd0JpV3drUUFtSmFEcVlpVHBvTXU5MUVYY2R4TkUxbkVVVGFkMi1USDNUdEpDQkkxRGpPWVltVW8xY214WTNaOFpnQVcw?oc=5",
+      "source": "Health Data Management",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T20:32:10+00:00"
+    },
+    {
+      "title": "AI Governance, Explainable AI, and the Future of Compliance Management - Complinity",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWjMxT3pZVFMtbDFEcWFNalBrRXRlZ2U1cmxuVW9td0E0NnJQOG9GY1FaSVV2VzFUamxINnFYTjBRaDJNY2FSQUJfNjJoZ1daajFTMEZfd0w4YzBoNEpjbDVJLWM3NXpFWDJtYkdqLWVuVmFidzV1M0hzWlV6MXpnaTZrWUFUc2xaMUl0Z1dNWHgyTVJLaEcxSllqbTBBLW1PdXEteFd4UmVfXzlM?oc=5",
+      "source": "Complinity",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T11:39:45+00:00"
+    },
+    {
+      "title": "India warns against using tech for strategic one-upmanship, calls for inclusive AI governance - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0FHRFE3T1lnMmloLVY5R21XLTEzTEM3aFkydEVRUGIxRXBDRFc0bDBad25fNGd0c19TWDZEYjBVWHFNd0xNdURyNFE3NnVDTEVfa1FsZV9fSnY4eWtxU1hpamhMb1VGLXE1UjB6UG5zT2lBUzJ3cnNuYWg2eVphNHdkaTZWTHhxYU1IbkpkZDNBV2Y0RXVYY2phRHZOcTV0T3RHcmxXZm1SQ212WlVKMnRJS2VLbmpOaTk0VkkzZVJjUzJfNmhTOVhzRGR4dFV5YjQyV3BpYWljTXNpU2g5ZHNUc2Fxd9IB7AFBVV95cUxObFo5ZEpUUktYUGJfOGliZ0U0ZW82cFVXT3ZqQ1dmNU9tYzJXOEE5MXZVdzlvcGpZN1VtZEgxUTcwZEUycTIwa1ZxMF9iZllWdzgxb25nZHYxdVJNM0J4czhKWUVtbkdpd095RVpQQVZSSVR5NE43UUpOXzFHUW1ibjBPME8tT2FUZXNNaFBnenpRb2RMMk5EWnp6VVBRN2tDUEZfc0JkM1Bwa1hGV1doMEFxNlBSdzNtQmNlNTFwTE9iNVV5Zk5rUHpOaDhsZTRVVEJISTBIcEd5QW9IVFNOSzkwUGI5VGw5WDFjMw?oc=5",
+      "source": "The Hindu",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T05:23:03+00:00"
+    },
+    {
+      "title": "Kevin Joseph discusses AI governance, change leadership and legacy at Old Mutual - CIO South Africa",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZG9sYm9mMEFNWUFrTzdyMkF6QWk1U1VhWHAyNnA4SVpHMTNxMnk3b1Y1ejN4QXZmZG1scWtyOFNIN25rMEdobzBiNXRIcXlGY2N0VWlhazVoTFlaTmZKWEJOR1pzQ0VCX3M1MnB6a3JiYzBWeUplcTROX2lEZ3JXd2tuWkt5cWVCNFdNT2ZBODl1THc0c1hTVlM2OEp1Ry1aajBuM1N0X2EwUUNERkJj?oc=5",
+      "source": "CIO South Africa",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T11:17:14+00:00"
+    },
+    {
+      "title": "EU AI Act: 2 December deadline for older generative systems - CEO Magazyn",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNVNkSE8tXzJ0Y2FBcnBxSkU3aXNzaDZ4UHctVmdSdmVidUZPSGhKbFdUMG1WMDBlcVBwVkZ4UjRSS1ZmWjlXbHFodXpUY1hlSy05cVRIM1poWk1QY1liYmhib0xUaWhyMVNIblpXRmh4ZGJNRTBOZ25HbmhiWDg?oc=5",
+      "source": "CEO Magazyn",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T15:47:49+00:00"
+    },
+    {
+      "title": "ExcelMindCyber Adds AI Governance Training as It Builds the Best Cybersecurity Bootcamp in the US for Career Switchers - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTkxVmcwOUZfQjVDT2p1X2JUQ2hzR0h1ODBGVktGdlVwRUxJZmJKeHlyeVZwZHJkVGdrcDdlTFl2V2l1MXJLNTRmOXJQY1Ria3RrSlNVTkR6Ujk2X2xqQTQ2MWdQeXJWeXRFWklxWFN3N182R0VNYkFlSm0wWDZwR3p5RGt4Y2ZGem02eUt5bFBqRG1DMHVSajVqWEN0aUo0TlVtRnVmdHdxQQ?oc=5",
+      "source": "Yahoo Finance",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T11:47:00+00:00"
+    },
+    {
+      "title": "AI Governance Bill to Supplement Existing Sectoral Laws - SME & Entrepreneurship Magazine",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xZkVtTzhrN2NXYjNWci01ZFk3WkY3NlllUmtBXzByMFNWTUdOdU9VOTlWRDFXZmZZX1dWT0dSejMtMEJmaHJBUEo4MzE5a2Y1UnpKa1lrR1FaeXd4SHl5UEVuZjBKV1R0eDRNSGlEck1lTzJPMTlyUURRZDd3Zw?oc=5",
+      "source": "SME & Entrepreneurship Magazine",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T10:00:00+00:00"
+    },
+    {
+      "title": "Workday Expands AI Governance With C1.ai and Honeydew - Workday Blog",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ0lkTGYyVzI1R041djhFOU5XSGNPZlhCTzdoNkhpRGtCSWxqZ2dSMy1vUktyYm5wSFMyS2xJNk55UVV0am1qNmR1ellDTERZbGtuc1VEMDBTWEZicDhFTWpUdmR6WVFoZlozNVZZTGdwQXpRbnY4bFBWNm5RLVZ2U1JGTVBpOEVvUndxTV9HYjNnTDQ?oc=5",
+      "source": "Workday Blog",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T11:00:00+00:00"
+    },
+    {
+      "title": "UN Co-Chairs from Saint Kitts and Nevis and the Republic of Korea Launch Preparations for 2027 Global AI Governance Dialogue with First Informal Member State Consultation - SKNIS",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbHJ0MXY1dWxjUU5zWmVMQ3JQVFVlU3RRUkJPTFFrcXF2X1g4WXJNbnFibHE3N0Y1SzZucUdkeE9YMHBMaDNDQU9jZloydFRnVkFfN2VaR2gtSThSNTFBd3BqWnNldkZ3YjE3ZHRJM0ZfRkZ0NXZ1dEh2cGZodElvWHFsWEZXRUxNWng5Tl9vU0NUX2NfWTZpOGtGbWI0QWZVekZrVG8yd3NRUnQta3R4djh3MDVPM1k1ZWVpZHNYQWJ0cFMza2FldkxTcXN4X1ZsSHFoN1drZEdnQ2ZCcWNYNHA5QlBDT3YxbWVGTEJVOFFSbkZnSWtjbGRwMVZZcEJmeFhLcUhpYmtScTJ0MWtIWTVzdjNLczhvOGtIWEcyQWFzNlZicE1mQ2dBWE5DQWM3?oc=5",
+      "source": "SKNIS",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T15:50:00+00:00"
+    },
+    {
+      "title": "Lawrence Wong: No single country can decide on global AI governance - ThinkChina",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjFDeFJqakJibG5BZ1FjMkZ4dzhRWS1PN1JZYTdaRkhPYmtURnlxWmNyX3FRX0hoZ0tKZGU2V3NTdFFkaVZnc0dOdFJrNl9PYTZRWVAwb2NuaGc1TTRqaUczRFdjbFpxQm1vN3dQWW56Z2I4aHVjdFQxZHREcGVWRWxxS0FueU0wVWFyazh0eEgybmhWQTFiSXhyMmlUM3c?oc=5",
+      "source": "ThinkChina",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T08:59:25+00:00"
+    },
+    {
+      "title": "China leads push for first international standard on generative AI governance - Ecns.cn",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HcHJpbnZlU0l0anNGWG1rLUdtaktDaEJzaWtDZkNfOTV6SzdEbGxxQ3FJaC1KeFZhdEI3aUp6QjJBM0xFQW56b0laZGU0REJHRFB3RG83ZTNwODFfTFNxZGRaT2d3OEl5dXBlZU5CRmZ0eXgtakxUV2t3?oc=5",
+      "source": "Ecns.cn",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T18:43:23+00:00"
+    },
+    {
+      "title": "Nvidia (NASDAQ:NVDA): Leadership Returns to Focus Alongside AI Governance - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMWFzVmxTWC1JMnZrNm11MnpVOWlyeWQtY0xhYlJEOUhYRXF1SFMxanMyeHRSREtzYllJM2pCNEhId0xHcFQ3blVab2kzN0dVNEROc1hwZHpjTXpKVENzWDhKcmVXNUFVNlE2NnZSVndjTEc4LVM4OFBMUUlGMG9oeTdFS1RFcFpqUUdkczQ3ejVtZzRCMzJVRmQycTMxaEtTMzZxLXNDN1NncFlrTFl4bjlVYUcybTRYenlKemRR?oc=5",
+      "source": "Kalkine",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T11:16:00+00:00"
+    },
+    {
+      "title": "ExcelMindCyber Adds AI Governance Training as It Builds the Best Cybersecurity Bootcamp in the US for Career Switchers - TMCnet",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnJ3T3d4eVdua2lmV1R2NWl3dnE3QzdLdTRVWDlpOEp0dW1fb2h6WDBFc240X2d0b19sSEVqaGctRlBveEFNMW9XZUhMUW1sU2tJXzBBc2FJZXRKQy1qdkt2SWt3YTNJUU50YmVRcWFzMXJvR1B5aEdVWTQ3M0U4d2xFbzA3bDBGZFZvUFJYZWVCTmVaVXR4Yk1ENzdvdTZRUGxEUndQWnFsU3kzckxwUHhn?oc=5",
+      "source": "TMCnet",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T16:03:50+00:00"
+    },
+    {
+      "title": "Enterprise AI Governance: Build the Foundation Before Deploying AI - สถาบันบัณฑิตพัฒนบริหารศาสตร์ (NIDA)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0ZfQXR6azh0MWRMWUtXeXRjaFFHZV8xVEdGZUJOWjJnRWZBTFZVanN1ZW1PWUM2NHlxSlA3d1ZaQXltQjBROEpFSE44VjFmUndIeU4wdXJXR1Y3Y1FXazY2NXUxbURHd0ExWk1pblpVRnpFdk5SdHVIVUZPTHNxTkZXLW1zZHJJV2U4TQ?oc=5",
+      "source": "สถาบันบัณฑิตพัฒนบริหารศาสตร์ (NIDA)",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T05:45:13+00:00"
+    },
+    {
+      "title": "AHPI calls for trusted, interoperable and secure digital healthcare with strong AI governance at InnoHEALTH 2026 - Express Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTlVNREFBSWlWU3FQYzZXZ3VCbGJhenFFR0Y0R0RBMWFRSElIc2FWeFh6M1JtXzhDU2dHX3hBU0Zvc0JpU0J6a2g3MlRlZUFCVVRqcUJ2MVdRZ2gwbkhHSjhySndLM21aeC1aZ1FHd0tzWWd4RnNZM0ZIbkZNdG5qSWZVRklpRWk4NDRoVkJzQ3I2a05PTXZleVJMeWpqNXQ3N2xmWU9oQnc1b3FQV3YzMGtCVktYRWVHTnlpZmZJNlpNUWw0Zml3bjVmaTRsTmlUdXBQbTA3aXRFX0x3RFNkZm9WbWROTzJieDBkem9R?oc=5",
+      "source": "Express Healthcare",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T08:46:38+00:00"
+    },
+    {
+      "title": "The Morning Show: Rules before scale: Islamic crypto, Jurong's office test and AI governance - Asian Business Review",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVXQ5SEdyNDlnakVlam9RcDBnTFZoZXh5UkFjT29DaEdhWmF4ZFFSUWhNLVJ2QlcteEkzVEljZWl0WGNaWms1aVM4QW5zbkpwV05uenp4bjA5aFViMk9TMHJJZmNjc0c3dFN4Yjl3bFNaVGl3WHF0bDhNZmhPanRvUzFxb1h4TmpsbUJfU2VscjZHejl3cm5uSFBkVkM4RFoxNDV2U3dkV2tZOTNtN1dwVlg2ZWZmTTA?oc=5",
+      "source": "Asian Business Review",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T09:11:00+00:00"
+    },
+    {
+      "title": "Homo Universalis — ROS 2 Humanoid, EU AI Act Art. 10/14/27/50, CRA SBOM & Compliance Audit - OX Security",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOX1FhQmk1c0MyMWpNSV9HMjNHYmRpTncyUmNVZ3NwUjczLWg5Q3ZUNktpMzU1Vm5nODdwb3BNQ3otSXVxcmNrMWFaUVoyeEhzdzBteEtfWTVWLUU5N0xkbmJXYjl1NDRiUmNFcjVvWHh2a3JTZUFiXzRrZ2ZNVGRaajJucDdFeGhWeHJBZHlhYU5PMWZ2bnhfRW5sXzhMcDhQUmZqN1ZBNlhEdkxqWjRpTVpIQ2JvQU1tMUVDQmd0QjRGSFhtV1VHZUtMRUx0N3RxYlFWV0J4MXl1R0p0LUN1aFpoaHJBblN1RFQ4c0xMRlNFaHNLYVVDbXZJOHhheTVNc2VzeFNldmZodXlfQm5CNTNXdERCSGRiTjNUS0dEekZocGdCVkkw?oc=5",
+      "source": "OX Security",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-28T09:36:52+00:00"
+    },
+    {
+      "title": "Riverain Technologies Launches aiStream Analytics, Bringing Bialogics AIQ Framework and AI Governance ClearRead™ Suite - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYXhtLXhSUm5iUzlKaEh4OWZxTGwxMG1zVU14R3duQTBfYnlJbmdtM01SUDUyLXF5dGVsekloSnNHdFFWQmZ0LXp5cWV5WmxjOTF0bG83OUwtcFQxRHVfaWFfNTNWUHNLaG95RjlKdkpWX3l5SDQxWDlaVFk3YUpSYTdselAzX2dLQktOUWg3ODAtMk03b2FGcFVHV25aS0xyQjNZYU5fLV9RTm1JNmpyaEdMRGhiUjhvWEJwal9Uc1JyT1ZOcmVBcEo5LTVGVXVOWUZKTVBXNXh2d2JqQ0tpeHhQMWNuMHNPUlNnUjFlbFhMOFJ6VmVxZjAxNEVlWkJkVVE?oc=5",
+      "source": "The Detroit News",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:37:33+00:00"
+    },
+    {
+      "title": "Yoshua Bengio backs global AI governance as Guterres puts oversight on the to-do list - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9tUFpYc19ocTUzUWJhX0s2djBNX0VIeE1CVmlnQTRRUnltQ1NYMXQ2VEYtSEI0WERabFc4YVhMYlA3UQ?oc=5",
+      "source": "Digg",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T16:13:32+00:00"
+    },
+    {
+      "title": "European Parliament Supports EU Cities’ Bids to Host a New UN Structure Dedicated to AI Governance - Informat.ro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSzJQcl9DSFhIbHdZQU1jbnZVSURlOEtrbWZ4TVlUY3BVU2d2MlpBdGVDV3hBRkxpTVdvQXlTNkt1NjdRRmkyaFhIdlVaenhIcExSSV9GSkVTNXQ3MzlnTnQ2RFBPSzQ5YlRxOWJib2dVdlBjTHI5MjhJc01IYVZOTGNDOHZpclh3NzFISHRnaHVJME5xRHlpTV9VVnltNGtiamhrZTN0LS14RWtWc2lBbGgwUXoxald0OVVzUkVZcWFSTklYVHlDc0l3?oc=5",
+      "source": "Informat.ro",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T09:17:56+00:00"
+    },
+    {
+      "title": "AI Regulation Is Evolving: 4 Governance Questions - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWTBWVWZFRVNySTBaYk00dTZXdUgzTjJBUjRWM2xobWtwc3lpTlVXWkhwbXdYR1BMdDVPLWZyVEh6ZGp5X2RjRjVTbUtYNnRkMWFISm5pRGo1UjRYcVJPQzZUWUx0QnlSNmYwN0NuRTNfc20tN3hPRFdWWTFfbDJyV3pBWVRJUzFsSm1xUlRn?oc=5",
+      "source": "shattered.io",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T17:15:00+00:00"
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei Calls Claims of AI Governance “Absurd”: 8 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS3Nob2hfMFNKeERWOFFLd2phamdsdC1VRm1HZ0N2Nkg3ajBDUE5Bb3UwWlp0RVNBVlRsZGFpUzVudUp3U2dhQmRnakdUQzRmYnNQZk9sZU1aa0RpT0dELWtjSGVFSDd3ZkZVMzAwMVZIRkF2Z3JSRjRIeEdTbnZ3TWtiT2ttREp5WC0wVkpNSUNZNHd4MHV2bWw3bmN1NzlzYWp2SlFURGVzSkJMSGVFcHlZWWo0R0l6OEQyTmhjcEdHOG45b0ZqdkdHMDNwWTFZRXc0?oc=5",
+      "source": "NewsCord",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T23:26:05+00:00"
+    },
+    {
+      "title": "AI governance must remain democratic, humans should not surrender free will to systems: Anthropic CEO Dario .. - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRFNTU1NhVGVMTndBbTdQTXBlN2d1NGRMMzJldUxhUEd5MG5DcVp2X19SOVgwbzlIQXlLWVVUSzBMRzdhR21PM21aV0M3X2VXRXpid0ZzY3J6QjhYVUlLc1BuOGxXUDBNWWQzdDlYTW5aV1o4UGFRN2VxcEpWYnpONXM3MHNGY2JOa0kxN2xvNE1JNmxwWUx3Mk1lOV8ya2E4UGE0amdxVXZCTEk1TjgxWF8zS2lzMnAzVC1WamdTOWNRZDNSdklZRHN4UFh3WHNVMzZxSmQzOGJKeklfU1ZVR3JObVo4eGFQZUJEUU8xNUtXdTZibFJPNk1XQzFwR1ppcU83SWNONm0waXpDcVF6MUdiXzHSAZoCQVVfeXFMTXpILVBkdDZNQ0pCZDF3LVhCWUlyaUtmdGthSmhBb01mdXpVdm9hLXlGVE9rUkd6NjFSdlh0OWxGdS1qeEZaX0x4VGt4LVE3bXgtRnFPR3FFM01DR05yanpyVGp2bDEyajZzM3RURnlsWTRqUnp5RnFObXpJM1NVWm5fcFRocEx4bUFma016STRRR3VRODEzTzZ6RzRaUlZHQ1VoQTg0Q3h3Qi1jQUtCYmZnN1E4RmI0VDJ4Rk1Falp2RzZudkd2ZTJBVG9tZ0NuQ1owd24yNnhPMEVodEJ0d0ExTW9ycXgwcU1yU2RjdU9kS0JYdjJVMjUydEdZdGk5ajF5WW1hRDhodGw4ZEtQMm1vNWxFQWdaV3Z3?oc=5",
+      "source": "ET Enterprise AI",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T14:56:55+00:00"
+    },
+    {
+      "title": "Exiger CEO Brandon Daniels & Tech Leaders Set AI Governance Principles at the White House - Wash100",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1EyWGF1NE9OMW1aZE5kTU1sMzZkY1F1dXlvRy1RaHNjenc4XzhNTENXQWltdWV0SF9QS3J2d0hKOE1fN2MxVlVKMHZrNzBtbkFBcG9vY05lNlY4MF9qbVAzUlVzajB0TkdWZXh2TnJvOVVNMmRZanF3dmZTVERJb1RDMVg?oc=5",
+      "source": "Wash100",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "University of Dubai, AIJRF announce guide to agentic AI governance - www.wam.ae",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUg5X2tISmozbzVZQURsVGtMT3Ntc2JOd2JJbjA4TjV2YXNxZExRVHJadUlPdUF4WmhVazN3bnlFZVhPdU5MZlhFUFgwclBNNjhLUHRESlExSVZlOXR2SGN6VHFIY0pjLUp3OEU5VVdpbWlpbW9oVGc4ZEhxQ0FBR1NvdXZPOEZHUXVn?oc=5",
+      "source": "www.wam.ae",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T07:36:43+00:00"
+    },
+    {
+      "title": "Maharashtra aims to complete digital governance reforms by January 26, says CM Fadnavis - ET Government",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaGFDMFd4UGUzelJ5RkkxbFFfeTN4NV9UOEJSWXBCQnUtUV94RWI1TzdGYVdWQmk1Tk1iZFF1NnJjZExtcTNQS0otdVpfbmcwLU9DNHpqWUY2WWEyeER4QVlnN2ozNXhVYjU3WEhpeHA2RHhyeDQwUHBtNXFwMFFFdVlNcTFCOHFkUlFTSUFyemdiQ2RZM0U3UUlDQ3FtalpNUkhnQ1RyQXpQWW0yS0xjZkJOdnZpT28yci1YWGFrYXBYWDZuNGlOUkhXNnNxc2hXQWZMVVhJdGdTb0E0MWJEZ2xZVTNzQUdzQzIzVUFxVWlYQdIB9wFBVV95cUxNSWJ6a0RDTk5ja0NRWDNwYTNlaUROUTdKZTRfbjFXRGNoZkFfTHRTMHRyM05oQWEwYllSbWk1empRQmpndXRUVlFmMDR4NFFrYVAxVFJZTE1UNkh4NzRNcXpJNUhoOFdoc1RvcGh1RVZCNENWN3RCSEJGUHUzWUhGUWNPYjJhN2J2SUdTSnVNT1pZdHktWlMyWkRBYTMtc0hjQy1KeUVER1l4NGtCdmJkSHRySFpWeWlQVlFWLUVtdHJCcGRDaVlvUFZMZk1SY3pqcUVsZE1xMUdRUVlCQ3hkR2JuN3o4ejYtUnlhU1UtMHdmLXhlejhJ?oc=5",
+      "source": "ET Government",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T16:18:20+00:00"
+    },
+    {
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXFIRlRpQkkyY0F5YUVjb1RmN1g2cUdPWHJ3ZkhTVnVzcVNJaG5QY0lHRlV1cEdBNmFqWHQ3c0lpWEU1RGlLanphd1pPbmZjc0dvME9UcXFsNWNSTWJ0VDNsTmcyWGVNaG1lRzAwTEMxNXVycHc3YjItWkVXRXFiNDRZeWVWVEZzZ2NLd2FCOHVhSGVVTEJDMTEwdG1JVVRJdDBVSzQyS0lhY1Q5MnNYZmZFdmVWUlR2TmhzdG1R?oc=5",
+      "source": "Ars Technica",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T21:30:44+00:00"
+    },
+    {
+      "title": "AI Governance: 7 in 10 large companies report AI risks, and JumpCube shows it can be adopted safely, fast and seamlessly - EIN News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWElLNFhORzBhUzNHd3JlLXUyTVdCWHF6eEZDX1lpRFlWTTVPQ0Y1TVRyTnFWRDdndGlsWkNBLXBaRXNIQXZ1OXFpVVM2cVFyenBXV3Exa3NfT1FNbGRMaFFSdFJvNEw1cHVnNDhGRjBZVm5EVWgwY1JVOThjSWNKUElmX3BLZlFWZ0dLcVJhZUVfT1A5dW9oYVNjeVgzMEk0c0tOVjJQSmdVV2V1SlpFY0x5MW5hNDE2c0t1Tnp2eV81V2Q0WDBNU2U0czlUay1kWHh5eDRyVXpEd1ZRSmpFX1pFeEZwUXFXTkRqTG91cHk?oc=5",
+      "source": "EIN News",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T05:35:00+00:00"
+    },
+    {
+      "title": "Riverain Technologies Launches aiStream Analytics, Bringing Bialogics AIQ Framework and AI Governance ClearRead™ Suite - The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMFZxX2MtOWtScjVtbWRuaFRUNkhPd3I5YWFURFBWbGJtMktsNkRFZHpnLXgyUENIdXJFUFJKTVlXYmhjQ2RIVEdVVmE5MHJuSWt0cVRVV2JURzUtanJvSzJqaDVfVGY5N19RRHlmSUVWcDkzZVFaMDJodnBPLUxYdXBNUHc4ZV9NOU5hd0NjZEd4TTVEUmw3T3dtUGlVLS1oVHN0VmpjRDR1a1dOY3RpSlowd1k2ZXA1ZEpLOFVWcWJHZ244SkFPUXhsT2FxX3RmVEQwZW1NMUJUOGNpZ3JzalZzVm1NV1p3azN0Mngta0N5MUxiNGltTy1SdjVxNzd6d0lPQU52S0lhZw?oc=5",
+      "source": "The Des Moines Register",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:46:19+00:00"
+    },
+    {
+      "title": "India Warns Against Strategic Misuse of Technology, Calls for Inclusive AI Governance at UN - The420",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZnd3VUNQX3ZUdFppcXdvT0J5U0ZPUkIzZnU2b1JwRjZVSFo3endyaDBVVG5YX2IzN183LV9OV2s3VXQxRjRacHlMajJxTWRoeUxpd0tjblE4ZkJNWlA3VVpxX1h4T1o2LVNPRQ?oc=5",
+      "source": "The420",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T06:37:54+00:00"
+    },
+    {
+      "title": "AI Governance Spending Could Lift Willis Towers Watson Stock And Its Peers - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUm1odGdzY1BiR053Vk9DbWF5djNWdzAwTlhNV3RGeHJGdnJMN2dpcXFJVm9SeXZ5RWtJX0FyNzRLek83dXprdHVjWUpCdjVNNEV3WGhzM3NaYzVPdmI2NnlrN1RtQkxQX1FtMFpNSnNtelY4TzBTRk9EZkZkRnJFYUxSZWtERDJsVHZWUnpERlIxV2c2SDZ1UTV5MXJwSHBNb3dZdmxFQnVSQTdUQ21pOTBOVVdIbzhMMEpzRkFwc3ROZ0FwSDgyVE5mQjRoaXJEN3RvbjFn0gHbAUFVX3lxTE04cHlOUVQyczl3QzBoVjJOMFlsb0FocXR6c0M2Z3RfbmtPZVk3T0ZibGJqV0FQMXBUdTVCUDJlS3BCMGp6Tzg2endILXhFN2lONkhWUWktZVR2MkJjYjgta1djZUdiSzJIMC1sTDhJZFYxRU91QjU0U3FZcC1uTUdGYU9OUFdiOUU0aXVJbXBhLS1Cc2ZwRWpTUUlONE9kTVJncjNTSGxpdHpzUV9INEJtNV81bU9zc3hQSUZrRVRvZDdrSE9uX094T0J3ODZiSi1tYklidVB4WWFnMA?oc=5",
+      "source": "Simply Wall St",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-22T00:12:13+00:00"
+    },
+    {
+      "title": "AI governance struggles to keep pace with bank adoption - Singapore Business Review",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORnpwV283Q0V1YlZYMEFLdWJoU0tYVzg5UjF0RnhtM0hKcnpCVmRTSVJJeEFJeTk5NGFKT1lhb01nLXBvdmI0dHFPblZBTUp5SDVxVEJNWGdjYUhUeXcyaS0yZ0pBSVZtMEJnaUNKaFBMQ0hsaUJycmNDTVN4MTYyXw?oc=5",
+      "source": "Singapore Business Review",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-26T01:12:27+00:00"
+    },
+    {
+      "title": "ExcelMindCyber Adds AI Governance Training as It Builds the - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQNUdjdXlQdDRsZVpueEFrS2c5VHpqSkJTbzhOOUZjNWx5SWlIUlJXWE9pS3k3NG1DSVN6LVpSaU1ZNWZiVk0tOVdHVmxlTFpmb3pMMHU0X1lpdU1OT2FteGNidG45RHRPVnFDMVNfZl9CLWtkQmVKSFNwa1gyNDBDYzEwY3Nwa2xFOTg5WEhCTkdxM1JDSVp3NmU2N1BpaE5VZzk5UE9uVVpacXdKSWotdTRzX0E2a0hJZHRQWE1rWVlKMFlxemt6bGswb083WlNUWVQ5YlY1VzJoZkdia3RqVVAwZ3dhcTREcllaOHU1ai1Gb1pQc0V4WlVfMERPeVNTcUVoODI4a0N4U1l2MXBfUHJLaWY3UUlpWVE?oc=5",
+      "source": "GlobeNewswire",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T11:47:27+00:00"
+    },
+    {
+      "title": "Geneva: Morocco’s Experience Highlighted in Discussions on Responsible AI Governance - | MapNews",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUC1Fb0NPR0kxVGV4OVlsUXJ6REs3cmQtWUl1WTFQdHdNYzJJX0VmQ3lKNm5TZk5wT3FFRFdYWXFacEJXQWF3bGZCcllod0dIZW5Qa2ZhSTBsM1g2TmV5ajFYdkRiOWlBS3F1OVpOTlNkNlQxRDIwOFdTVkpYTVdXWnY3MU1JMXRLNXNud2lwd2hrcXE0dXFsYTd0QkZXN1NVcEJOcXRtTWYyTzdwdUtibm9hZC1tckpTQjNpZWZILTg3NDhYQXlj?oc=5",
+      "source": "| MapNews",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T12:01:03+00:00"
+    },
+    {
+      "title": "Riverain Technologies Launches aiStream Analytics, Bringing Bialogics AIQ Framework and AI Governance ClearRead™ Suite - The Newark Advocate",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUzdyMXRXRXFpTGFVM2lsZmVNNGVlN2RINmhNbm1MbmpraUZray0xSzVpd3V2dmx5elBuTVV5dmpQT2hQeThyVndSTHY4X25JWjNycXRyQlRIcVNUTl9YcTBwdTFrejJHZXZvZnJ1cTF3RXU3SUdLUjd1V252SnBCdFQ3ZUZtUW1Pdlp1MTNKU1cxa2IyTVg2Sll5eEJWWVFLeTM5SDUwRjlaMU42TmJhZWRtenFVLWxrLXpYemxpSEpWSUlaYk1VektOSWZ1Zk5TanFMbnFYVEtIeXVmRHdqbVI1SUhkT01MUWhPMTl2UUYxbEw4UHdRRkJBRXJ5MmxWRFVrLU93?oc=5",
+      "source": "The Newark Advocate",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T13:40:26+00:00"
+    },
+    {
+      "title": "Four in five developers in Southeast Asia and India now work under AI usage limits - ET CIO",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWlBvTUdHUHZIQ3dqZm9oaDd4TnhXRFgyNDBlZ3pZZ0h3RUg0REVwXzdkUGtwV1pFTzdjZjYwYTRmVVZ6Ykw1NjM0YUZqX2dMeWY1ZjAyVEJYRkh6el9hNnBMWEtyb0lNZzNxaks1OXUyLXBtbkMwR1FqNFdrenUtb2FRUFVaR2xyRVhSN1pKUDJGSXRhSmhnSUZLZnh5ampwZHdSVjhtWHI4Rm9yakQyeFNsM20zWWZCaHdFbHRYc2VFSFJJSkp3eF8wQV80T216WHN4NDFqa2Ftdi1oMEwzNUJfNkN2cHAwY285aGlTblhGTGR50gH6AUFVX3lxTE0wUlMwSkIwOUxadjdsclhLalVvWDJYbjdsMWJZcVM0WTV5RFZyQWVwazRKaFBUWUxwNVZlVFVSMVhVUTB5cldVRmlsdEVZZzBTaVkteXU2ak9rYmdYX1FQMEx2eEVVYVh3cGY3a2tZNHd5NGxTaFBPc1pjMGxHMldlUndIMUNVb3IyR3JmREtJeVYyUmlEaG9YMC1tYlVGZ1NRRzRndndrWG1SRDYzRVJIU3VSM2pzSThacmtIWndUeGhKYmRTOUdVbHlnaGl3eTRUSjBjb0tad2prenk5NlRqUUltWlA3TUZoZUZvcl9CcDZmTmUzdmwtVXc?oc=5",
+      "source": "ET CIO",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-27T08:30:00+00:00"
+    },
+    {
+      "title": "H.E. Sam Sethserey Delivers a Presentation on AI Governance in Cambodia at the 10th Regional Symposium in the Republic of Korea - ក្រសួងប្រៃសណីយ៍និងទូរគមនាគមន៍",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNHEtTXd5OHRSam9keEw3SEtVTGc3ZndDdWhvdG1WZkRtc2cwRGRGSGZ3b2UtbXBBME9KZlBvdTRjd0hhQ2J4ZzBkR2d2YWtRLWpleDZGNUNFQXoyTFJiaW9xQ3F4TlVKRktCRjZlRXdWMWhiVC1GcEdMdkRJV2JtNng3QTEwMlBYaW1DVDFkZTJMQzBrLUc4R21TSFlWcmR3enQzNnFzWUJWc3BaUHZqMFB1X0tlQVRYZUxKT2ZDU1ZaclpOeWNQQ2xwVVpBSXJYOHhXb3R0RU1JVE5CZDZsVHRzaVFZcjM0VzlrUWNXaw?oc=5",
+      "source": "ក្រសួងប្រៃសណីយ៍និងទូរគមនាគមន៍",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T07:48:00+00:00"
+    },
+    {
+      "title": "Greece a European tech hub, €1 billion in new projects planned, Digital Governance Min Papastergiou says - Μακεδονικό Πρακτορείο Ειδήσεων",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN0MzdDZ0NDU3UEdmZWZORy1pc0JMcFJkZE5OVDRDVjdyVGZDaVBCOGdTV0pINGN2VHl6dlNjYnM0MWstUFlVVFRrSHFLa1R2cjFTdHF1eGhhdWdRVkRhYlhNSGt0SEhWMW9YT19TdEFkMDJLcktXT2ZHdTBUdkdjVHhmNUx1Qk1BN1NPakJUS1Z4YnlXVUxnTUExV1hFNjNyUzJBdXJxMy1fdWJFenFhaGt1cXFGSFYxMlQwa3Rpa1VxWFdRVVlHWjJCSXRqUlkxaDNXTUtqRUsxR2VxRjlF?oc=5",
+      "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T22:15:09+00:00"
+    },
+    {
+      "title": "Governors Propose Federal-State Framework for AI Governance, Seek to Preserve State Authority - CDO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM1Y4dGVqcUlFdTRQUE40ZnBQWDFUdEl5YUlnZG9jMy1YZV9STGtqX3FidmdqTDRjcVZpeW1QaERSalcxMVRNMnNhRXRZd3JQdlNCdjR4SWUzMTVHX0JwM0NOVml4TDRsd2NHa0xySDNLR1FjUFo5LVJNYkhoV2NjMWJ1aEJNLXh2R24zZmZHOEVrSVhxcWVpdzJXSWpUSWZwY0JXTkJOTFBqYVVXZEdsT1lHWTNvSEYxY3FRNmpLbFBaUGRPNjBsMVRSN2kyT2VpUXQ1V0ltVjBQVERp?oc=5",
+      "source": "CDO Magazine",
+      "category": "gov",
+      "region": "eu",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-23T12:14:00+00:00"
+    },
+    {
+      "title": "Cyber Training Targets Maryland Workers of Varying Expertise",
+      "url": "https://www.govtech.com/security/cyber-training-targets-maryland-workers-of-varying-expertise",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T22:44:21+00:00"
+    },
+    {
+      "title": "AI-Powered Disaster Response Tech Expands to Users in 14 States",
+      "url": "https://www.govtech.com/public-safety/ai-powered-disaster-response-tech-expands-to-users-in-14-states",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T21:50:24+00:00"
+    },
+    {
+      "title": "Resilience Is the State CIO’s No. 1 Job in 2026",
+      "url": "https://www.govtech.com/policy/resilience-is-the-state-cios-no-1-job-in-2026",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T21:11:00+00:00"
+    },
+    {
+      "title": "What’s New in Digital Equity: Celebrating Historic Investments",
+      "url": "https://www.govtech.com/network/whats-new-in-digital-equity-celebrating-historic-investments",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-25T20:05:15+00:00"
+    },
+    {
+      "title": "New York State Grants Reward Local Government Efficiency",
+      "url": "https://www.govtech.com/civic/new-york-state-grants-reward-local-government-efficiency",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T23:35:45+00:00"
+    },
+    {
+      "title": "Years After Historic Broadband Bill, Much Work Remains",
+      "url": "https://www.govtech.com/network/years-after-historic-broadband-bill-much-work-remains",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T22:21:58+00:00"
+    },
+    {
+      "title": "Report: Government Employees More Susceptible to Some Phishing Attacks",
+      "url": "https://www.govtech.com/security/report-government-employees-more-susceptible-to-some-phishing-attacks",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T21:57:47+00:00"
+    },
+    {
+      "title": "SenseNet Raises $43M to Expand Wildfire Detection Tech",
+      "url": "https://www.govtech.com/biz/sensenet-raises-43m-to-expand-wildfire-detection-tech",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T21:37:47+00:00"
+    },
+    {
+      "title": "Colorado Takes myColorado App Offline After Cyber Incident",
+      "url": "https://www.govtech.com/security/colorado-takes-mycolorado-app-offline-after-cyber-incident",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T19:59:23+00:00"
+    },
+    {
+      "title": "Rhode Island CIO Brian Tardiff Announces His Departure",
+      "url": "https://www.govtech.com/workforce/rhode-island-cio-brian-tardiff-announces-his-departure",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T18:40:27+00:00"
+    },
+    {
+      "title": "Pennsylvania law allows Turnpike to share vehicle data during missing-persons alerts",
+      "url": "https://statescoop.com/pennsylvania-law-allows-turnpike-to-share-vehicle-data-during-missing-persons-alerts/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": false,
+      "pub_date": "2026-11-25T17:52:58+00:00"
+    },
+    {
+      "title": "Colorado mobile ID app hacked, app shut down amid investigation",
+      "url": "https://statescoop.com/colorado-mobile-id-app-hacked-app-shut-down-amid-investigation/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-11-24T19:15:40+00:00"
+    },
+    {
+      "title": "ACF launches scorecard to track states’ foster care capacity",
+      "url": "https://statescoop.com/acf-launches-scorecard-to-track-states-foster-care-capacity/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": false,
+      "pub_date": "2026-11-23T19:54:55+00:00"
+    }
+  ]
+}
