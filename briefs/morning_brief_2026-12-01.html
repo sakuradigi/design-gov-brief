@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從硬體製造到算力治理：設計重塑日常永續，技術官僚正全面改寫公共政策 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-01</div>
+    <div class="headline">從硬體製造到算力治理：設計重塑日常永續，技術官僚正全面改寫公共政策</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Design is not just what it looks like and feels like. Design is how it works, and governance is the invisible architecture that decides who it works for.</div>
+      <div class="quote-text-zh lang-zh-only">設計不只是外觀與手感，而是它如何運轉；而治理，正是決定這套運轉為誰服務的隱形架構。</div>
+      <div class="quote-author">— Keller Easterling (建築學者與空間理論家)</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">日本包裝獎以撕開絕緣巧思翻轉廢棄電池安全，展現微小互動的大威力</li>
+        <li class="flash-item">美歐同步將算力與資料架構納入監管，AI治理正從道德口號落地為工程指標</li>
+        <li class="flash-item">美國各州技術長走出機房推動立法，預示公共決策正式邁入技術專家領航時代</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/column/souieba202611/" target="_blank" rel="noopener">多摩美學生刊物與防醉酒杯：日常觀察如何提煉出幽默解方</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">JDN編集部の「そういえば、」 | 編集部の「そういえば、」―『Graph Press』と“飲みすぎ防止”のビアグラス</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/11/soieba01.jpg" alt="JDN編集部の「そういえば、」 | 編集部の「そういえば、」―『Graph Press』と“飲みすぎ防止”のビアグラス" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">日本設計圈總擅長在微不足道的瑣事裡挖出寶藏。這篇編輯隨筆聊到學生自製刊物深挖創作背後的「焦香與鍋巴」，以及一款讓人下意識減慢飲酒節奏的啤酒杯。這件事的啟發在於，最好的社會創新往往不是宏大的口號，而是直面人性弱點的溫柔提醒；透過器物形狀改變行為，遠比嚴肅說教來得優雅且持久。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Japan Design Net highlights student-led design zines and intuitive objects like a beer glass designed to curb overdrinking, proving that meaningful behavioral nudges often arise from observant, playful, and empathetic everyday micro-interventions. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/news/2026/11/91276/" target="_blank" rel="noopener">撕開即絕緣的廢電池包裝：用微小直覺動作瓦解起火危機</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">大賞は「めくるだけで、安全に捨てられる電池」。「日本パッケージデザイン学生賞2026」の入賞作品が決定</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/11/87516-75-f51902effe582c386a14db3aaee3474d-1772x1490-1.webp" alt="大賞は「めくるだけで、安全に捨てられる電池」。「日本パッケージデザイン学生賞2026」の入賞作品が決定" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">拿大獎的不是浮誇的酷炫概念，而是一個「撕開就能順手絕緣」的廢電池包裝設計。鈕扣電池亂丟引起的火災是長年痛點，學生設計師抓住丟棄時的直覺動作，把安全防護內建在包裝殘骸中。這告訴我們，永續與安全不需要逼大眾學習複雜守則，只要在使用者旅程的最關鍵一步，把對的選擇做成最省力的直覺反應。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">The Japan Package Design Student Award 2026 honored a battery packaging concept that safely insulates spent batteries with a single peel, turning vital household safety into an effortless, friction-free habit. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/rollr-refillable-deodorant-packaging-design-mother-design/" target="_blank" rel="noopener">精油滾珠瓶變身奢華擺飾：Mother Design 把除臭劑做成傳家寶</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Rollr: Refillable Deodorant Packaging Design by Mother Design</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_rollr-mother-design.jpg" alt="Rollr: Refillable Deodorant Packaging Design by Mother Design" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">誰說補充包環保產品就得長得像寒酸的塑膠袋？Mother Design 為 Rollr 打造的凹槽玻璃瓶與寶石滾珠，直接把最私密的個人衛生用品升級成梳妝台上的精品。永續設計正在告別「自我犧牲」的苦行僧美學，邁向「因為極致迷人而讓人捨不得丟」的慾望經濟，這才是推動減塑長期循環的真正解藥。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Mother Design elevates refillable deodorants into luxury artifacts with fluted glass and gemstone rollers, demonstrating that sustainable consumer behavior thrives best when driven by desirable aesthetics rather than moral obligation. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/book-design-doing-design-kids-loredana-bontempi/" target="_blank" rel="noopener">不把孩子當笨蛋的手作書：打破代溝的視覺思維啟蒙</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Book Design: Doing Design with Kids by Loredana Bontempi</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_doing-design-with-kids-loredana-bontempi-set-margins_0.jpg" alt="Book Design: Doing Design with Kids by Loredana Bontempi" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">這本書最迷人的地方，在於它完全不採由上而下的幼教腔調，而是把兒童當作平起平坐的創作者。透過開放式的視覺練習與動手實驗，讓大人與小孩在同一張工作桌上重新理解世界。這意味著未來的設計教育不再是灌輸既定美感標準，而是培養面對未知混亂時，能用雙手與視覺邊玩邊解題的思維韌性。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Loredana Bontempi&#x27;s new book treats children as serious creative peers, fostering visual thinking and hands-on experimentation without condescension, redefining intergenerational creative pedagogy for modern families. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/branding-blue-diamond-brand-identity-turner-duckworth/" target="_blank" rel="noopener">以堅果本體為核心：Turner Duckworth 擦亮百年藍鑽杏仁招牌</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Branding: Blue Diamond Brand Identity by Turner Duckworth</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_78.jpg" alt="Branding: Blue Diamond Brand Identity by Turner Duckworth" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">加州百年堅果品牌 Blue Diamond 的全新識別，大膽拋棄過去雜亂的包裝元素，直接把「杏仁是超級食物」作為視覺核心。Turner Duckworth 用純粹的鑽石幾何與高對比色塊，在超市貨架上一眼定勝負。這對老品牌的啟示是：面對眼花撩亂的新興健康零食，老字號翻新的捷徑不是隨波逐流，而是把自身最核心的資產提煉得更純粹、更巨大。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Turner Duckworth revitalizes the century-old Blue Diamond brand by stripping away visual noise and centering the almond as a heroic superfood, proving that heritage brand modernization relies on radical clarity. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xWjJBMlNKRXZ4WE14RjRrbDNjQko1TmYtTGVHYS1NcVljNEdyclhuVVoyZnF4UFYtYlM2SG9PdGVaX010ZmpYakFqNUVGUUFJTmUwZENDeXpuTUJFaVV5N2FR0gFnQVVfeXFMT0U0ZzNGUzFVYm9IVEZaZ1F2YjNFUm5fQ0Fod2hURHI0WXktVkJkYnh5M194bHVWYUlVOU5sNkNnc0lWd3dFakZ6ZVVSTFFrUE1oMDJYOWo3UUd2dzhmZzA3b29ZbmNjUQ?oc=5" target="_blank" rel="noopener">台灣別只當代工軍火庫：在演算法規則制定中搶下制度話語權</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">自由開講》台灣別只造晶片 AI治理也要搶話語權 - 自由評論網</div>
+            <div class="item-sentence lang-zh-only">台灣在全球半導體鏈佔據咽喉位置，但若只甘於扮演「代工硬體製造商」，很容易在下一輪地緣政治與數位秩序中失去戰略主動。這篇投書點出核心痛點：算力是肌肉，治理才是大腦。台灣具備民主法治與多元數據土壤，唯有主動參與甚至主導區域級的 AI 倫理與法治協調，才能從硬體供應者躍升為數位文明的關鍵規則制定者。 <span class="src">— 自由評論網</span></div>
+            <div class="item-sentence-en lang-en-only">An urgent op-ed urges Taiwan to transcend its hardware-foundry identity by proactively contributing to global AI governance frameworks, transforming geopolitical vulnerability into institutional and normative soft power. <span class="src">— 自由評論網</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUZPNGpVeWJpTmdya2N3MTExUEhtRFE3MGFsN0dRNXpFYVg4Sm9hUk5XZ2RQRmd6LUpHY1dKMENZdTZTaTBldUxBQ1gxajdPMUZsVkd4dVBtM2NaZUxrcjZTVUdDWTF6NzRUV1R2VjYxcERKaXpWTWN0S1I2WE16NDZjTGx2ZkRzMkt6RW5vZw?oc=5" target="_blank" rel="noopener">用工程儀表板量化歐盟法規：算力追蹤讓合規不再是打高空</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">SageMaker FLOPs Meter: EU AI Act Fine-Tune Tracking - explainx.ai</div>
+            <div class="item-sentence lang-zh-only">當各界還在爭論《歐盟 AI 法案》有多嚴苛時，AWS 上的 SageMaker 已經把法規要求轉化為精確的 FLOPs（浮點運算次數）監控儀表板。這是一個極為重要的風向球：未來的法遵與治理不再仰賴厚重的法律文件審查，而是直接沉澱為工程管線中的計量代碼。誰能把模糊的法律條文轉化為自動化的雲端度量衡，誰就能掌握企業市場。 <span class="src">— explainx.ai</span></div>
+            <div class="item-sentence-en lang-en-only">Tracking model fine-tuning compute against the EU AI Act directly within AWS SageMaker signals a major shift: AI compliance is rapidly evolving from legal abstraction into automated, real-time engineering metrics. <span class="src">— explainx.ai</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNaDk5N1NSYnIybDQxdlpEY0ZSN0pLSTN5b3p3MzJfVWZxeU9BcFNDaExSMVI3Ymt4XzV0SUpFQ2dvaDJMVGwxQkJvb01lRWtYOHgta2ZFZ3Q1Q040TThJOWhxYVFtNDRlSjBxeElDRnFmc3gtS0tMWFFaY3Z1cWtjdm5OaHNRU1pqZU1ucnI2ZG9ucnFyTkh4Wi03aF9ndkVIRlBFV1BaQklfc0pUb1ZXWg?oc=5" target="_blank" rel="noopener">奈及利亞培育新世代科技律師：新興市場正在搶攻數位裁判席</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">PLPG Legal Announces Deadline for Young Lawyers’ Data Protection, AI Governance Training - BarristerNG.com</div>
+            <div class="item-sentence lang-zh-only">奈及利亞法律團隊啟動青年律師培訓，鎖定資料隱私與 AI 治理實務。這件事的看點在於「全球南方」正在加速培養自己的法規先鋒，不再任由歐美跨國巨頭單向輸出數位規則。新興市場的在地法律人才一旦熟悉演算法治理，就能在跨國科技投資、在地資料主權與跨境金融博弈中建立防護盾，這是真正的數位平權基石。 <span class="src">— BarristerNG.com</span></div>
+            <div class="item-sentence-en lang-en-only">PLPG Legal&#x27;s initiative to train young Nigerian lawyers in AI governance highlights the Global South’s push to cultivate indigenous legal talent, safeguarding data sovereignty against unilateral Western regulatory exports. <span class="src">— BarristerNG.com</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/policy/state-cios-increasingly-inform-and-push-for-legislation" target="_blank" rel="noopener">告別修電腦的機房配角：美國各州資訊長正大步跨入立法前線</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">State CIOs Increasingly Inform — and Push for — Legislation</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/7b1f3f3/2147483647/strip/true/crop/840x408+0+15/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2F7a%2Fda%2F04ac2c9e469abaf95e9a6641974b%2Fdept-advocate.jpg" alt="State CIOs Increasingly Inform — and Push for — Legislation" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">過去政府的資訊長（CIO）往往被當成處理伺服器當機的技術後勤，但如今各州 CIO 紛紛站上聽證會第一線，直接起草推動 AI 與隱私法案。這標誌著公共治理體系的典範轉移：當數位科技深度滲透交通、醫療與治安，懂架構的技術官僚不再只是政策的「執行者」，而是決定社會遊戲規則的「共同架構師」。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">US state CIOs are evolving from back-office IT managers into proactive legislative architects, spearheading public policy on AI and cybersecurity to ensure technological reality informs statutory design. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WNkE3VWVTWnNNQy0tckhsWDhTZ1VzOU00cDdHSzdBVXRUb05KSXlTSWdkQnJpLTZSZlVNd0ZZVHB4bEMxYktOY3EyeDlsZENmWGc?oc=5" target="_blank" rel="noopener">開放資料架構省下三成預算：現代資料湖如何成為合規中樞</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">開放資料架構降本28% 現代資料湖成AI治理核心 - 蕃新聞</div>
+            <div class="item-sentence lang-zh-only">現代資料湖架構不僅讓儲存成本降了將近三成，更成為 AI 治理的地基。很多組織談治理只盯著最終產出的模型，卻忽略底層數據血統混亂、授權不清的災難。這項實踐告訴大家，AI 治理最划算的起點不是買一堆事後審計工具，而是在資料剛進水庫的那一刻，就用開放架構把血統溯源與成本控制做好做滿。 <span class="src">— 蕃新聞</span></div>
+            <div class="item-sentence-en lang-en-only">Adopting open data architectures cuts infrastructure costs while serving as the operational backbone for AI governance, proving that robust algorithmic compliance starts with transparent data provenance, not afterthought audits. <span class="src">— 蕃新聞</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-01 08:03:09 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
