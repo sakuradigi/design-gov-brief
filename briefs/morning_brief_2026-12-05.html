@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從制服機能革命到航太級AI防線：當實體場域重塑碰上敏捷科技治理 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-05</div>
+    <div class="headline">從制服機能革命到航太級AI防線：當實體場域重塑碰上敏捷科技治理</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Technology is the answer, but what was the question?</div>
+      <div class="quote-text-zh lang-zh-only">科技是答案，但我們當初的問題究竟是什麼？</div>
+      <div class="quote-author">— Cedric Price</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">東京新木場打破工廠圍牆，將傳統木業聚落翻轉為永續創意實驗場。</li>
+        <li class="flash-item">太空防衛視角敲響警鐘，企業AI治理正從合規表態轉向高容錯韌性作戰。</li>
+        <li class="flash-item">費城升級311市政App，用AI減輕公務負擔並重新定義市民數位體驗。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/733647.html" target="_blank" rel="noopener">新木場打破工業邊界：傳統木業聚落如何轉型為開放共創實驗場</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">新木場・辰巳のものづくりの現場をひらく 「SHINKIBA CREATIVE HUB 2026」</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/202611111039506af3c766696d7.png" alt="新木場・辰巳のものづくりの現場をひらく 「SHINKIBA CREATIVE HUB 2026」" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">東京新木場與辰巳一帶向來是木材與製造重鎮，但第二屆「SHINKIBA CREATIVE HUB」選擇打開平時門禁森嚴的工廠，邀請設計師與大眾走進第一線。這不僅是一場地方創生嘉年華，更揭示了成熟工業聚落的生存焦慮與轉型契機——製造端不再只當代工下游，而是企圖藉由開放黑手現場，直接與創意社群對話，將沈睡的材料技術轉化為當代永續設計的養分。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">The second SHINKIBA CREATIVE HUB transforms Tokyo&#x27;s industrial timber district into an open innovation ecosystem. By inviting designers directly into workshops, the initiative turns traditional manufacturing heritage into collaborative, sustainable design ventures. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/733283.html" target="_blank" rel="noopener">告別拘謹假面：APA飯店新制服以「能快跑的優雅」顛覆款待美學</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">アパホテル、7年ぶりにフロントスタッフの制服を一新。品位ある佇まいと「走ることができる機能性」を両立</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/main-1.jpg" alt="アパホテル、7年ぶりにフロントスタッフの制服を一新。品位ある佇まいと「走ることができる機能性」を両立" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">APA飯店隔了七年換新制服，最耐人尋味的要求竟然是「兼顧端莊與能奔跑的機能性」。過去旅宿業制服常陷入筆挺卻僵硬的傳統審美，逼得前線人員在優雅與活動力之間妥協。這次石川裕太操刀的設計直擊痛點：在少子化、高工時與緊急應變需求大增的當下，真正的尊嚴與服務品質，建立在工作人員能否自在自如地行動，而非一身拘謹的行頭。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">APA Hotel&#x27;s first uniform overhaul in seven years highlights ISHIKAWAYA&#x27;s blend of hospitality elegance and active functionality. The redesign reflects modern workplace realities, empowering front-line staff with comfortable movement during daily operations and emergencies. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/poster-design-1970s-typography-holdovers-posters/" target="_blank" rel="noopener">重返七零年代溫度：電影海報排版如何用微小缺口喚醒集體鄉愁</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Poster Design: 1970s Typography on The Holdovers Posters</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_holdovers-movie-posters-fonts-use.jpg" alt="Poster Design: 1970s Typography on The Holdovers Posters" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">《滯留生》海報沒有依賴浮誇的3D特效，反而以ITC Souvenir與Peachy Keen字型，精準重現1970年代紙本印刷的溫暖與粗糙感。設計師巧妙地將導演名字塞進字母T下方的留白凹槽，展現了實體排印時代特有的工藝趣味。在生成式AI大量產出光滑無暇圖像的今天，這種刻意保留復古缺陷與排版呼吸感的設計，反而成了最稀缺的情感錨點。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Designers AV Print and Nate Carlson revived 1970s print aesthetics for The Holdovers poster campaign using classic typography. By embracing vintage typesetting nuances, the visual identity cuts through modern digital polish to deliver authentic nostalgia. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/sven-harrys-konstmuseum-museum-brand-identity-sdl/" target="_blank" rel="noopener">建築與字體的空間互文：斯德哥爾摩美術館識別的無縫落地實踐</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Sven-Harrys Konstmuseum: Museum Brand Identity by SDL</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_sven-www-stockholmdesignlab-se.jpg" alt="Sven-Harrys Konstmuseum: Museum Brand Identity by SDL" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">Stockholm Design Lab為Sven-Harrys藝術博物館打造的新識別，示範了平面設計如何與實體空間深層共鳴。大面落地玻璃上的金色無襯線字體、染色紙張特刊與搶眼海報，共同構成一致的觸覺記憶。這證明當代文化品牌不再只是把標誌印在周邊商品上，而是必須將字體、光影與建築材質融為一體，讓參訪者在走進大門的瞬間就置身於完整的品牌敘事之中。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Stockholm Design Lab crafted an integrated brand identity for Sven-Harrys Konstmuseum, aligning golden typography with architectural glass facades and textured paper catalogues to create an immersive, tactile cultural presence. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/love-and-money-unveils-different-brand-identity/" target="_blank" rel="noopener">巨額種子輪的視覺豪賭：Love and Money如何四週定調品牌世界觀</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Love and Money Unveils the Different Brand Identity</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_86.jpg" alt="Love and Money Unveils the Different Brand Identity" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">澳洲創意團隊Love and Money僅花四週，就為募資4800萬美元的新品牌Different完成視覺定位。他們以「Worlds Apart」為核心，用一個傾斜橢圓串起三個手繪世界，打破了傳統科技新創非黑即白、極簡冷淡的視覺陳腔。這反映出當前創投環境的殘酷現實：產品技術大家都在抄，唯有在第一天就端出獨特世界觀與人文筆觸的品牌，才能在極度同質化的資本市場中被記住。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Love and Money designed the brand identity for tech startup Different in four weeks for a $48M debut. Combining hand-drawn worlds with a slanted oval motif, the branding eschews tech minimalism in favor of rich narrative depth. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xY3hQRzYyejZlYXZ2Qms1Qzl5MWNHc3F1akxCOEU4UEJDOWtUYjBIcVdWTXlMM21Vcm5yRklXcDJJb0lMekZXNTJRVHIzMmtBQnc?oc=5" target="_blank" rel="noopener">翻轉農業大縣刻板印象：雲林雙數位地標背後的公共美學與空間治理</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">雲林縣積極推動雙數位地標計畫 強化智慧城市形象 - 蕃新聞</div>
+            <div class="item-sentence lang-zh-only">雲林縣推動「雙數位地標計畫」，試圖透過科技裝置重構城市門戶意象。非六都縣市常面臨資源分散、公共空間缺乏亮點的困境，這類地標工程表面上是宣示智慧城市願景，核心考驗卻在於能否脫離「為科技而科技」的LED燈光秀陷阱。成功的數位公共藝術必須與在地常民生活、產業地景深度結合，否則很容易淪為一次性的政績裝飾品。 <span class="src">— 蕃新聞</span></div>
+            <div class="item-sentence-en lang-en-only">Yunlin County&#x27;s dual digital landmark project aims to modernize the agricultural region&#x27;s public image. The initiative tests how regional governance can blend smart technology with local identity without descending into superficial visual displays. <span class="src">— 蕃新聞</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb0Z2a0pLbTlOcjEyWFdyd28tZzc4ekd6b0NvUVdISDlDRy1JX2hKd2czQnJBTDNNWjh1T3pLTHkxYmkyeGxaRDliaENiVE5kLXRnUng3cndMak5lT1dtNTdJTklPVFFGR1dNcjNacUlVNWhaOEF5QnN3aDJVdUo1TVdZVFdOVEM1dDNHYUYzRjgxZUEwazZkUDFjN1lEM2c5bVpUZ0JWNEpzb0psSzdmZXJkV2pvRUlISXBhMmpRZ0xfYVV5TEVIVXNObjVLTUJWM2FLVVYzVQ?oc=5" target="_blank" rel="noopener">把AI當高空作戰系統：航太防衛經驗給一般董事會的治理震撼彈</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">What Chairing the Space Force Association Taught Me About AI Governance That Most Boardrooms Miss - Entrepreneur</div>
+            <div class="item-sentence lang-zh-only">太空部隊協會主席向企業高層提出尖銳警告：大多數董事會對AI的理解，仍停留在「防弊合規」的被動清單上，但高風險防衛領域教會我們的是「動態容錯與快速回饋機制」。當AI深度介入關鍵決策，企業該防備的不再只是資料外洩或智慧財產爭議，而是整個系統在失常時有沒有彈性降級與人工接管能力——這是從被動防守跨向營運韌性的關鍵轉型。 <span class="src">— Entrepreneur</span></div>
+            <div class="item-sentence-en lang-en-only">Drawing from aerospace defense practices, this analysis urges corporate boardrooms to move beyond compliance checklists. Effective AI governance demands operational resilience, dynamic fault tolerance, and clear fail-safe protocols during mission-critical tasks. <span class="src">— Entrepreneur</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBOV19vanpfenN5Y2hWZHdqam9fUEgxWDhRMk1oekZaaldzZlo2WDM3TGo3d0h6eEdjdk1ack1xMlN5T0cyaXIxQUNCRjRRT3BKVG13NXd4YUMtTjIwcy1qakd1d0J2aWk5NUE?oc=5" target="_blank" rel="noopener">法律合規轉向戰略賦能：日本律所推出AI Ready顧問搶攻治理藍海</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">荒木法律事務所、企業の「AI Ready」を実現する「グローバルAIガバナンス支援サービス」を2027年3月より提供開始 - PR TIMES</div>
+            <div class="item-sentence lang-zh-only">東京荒木法律事務所將於2027年推出全球AI治理支援服務，協助企業達成「AI Ready」。這顯示法律專業正迎來典範轉移：律師不再只在訴訟或違約後出面收拾殘局，而是必須在演算法開發前置期，就提供倫理審查、跨境資料合規與商業風險地圖。未來的企業競爭力，取決於誰能在技術狂奔與監管紅線之間，鋪設出一條既合法又能大膽創新的快速跑道。 <span class="src">— PR TIMES</span></div>
+            <div class="item-sentence-en lang-en-only">Tokyo-based Araki Law Firm announced a global AI governance service launching in 2027 to help corporations become AI Ready. The service signals a shift in legal counsel toward proactive risk mapping and strategic technology enablement. <span class="src">— PR TIMES</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/gov-experience/philadelphia-relaunches-its-philly311-app-upgrading-ux" target="_blank" rel="noopener">民怨轉化為精準派工：費城重構311系統的公共服務體驗啟示</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Philadelphia Relaunches Its Philly311 App, Upgrading UX</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/e6ac5b4/2147483647/strip/true/crop/6000x2917+0+542/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2Fce%2F8d%2F1f18b7044641b8937109356064e8%2Fjonathan-gong-tl3jdtz-uym-unsplash.jpg" alt="Philadelphia Relaunches Its Philly311 App, Upgrading UX" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">費城市政府重新上線Philly311 App，以優化使用者體驗並導入AI自動分類市民陳情。市政服務App常因介面晦澀、通報泥牛入海而被居民嫌棄；費城的改版證明，好的公部門UX不是炫技，而是精準幫後端行政團隊分流減負，同時讓前線市民看見即時處理進度。當科技能切實縮短坑洞被修補的時間，市民對數位政府的信任感才會真正落地。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">Philadelphia relaunched its Philly311 app, utilizing AI categorization to streamline civic service requests. By fixing user experience bottlenecks, the city turns routine administrative complaints into responsive public infrastructure management. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9QM3M3ektia2UtTllvQkVKMk1jX1JnaEFXbHJOMDZmSGNPaHRGdWx1WlBGbEo5ejRXb2JVRm1wbmI1cTlfbmZGR1BfbXcxY19jYUk4RTVOTVNtOWVPZTVIMHFveUNuNDZWSWN4bQ?oc=5" target="_blank" rel="noopener">從道德呼籲到商業落地：台美跨界對話揭開責任AI的實踐路徑</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">商學院信義書院攜手美方夥伴談全球AI治理 從企業創新到責任實踐 - NCCU MAIL</div>
+            <div class="item-sentence lang-zh-only">政大信義書院與美方機構聯手探討全球AI治理，直指從「社會責任」到「商業實踐」的鴻溝。當全球大型語言模型狂飆，學術界與產業界開始意識到：光談抽象的倫理價值毫無意義，企業需要的是一套可量化評估、可融入商業模式的具體準則。唯有將責任AI內化為品牌資產與風控指標，社會責任才不會在營收壓力下變成第一個被犧牲的空話。 <span class="src">— NCCU MAIL</span></div>
+            <div class="item-sentence-en lang-en-only">A symposium co-hosted by NCCU&#x27;s Sinyi School and US partners bridged the gap between AI ethics and business implementation. The dialogue stressed translating abstract principles into verifiable risk assessments and sustainable commercial strategies. <span class="src">— NCCU MAIL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-05 08:03:09 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
