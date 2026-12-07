@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>廢棄高架與大學舊址的空間轉譯，對撞實體化AI治理與校園科技監控的界線省思 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-07</div>
+    <div class="headline">廢棄高架與大學舊址的空間轉譯，對撞實體化AI治理與校園科技監控的界線省思</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Cities have the capability of providing something for everybody, only because, and only when, they are created by everybody.</div>
+      <div class="quote-text-zh lang-zh-only">城市之所以有能力為所有人提供容身之所，只因為、且唯有在它是由所有人共同創造時才會實現。</div>
+      <div class="quote-author">— Jane Jacobs</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">日本正將高架橋與舊校區轉型為兼具生態與未來的公共聚落</li>
+        <li class="flash-item">生成式AI落地金融業，治理重心已從喊口號轉為底層數據清洗</li>
+        <li class="flash-item">大學校園科技政策引發違憲爭議，揭示數位管制的言論自由界線</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/news/2026/12/91168/" target="_blank" rel="noopener">景觀設計不再只是綠化造景，而是引導人與自然重塑關係的體驗工程</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">【求人情報】ランドスケープデザインを手がける有限会社アースケイプが、ランドスケープデザイナーを募集</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/11/67a0616316001.jpg" alt="【求人情報】ランドスケープデザインを手がける有限会社アースケイプが、ランドスケープデザイナーを募集" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">日本 Earthscape 的徵才訊息看似平凡，卻精準點出後疫情時代景觀專業的質變。現代公共與商業空間早已厭倦罐頭式的花草綠化，轉而追求能讓都市人『重新感知土地』的空間敘事。景觀設計師如今的角色更像環境策展人，透過地形、原生植被與互動動線，把戶外環境變成修復心理焦慮、促成社群連結的社會基礎設施。這對台灣正推動的韌性城市與開放空間設計，提供了極具溫度的借鏡。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Earthscape&#x27;s recruitment highlights an ongoing paradigm shift in landscape architecture: moving beyond decorative greenery toward designing immersive experiences that reconnect urban citizens with nature, creating resilient spaces for psychological well-being. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/report/designart-tokyo-2026-1/" target="_blank" rel="noopener">走過十年的東京設計週：將廢棄高架橋化為當代城市策展的最佳實驗場</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">旧高速道路KK線をはじめ、秋の東京がデザインとアートの舞台になった「DESIGNART TOKYO 2026」</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/11/a3dbee106d9e25ab464adc39fcace242.jpg" alt="旧高速道路KK線をはじめ、秋の東京がデザインとアートの舞台になった「DESIGNART TOKYO 2026」" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">迎來十週年的 DESIGNART TOKYO 把廢棄的首都高 KK 線變成了展演舞台，這絕對是今年最漂亮的都市再生範例。它向我們證明：設計節慶不該只是把漂亮物件塞進封閉展館，而是要把設計當作解鎖城市閒置空間的鑰匙。當市民漫步在原本屬於汽車的高架橋上看藝術裝置，城市基礎設施的定義被徹底顛覆。設計介入公共資產的真正價值，在於重新喚醒人們對城市未來生活方式的集體想像力。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Marking its 10th anniversary, DESIGNART TOKYO 2026 revitalized the decommissioned KK expressway into an urban art stage, demonstrating how design festivals can unlock idle public infrastructure and redefine civic imagination. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/branding-royal-exchange-theatre-identity-dixonbaxi/" target="_blank" rel="noopener">曼徹斯特半世紀劇院重塑品牌：用隨性手寫字體打破劇場的高冷階級感</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Branding: Royal Exchange Theatre Identity by DixonBaxi</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_88.jpg" alt="Branding: Royal Exchange Theatre Identity by DixonBaxi" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">DixonBaxi 為 50 週年的皇家交易所劇院操刀的新識別，最大膽的亮點在於拋棄了傳統文化機構偏愛的古典襯線體，改採一抹薄荷綠的隨性手寫字與模組化海報系統。這背後的品牌策略非常通透：面對新一代數位原住民，劇場必須擺脫高高在上的精英姿態，用更有呼吸感、街頭感和現場張力的視覺語言對話。設計的核心任務不是膜拜歷史，而是讓半世紀的老靈魂在當代日常中繼續鮮活。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">DixonBaxi refreshed the Manchester Royal Exchange Theatre&#x27;s 50-year identity with a mint script mark and dynamic poster system, dismantling institutional elitism to connect with younger generations through tactile, accessible storytelling. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/best-week-typeone-09-ruhrtriennale-and-era/" target="_blank" rel="noopener">撕開拉鍊才能讀的雜誌：實體紙本如何用物質感在純數位時代打一場漂亮逆襲</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Best of the Week: TYPEONE 09, Ruhrtriennale, and era</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W49.jpg" alt="Best of the Week: TYPEONE 09, Ruhrtriennale, and era" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">在一切都被演算法餵養的時代，本週精選的《TYPEONE》第9期在封底設計了一條必須親手撕開的亮黃色拉鍊。這種近乎儀式感的設計動作，正是實體出版對抗數位虛無的終極武器。當代平面設計正從單純的排版美學，走向結合材料學、包裝觸感與互動儀式的全感官體驗。讀者買的不再只是印刷文字，而是一段無法被螢幕複製、帶有破壞性快感的實體互動記憶。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Featuring TYPEONE 09’s physical zipper-strip cover and bold brand identities, this curation demonstrates how contemporary editorial design uses tactile, ritualistic materials to deliver sensory experiences that digital media cannot replicate. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/" target="_blank" rel="noopener">用 3D 工具替記憶寫日記：當數位孿生技術成為重返回不去的故鄉的詩意載體</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Look Harder: Anton Sokolov on Memory, Tokyo and the Worlds He Builds</div>
+            <img class="item-image" src="https://tympanus.net/codrops/wp-content/uploads/2026/12/Matter-of-Making-03-Anton-Sokolov-og.jpg" alt="Look Harder: Anton Sokolov on Memory, Tokyo and the Worlds He Builds" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">居於東京的設計師 Anton Sokolov 自建工具、把個人記憶轉譯成 3D 空間世界，這打破了我們對 WebGL 與三維渲染技術『只為商業展示服務』的狹隘理解。這是一場極其動人的數位轉譯實驗：當實體世界因地緣政治或個人離散而回不去時，代碼與多邊形建模便成了保存集體記憶的避難所。科技最性感的時刻，往往不是展現運算算力，而是被拿來安放人類最細膩幽微的情感。 <span class="src">— Codrops</span></div>
+            <div class="item-sentence-en lang-en-only">Tokyo-based designer Anton Sokolov repurposes 3D tools and custom rendering engines to digitally reconstruct lost memories and spaces, highlighting how technology can become an emotional archive for personal migration and nostalgia. <span class="src">— Codrops</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jMWp5R21GRkVGVGtPUDAxTGczUnFSSUZ1WFRIb1AzSEV4Y3RENjQwZExINHRqNVRXeUhnZzRCc09McGFkQnRYNi1xN2hCSzY3TUlidzkyTHA2ZXVIemtR?oc=5" target="_blank" rel="noopener">公股銀行築起 AI 治理防線：金融圈終於明白資安戰場的本質是演算法信任度</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">資安風險升公股銀建AI治理防線- 日報 - 工商時報</div>
+            <div class="item-sentence lang-zh-only">台灣公股銀行全面拉高層級建構生成式 AI 治理防線，釋放了一個強烈訊號：金融業對 AI 的態度已從熱中試驗，轉向對模型幻覺、資料投毒與深偽詐欺的全面防範。在高度監管的行業裡，誰能把防護網做得越透明，誰才能跑得越快。這不只是加裝幾套資安軟體的問題，而是整個組織架構與決策邏輯必須建立起即時糾錯與可驗證機制。失去信任防線，任何 AI 帶來的效率紅利都將是自噬的毒藥。 <span class="src">— 工商時報</span></div>
+            <div class="item-sentence-en lang-en-only">Taiwan&#x27;s state-owned banks are ramping up AI governance frameworks in response to cybersecurity risks, signaling a crucial industry transition toward algorithmic trustworthiness, operational transparency, and verifiable model deployment. <span class="src">— 工商時報</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQRDhaUmN6N0hrMDJ4OWxlR1lWYmJiQ0hla281UzlzNjVlc1dsT3ZNNGFDQkZmVjVzUlVzWjBOd3o3VDVsNGNfbTI4dW1JTjdkNmlyTHRpSjRVRUl5aE9ucXNkd1c0Z1V2bm43Zk41VGFEUS1ZMk4yN2szblF1eHdDZEV3bVJhVFBHUnVSQ29IVDNJclBhMmk4OHBPbzVQZDFYTGVjRk9RZTVhdFQ5NmEyelhldm9tUQ?oc=5" target="_blank" rel="noopener">AI 治理別再淪為空中樓閣：沒有治理好的乾淨數據，所有智慧代理都是災難</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Operationalizing AI Governance: Powering Agents and Models with AI-Ready Data - Database Trends and Applications</div>
+            <div class="item-sentence lang-zh-only">業界對 AI Governance 的討論終於回到了地表——如何讓資料具備『AI-Ready』的狀態。大家都在瘋 Autonomous Agents，但如果餵給模型的是破碎、充滿偏見或未去識別化的髒資料，再聰明的代理人也只會以極高效率產出災難。文章點醒了所有企業主：AI 治理絕不是法務部抽屜裡的幾紙合規聲明，而是深入到底層資料流動管道的架構工程。先把資料管好，你的 AI 才配談自主決策。 <span class="src">— Database Trends and Applications</span></div>
+            <div class="item-sentence-en lang-en-only">Operationalizing AI governance requires transitioning from theoretical compliance to engineering clean, reliable, and AI-ready data pipelines, ensuring autonomous agents deliver value rather than automating organizational chaos. <span class="src">— Database Trends and Applications</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3k5UFVzYjlyWEhUaW55REdKR1ltbzJJalVyamFCQ1pycEhnUGVNT0RKOHlNWHlpZXlJYjV0UTlyMVY1T09FSC1ZWC02MGJiUm9iNWp4U1RGNmxONzAySl9PaEt5M2QydnhvekQ5b0xSYzdvdHVXMDhMRi02UWM2Q0ZTbnJzWHB2ZlZuaG1yQ3dSNXNYX082YXE5NUdWTFdyMVdtX3pibFNpaHg1R1E?oc=5" target="_blank" rel="noopener">肯塔基大學科技政策被轟違憲：校園資安防禦與言論自由管制的危險平衡</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Beshear calls proposed UK tech policy unconstitutional, raises free speech concerns - Forward Kentucky</div>
+            <div class="item-sentence lang-zh-only">肯塔基州長公開砲轟肯塔基大學提出的科技新規涉嫌違憲、侵犯言論自由，這起事件狠狠揭開了公共機構在數位治理上的巨大盲區。管理者往往打著『資訊安全』或『防止外部威脅』的旗號，輕率地限制師生在校園網路上的存取權限與表達自由。這場爭端提醒了所有治理者：當公共組織試圖用一刀切的禁令來化解科技焦慮時，往往最先被犧牲掉的，恰恰是民主社會最珍貴的學術自由與開放價值。 <span class="src">— Forward Kentucky</span></div>
+            <div class="item-sentence-en lang-en-only">Kentucky Governor Beshear criticized a proposed university tech policy as unconstitutional, underscoring the delicate tension between institutional cybersecurity measures and the constitutional preservation of campus free speech. <span class="src">— Forward Kentucky</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oTGlxem96WVFjQWpkUlp2VFhSNklzMFQzTHBwMGtoVXJiWGI3SXdmTHB5N1hnNDNidnltNTJyVW1QSjhCZTJscjVha0c?oc=5" target="_blank" rel="noopener">福岡九大舊址變身智慧城市旗艦：日本國家戰略如何示範學研用地的華麗退場</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">国交省、九大箱崎キャンパス跡地のスマートシティ整備を後押し 福岡市初の国家戦略民間都市再生事業 - LIGARE（リガーレ）</div>
+            <div class="item-sentence lang-zh-only">日本國交省正式將九州大學箱崎校區舊址核定為國家戰略民間都市再生事業，這為亞洲各國少子化下大學整併或遷校後的龐大閒置土地，樹立了絕佳範本。福岡沒有把這塊黃金地段單純賣給建商蓋豪宅，而是整合智慧移動、再生能源與研發聚落，打造兼具生活與實驗性質的次世代智慧城。公私協力加上國家戰略位階的政策護航，展現了高超的都市治理調度力，值得台灣正面臨校地活化課題的縣市深思。 <span class="src">— LIGARE（リガーレ）</span></div>
+            <div class="item-sentence-en lang-en-only">Japan&#x27;s Ministry of Land endorsed the redevelopment of Kyushu University&#x27;s former Hakozaki campus into a smart city project, offering a pioneering public-private blueprint for repurposing massive educational sites into future-proof civic districts. <span class="src">— LIGARE（リガーレ）</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/blogs/lohrmann-on-cybersecurity/smart-holiday-shopping-how-to-outsmart-fake-websites-and-gift-card-scams" target="_blank" rel="noopener">每 75 秒一人受害的假期陷阱：當詐騙走向高度客製化，防詐需要體驗層級的重構</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Smart Holiday Shopping: How to Outsmart Fake Websites and Gift Card Scams</div>
+            <div class="item-sentence lang-zh-only">聯邦調查局與資安機構的最新數據顯示，年底購物季每 75 秒就誕生一名釣魚或禮品卡詐騙受害者。在生成式 AI 讓假網站、高仿郵件以假亂真的今天，傳統『看網址、認鎖頭』的防詐衛教已徹底失效。這背後反映出治理上的系統性困境：消費科技在追求『零摩擦支付』的同時，也把防線退到了使用者個人的警覺心上。未來的數位服務必須在體驗設計中重新植入保護性的『健康摩擦力』，才可能扭轉戰局。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">With holiday scams ensnaring a victim every 75 seconds, cyber threats have evolved into hyper-realistic, AI-assisted traps, demanding a redesign of digital consumer experiences that introduce protective friction against fraudulent transactions. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-07 08:04:21 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
