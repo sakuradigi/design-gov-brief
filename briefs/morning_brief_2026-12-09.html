@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從實體記憶的溫柔凝視到演算防線的典範轉移：文化沈澱與智慧防護的交會 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-09</div>
+    <div class="headline">從實體記憶的溫柔凝視到演算防線的典範轉移：文化沈澱與智慧防護的交會</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">The details are not the details. They make the design.</div>
+      <div class="quote-text-zh lang-zh-only">細節並非僅是細節，它們構成了設計的本質。</div>
+      <div class="quote-author">— Charles Eames</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">設計界掀起類比復興，實體票券與繪本成為對抗數位遺忘的集體記憶載體。</li>
+        <li class="flash-item">AI 監管不再只是紙上談兵，第三認證與法規架構正重塑企業技術落地常態。</li>
+        <li class="flash-item">公共治理迎向主動防禦，資安聯防與城市中樞全面切換為預測型戰略。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/732833.html" target="_blank" rel="noopener">凡爾賽宮的陰影凝視：東方侘寂美學重構歐洲巴洛克輝煌</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">森田恭通がヴェルサイユ宮殿で写真展を開催。光と陰が浮かび上がらせる、宮殿のもうひとつの表情</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/Window-in-the-Royal-Chapel.jpg" alt="森田恭通がヴェルサイユ宮殿で写真展を開催。光と陰が浮かび上がらせる、宮殿のもうひとつの表情" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">森田恭通把谷崎潤一郎《陰翳禮讚》的東方哲思，搬進了象徵西方極致奢華的凡爾賽宮。這場展覽不僅是黑白攝影創作，更是一場深度的跨文化空間對話。當全球視覺充斥過度曝光的數位光鮮時，創作者反其道而行，透過捕捉陰影與幽微光線，讓歷史建築褪去繁複雕飾，浮現平時被忽視的靜謐肌理。這提醒了當代設計者：克制往往比鋪張更具震撼力，善用留白與晦暗，才能在喧囂時代中鑿出有靈魂的審美縱深。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">Japanese designer Yasumichi Morita presents a black-and-white photography exhibition at the Palace of Versailles, exploring light and shadows inspired by Junichiro Tanizaki&#x27;s In Praise of Shadows. By stripping away Baroque opulence, his imagery reveals the subtle textures and quiet dignity of historical architecture, illustrating how Eastern aesthetics can reframe Western heritage. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/news/2026/12/91353/" target="_blank" rel="noopener">半世紀繪本的沉浸式轉身：經典童趣如何化作世代共享的觸覺記憶</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">「ねずみくんのチョッキ あそべる！ミュージアム」が、麻布台ヒルズギャラリーで1月10日から開催</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/48109-430-595adeb4ec2e94f1ddc5cd50489c5636-961x961-1-560x560.jpg" alt="「ねずみくんのチョッキ あそべる！ミュージアム」が、麻布台ヒルズギャラリーで1月10日から開催" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">迎來誕生五十週年的《鼠小弟的小背心》在麻布台之丘打造互動博物館，這不只是老 IP 的懷舊展覽，更展示了文化內容跨代重生的巧妙路徑。展覽打破紙本閱讀的扁平邊界，將原本靜態的繪本情節轉化為具備身體感與探索樂趣的實體遊憩空間。在當前兒少娛樂高度依賴螢幕的環境下，這種讓父母與孩子藉由觸覺與空間共同體驗的設計，示範了長銷經典如何透過感官轉化，在當代商業核心中延續溫度與文化韌性。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Celebrating over fifty years of the beloved children&#x27;s book series, &#x27;Little Mouse&#x27;s Vest: Playful Museum&#x27; at Azabudai Hills Gallery translates static print pages into an interactive physical playground. The exhibition bridges generations through tactile play, demonstrating how heritage publishing intellectual property can stay relevant in an era dominated by digital screens. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/graphic-design-estefan-richters-odes-analog-ephemera/" target="_blank" rel="noopener">類比時代的物哀輓歌：交通卡與實體票券在數位浪潮下的設計封存</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Graphic Design: Estefan Richter’s Odes to Analog Ephemera</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_estefan-richter-s-geometric-experimentations-graphic-odes-it-s-nice-that.jpg" alt="Graphic Design: Estefan Richter’s Odes to Analog Ephemera" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">設計師 Estefan Richter 將西瓜卡、舊郵票等即將淡出歷史舞台的實體隨身物，轉化為一首首平面視覺的情詩。在 Apple Pay 與虛擬票券迅速消滅實體物件的當下，我們失去的不僅是一張卡片，更失去了附著其上的日常觸感與地方紋理。Richter 的創作提醒我們，平面設計不該只是商業宣傳的排版工具，更肩負著紀錄「生活物質文化」的歷史使命。重新凝視這些微小物件，是在無形無相的數位虛空裡，替人類找回踏實的生活錨點。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Amsterdam designer Estefan Richter reimagines disappearing physical artifacts, such as transit cards and postal stamps, into striking graphic compositions. His work acts as a cultural time capsule, reminding audiences that everyday analog objects hold unique social memory and material beauty currently endangered by seamless digital convenience. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/branding-little-bohemian-opens-reservations-feb-2027/" target="_blank" rel="noopener">慢活小鎮的款待新美學：以大地色調與溫潤符號構築隱世避難所</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Branding: The Little Bohemian Opens Reservations for Feb 2027</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_little-bohemian-little-bohemian_4.jpg" alt="Branding: The Little Bohemian Opens Reservations for Feb 2027" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">位於加州奧克西登托的精品旅宿 The Little Bohemian，以僅僅 17 間客房的親密規模，搭配細緻溫潤的視覺識別，精準擊中現代旅人對「安靜奢華」與慢節奏逃逸的渴望。品牌視覺捨棄了過度包裝的浮誇符號，改以手感、大地色調與排版細節串起整體體驗。這證明在後疫情世代，旅宿品牌的核心競爭力已從硬體規格，轉移到「氛圍營造與情緒療癒力」；設計的作用在於為忙碌的都市心靈，編織一處能深呼吸的情感避風港。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">The Little Bohemian, a 17-key boutique hotel in Occidental, California, reveals an understated brand identity focused on warmth and slow hospitality. By prioritizing tactile design and earthy aesthetics, the brand showcases how niche hospitality can succeed through emotional resonance and atmosphere rather than conventional commercial grandeur. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/we-folk-artist-agency-brand-identity-editorial-manual/" target="_blank" rel="noopener">退居幕後的自我克制：經紀公司以極簡排版成就藝術家的光芒</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">We Folk: Artist Agency Brand Identity &amp; Editorial by Manual</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_we-folk-manual.jpg" alt="We Folk: Artist Agency Brand Identity &amp; Editorial by Manual" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">舊金山設計工作室 Manual 為倫敦藝術經紀公司 We Folk 打造的全新識別，堪稱「以退為進」的設計典範。混合大小寫的標誌極具辨識度卻不張揚，編輯風格的網站介面更是乾淨洗鍊。這反映出經紀與平台型品牌的真諦：自身識別不該喧賓奪主，而應成為最完美的畫框，把舞台中央完整留給旗下創作者與作品。越是自信的專業服務，越懂得在視覺上保持克制，用從容優雅的留白，彰顯真正的專業品味與底氣。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Design studio Manual has refreshed the visual identity for London artist agency We Folk, using a restrained mixed-case wordmark and an editorial web layout. The identity intentionally steps back to highlight the artists&#x27; work, demonstrating how agency branding achieves sophistication through minimalism and structural elegance. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE40VWZvaGJGclBiRTdOblpJYUd1clpwRG1iSUs2Z0hUTjc3eUlmQmdkTE1iRldXTmx2RjFxM20ya1lMdDJfcjgtTW5CWFFLSmM?oc=5" target="_blank" rel="noopener">超越二元對立的科林格里奇難題：AI 治理如何走向文明最適均衡</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">從黃仁勳事件看AI治理的兩難：從「科技控制困境」到「文明最適均衡」 - 品傳媒</div>
+            <div class="item-sentence lang-zh-only">從輝達執行長黃仁勳引發的產業討論切入，文章直指科技史經典的「控制困境」：技術萌芽時我們難以預見後果，等危害顯現時卻已尾大不掉難以根治。面對生成式 AI 的狂飆，非黑即白的「全面封殺」或「野蠻放任」都已失靈。當前治理的核心挑戰，在於如何在創新紅利與系統性風險間摸索「動態最適均衡」。這意味著政府與企業不能再沿用舊時代的防堵思維，必須建立敏捷、透明且能隨演算法演進自我調整的治理有機體。 <span class="src">— 品傳媒</span></div>
+            <div class="item-sentence-en lang-en-only">Reflecting on recent AI leadership discourse, this analysis explores Collingridge&#x27;s control dilemma within the context of algorithmic expansion. Moving beyond simplistic binaries of total deregulation or stifling bans, it advocates for a dynamic civilization-level equilibrium that fosters responsible innovation while proactively mitigating systemic technological risks. <span class="src">— 品傳媒</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9mZ1otTlhfSDd0SU5LUGozQVFiLWM3VzY5QzdxNnNlclEwMHZndU1yM2pMY1JrYUVGUDBfWTl4bllZcHV0Y3RfUjN4LVBDclU2V3VyeU5zUjZMNmViVDI2dXFhVFJJLU9Vcjc0?oc=5" target="_blank" rel="noopener">告別紙上談兵的道德口號：ISO 42001 認證為 AI 落地劃出可量化信任基線</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">DQS: Interview With Managing Director Christian Gerling About AI Governance And Certification - Pulse 2.0</div>
+            <div class="item-sentence lang-zh-only">DQS 總經理 Christian Gerling 指出，AI 治理正從抽象的倫理辯論，迅速轉向客觀、可驗證的制度審計，如 ISO/IEC 42001 等國際標準正是關鍵推手。這代表企業光喊「負責任的 AI」已無法說服客戶與監管機構；唯有透過結構化的管理系統、演算法審計與明確的權責劃分，才能證明其系統的安全性與公平性。對決策者而言，第三方認證不再只是合規成本，而是企業在全球智慧化轉型中，取得商業信任與市場准入的策略護城河。 <span class="src">— Pulse 2.0</span></div>
+            <div class="item-sentence-en lang-en-only">In an insightful interview, DQS Managing Director Christian Gerling emphasizes the shift in AI governance from theoretical ethics to pragmatic certification systems like ISO/IEC 42001. Third-party audits offer verifiable baselines for algorithmic transparency, turning compliance into a competitive commercial asset for modern enterprises. <span class="src">— Pulse 2.0</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBwcE9oeHp6dXNUZ3BVemp3cGZVdnFGbGJwalhSelpHQ1J6a25ZeFhiZ1h0cTYzWEVTaHUtRExpRUYzbHM1dWxqQ1cwaF9BdTlhcDAtYTF2M3UxOThlbWUwb1E1MGFvQVY0UXI2Vg?oc=5" target="_blank" rel="noopener">從合規防禦到戰略護航：法律專家為何成為企業演算法時代的核心智囊</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">AIガバナンスに強い弁護士、殿村桂司氏が2年連続首位 - 日本経済新聞</div>
+            <div class="item-sentence lang-zh-only">日本經濟新聞評選殿村桂司律師連續兩年蟬聯 AI 治理領域榜首，這個風向標清楚揭示：法律專家在科技創新中的角色已發生質變。過去法務往往被視為業務推進的阻礙，但在深偽技術、智慧財產權爭議與跨國監管收緊的多重風暴下，懂演算法架構與商業戰略的律師，成為保護企業價值的前線架構師。這啟發了所有科技組織：合規不再是產品上線後的補破網，而是從第一天就必須內嵌於產品藍圖的創新基因。 <span class="src">— 日本経済新聞</span></div>
+            <div class="item-sentence-en lang-en-only">Attorney Keiji Tonomura&#x27;s consecutive top ranking in Nikkei&#x27;s AI governance law survey highlights how legal counsel has transitioned from backend risk management to strategic enabler. Tech organizations now require legal minds capable of embedding regulatory compliance directly into technological architecture from inception. <span class="src">— 日本経済新聞</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/security/texas-cyber-command-eyes-shift-from-response-to-prevention" target="_blank" rel="noopener">告別事後滅火的被動困境：德州網戰司令部示範以區域聯防走向主動預警</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Texas Cyber Command Eyes Shift From Response to Prevention</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/a781e71/2147483647/strip/true/crop/5570x2708+0+214/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2Fc5%2F27%2F125514d341a6bed7ae67b28cfa61%2Fadobestock-343519352.jpeg" alt="Texas Cyber Command Eyes Shift From Response to Prevention" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">德州網路安全司令部將戰略重心從「受駭後的被動應變」轉向「攻擊前的預防阻斷」，並透過擴建區域安控中心與串聯民間產業深化聯防。這項典範轉移對各級政府與公私部門極具啟發：在自動化攻擊與勒索軟體日漸猖獗的今天，單打獨鬥與事後修補只會讓防禦成本無止境攀升。真正的韌性治理，是將零散的防禦節點編織成具備情報共享與主動獵捕能力的整體網絡，把威脅消滅於國門之外。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">The Texas Cyber Command is shifting its focus from post-incident response to preemptive threat deterrence, expanding regional operation centers and public-private alliances. This transition highlights a modern imperative for governmental infrastructure: moving away from reactive firefighting toward collaborative, intelligence-led defense networks. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rbW5SS1U5QW11aUszV29YS2M5Z0RNNHFMQ25fdnBwSVJ0N0FnNmhPYVV0VU5PcnZsMkdwZnIxeHI3WngtT0QzajJSenA3NUhMWmc?oc=5" target="_blank" rel="noopener">打破公務孤島的智慧中樞：新北「安芯中心」如何以演算法整合城市五安生命線</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">新北安芯中心啟用 AI打造五安智慧城市指揮中心 - 蕃新聞</div>
+            <div class="item-sentence lang-zh-only">新北市正式啟用「安芯中心」，整合大數據與 AI 演算法打造涵蓋治安、公安等多維度的指揮體系。這項治理創新的核心價值，在於打破官僚體系長期以來的「資訊孤島」難題。當火警、交通壅塞或公共突發事件發生時，跨局處數據能在同一張數位儀表板上即時串聯、預測並分配資源。這展現了智慧城市治理的成熟樣貌：不是盲目追逐新穎名詞，而是用扎實的數據整流，讓城市在危機來臨時具備神經網絡般的敏捷反應力。 <span class="src">— 蕃新聞</span></div>
+            <div class="item-sentence-en lang-en-only">New Taipei City launched its &#x27;An-Xin Center,&#x27; utilizing AI analytics and integrated city data to monitor public security and disaster safety. The initiative showcases contemporary civic governance at its best: dissolving bureaucratic silos into a unified operational dashboard to deliver proactive urban resilience. <span class="src">— 蕃新聞</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-09 08:03:11 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
