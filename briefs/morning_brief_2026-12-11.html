@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從跨海峽建築共融到新興國家的數位主權：設計如何重構記憶與未來治理體系 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-11</div>
+    <div class="headline">從跨海峽建築共融到新興國家的數位主權：設計如何重構記憶與未來治理體系</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Architecture is not just about building spaces; it is a way of thinking about how people can inhabit the world together.</div>
+      <div class="quote-text-zh lang-zh-only">建築不只是建造空間，更是一種思考人與人如何在這個世界上共處的方式。</div>
+      <div class="quote-author">— Tatiana Bilbao</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">日本關門海峽打破行政藩籬，以近代建築遺產為軸心啟動雙城共榮的文化觀光。</li>
+        <li class="flash-item">Pentagram 整合英國皇家信託品牌系統，示範了百年歷史資產如何化繁為簡優雅收納。</li>
+        <li class="flash-item">即將獨立的布干維爾探索新型科技政策，展示南太平洋島國擺脫科技殖民主義的數位藍圖。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/news/2026/12/91306/" target="_blank" rel="noopener">文具設計不再只是畫圖：從提案到量產的全流程思維已成品牌標配</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">【求人情報】デザイン文具メーカーの株式会社グリーンフラッシュが、商品企画／デザイナーを募集</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/61c154f746153.jpg" alt="【求人情報】デザイン文具メーカーの株式会社グリーンフラッシュが、商品企画／デザイナーを募集" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">這則日本文具廠 Green Flash 的徵才資訊，看似普通的求職公告，實則折射出文創消費市場的深層轉型。現在的文具設計早已跳脫單純的「表面裝飾」或「圖案繪製」，而是要求設計師從商品企劃、供應鏈開模到終端零售體驗全程參與。當大眾對日用器物的審美與自我表達需求越來越高，能在生活細節中創造情感共鳴的整合型設計人才，正成為消費品品牌突圍的真正核心資產。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Japanese stationery brand Green Flash is hiring product planners and designers, reflecting an ongoing industry shift. Modern consumer stationery demands end-to-end thinking, blending raw aesthetic creation with supply chain execution to transform everyday tools into meaningful mediums for personal identity and tactile lifestyle experiences. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/732817.html" target="_blank" rel="noopener">打破行政邊界的海峽建築祭：用近代遺產串聯跨地域的集體文化記憶</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">下関と門司港の近代建築を巡る「関門海峡建築祭」。海峡を挟む2つの街で、歴史的建築物や産業遺産を特別公開</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/sub6.jpg" alt="下関と門司港の近代建築を巡る「関門海峡建築祭」。海峡を挟む2つの街で、歴史的建築物や産業遺産を特別公開" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">下關與門司港隔著關門海峽相望，分屬山口與福岡兩縣，行政上壁壘分明，但歷史上卻因海運繁榮而共享密不可分的近代產業脈絡。這次「關門海峽建築祭」打開平日未公開的歷史電信局等空間，打破了傳統地方創生「各掃門前雪」的侷限。透過文化走讀與空間活化，主辦方將被海峽切開的歷史拼圖重新拼接，示範了如何以建築資產為引線，促成超越行政邊界的新型跨域文化治理生態圈。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">The Kanmon Strait Architecture Festival unifies Shimonoseki and Mojiko across prefectural borders, opening historic modern buildings and industrial heritage sites. This initiative transcends conventional administrative boundaries, utilizing architectural narrative and cultural tourism to weave shared industrial history into a coherent regional revitalization model. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/yellowcyans-packaging-design-angelcode-fragrances/" target="_blank" rel="noopener">天使數字與鏡面銀的神秘學包裝：當代香氛如何販售情感錨定點</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">YellowCyan’s Packaging Design for ANGELCODE Fragrances</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_angelcode-fragrances-yellowcyan.jpg" alt="YellowCyan’s Packaging Design for ANGELCODE Fragrances" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">YellowCyan 為香氛品牌 ANGELCODE 打造的包裝，將極簡科技感與神秘學概念巧妙縫合。鏡面銀瓶身宛如一面審視自我的鏡子，搭配極簡浮雕與「天使數字」的代號邏輯，精準切中了當代年輕世代渴望尋求精神指引與自我確認的集體焦慮。包裝不再只是香水的防護外殼，而是被塑造成一種具有儀式感的生活圖騰，證明了頂尖的包裝設計本質上是在為抽象的心理需求提供具象容器。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">YellowCyan’s packaging for ANGELCODE Fragrances combines mirror-finish silver bottles, tactile embossed boxes, and angel numbers. The design translates mystical self-discovery and modern spiritual wellness into a physical, highly collectible artifact, showing how contemporary luxury packaging acts as a tangible anchor for personal emotional experiences. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/pentagrams-retail-packaging-design-royal-collection-trust/" target="_blank" rel="noopener">皇家信託的視覺收納術：Pentagram 如何替百年歷史資產化繁為簡</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Pentagram’s Retail Packaging Design for Royal Collection Trust</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_royal-collection-trust-pentagram.jpg" alt="Pentagram’s Retail Packaging Design for Royal Collection Trust" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">面對白金漢宮、溫莎城堡等眾多歷史地標各吹各的號、視覺混亂的痛點，Pentagram 為英國皇家收藏信託設計的全新包裝系統，展現了高超的治理型設計功力。設計團隊沒有盲目做加法，而是建立了統一的雙色架構與調色板規則，讓龐雜的皇家文創商品在保有各自宮殿獨特性的同時，又能整合成一致且體面的文化 IP。這對任何擁有龐雜子品牌的公共文化機構來說，都是教科書級的品牌治理案例。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Pentagram unified the chaotic retail packaging of the Royal Collection Trust across three historic palaces. By streamlining disjointed logos and establishing a coherent, dual-color palette system, the redesign honors royal heritage while delivering modern retail efficiency, serving as a masterclass in brand architecture for heritage institutions. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/demo-2025-kinetic-motion-brand-identity-studio-dumbar/" target="_blank" rel="noopener">動態幾何接管 15 座城市巨幕：Studio Dumbar 的街頭美學實驗</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">DEMO 2025: Kinetic Motion Brand Identity by Studio Dumbar</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_demo-2025-studiodumbar-com.jpg" alt="DEMO 2025: Kinetic Motion Brand Identity by Studio Dumbar" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">Studio Dumbar 為阿姆斯特丹動態設計節 DEMO 2025 打造的品牌視覺，將電光藍作為三年色彩週期的終章，並橫跨全球 15 座城市的公共螢幕與虛擬空間。這場實驗的本質在於將商業廣告看板「去商業化」，轉化為巨型公共藝術畫布。它揭示了動態識別早已超越企業形象識別系統的範疇，演變成一種能主動介入公共空間、打破實體與虛擬界線的沉浸式城市視覺語言。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Studio Dumbar/DEPT® completed an RGB trilogy in electric blue for DEMO 2025 across public screens in 15 global cities. Reclaiming commercial advertising billboards for public motion art, the project proves that dynamic branding has evolved into a kinetic medium capable of reshaping civic and digital urban landscapes. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnA0VEJ0VVRlZzE1NDEycFFKWFBIYnY5VEkwdlp4aEIwR0RTbExxS2o1Y3o5bkxubHE4aDI3U3pFNGZWQmw5SlA5aU1FN0R3Ynk2c2xnMFVueHR0SU5XTW9sMkJaVXJ4N3FYaWJKdkpzeEYzb3pxRWlPZFhsVVhEbE1xUQ?oc=5" target="_blank" rel="noopener">從紙業回收場到城市客廳：台灣燈會智慧光亭示範循環經濟實踐</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">2027台灣燈會苗栗登場 智慧城市燈區「廣源光亭」設計靈感揭密 | 生活 | 要聞 - 經濟日報</div>
+            <div class="item-sentence lang-zh-only">2027 台灣燈會苗栗智慧城市燈區的「廣源光亭」，將地方造紙巨頭廣源良的工業製程與回收紙纖維轉化為光影載體，顛覆了傳統燈會單純追求炫目燈效的煙火式思維。這座光亭將地方產業基因、循環材料與智慧科技深度融合，傳遞出明確訊號：大型公共慶典不再只是浪費電力的節慶秀，更是一場展示地方永續技術創新與市民空間教育的公共治理實驗。 <span class="src">— 經濟日報</span></div>
+            <div class="item-sentence-en lang-en-only">The Guangyuan Light Pavilion, planned for the 2027 Taiwan Lantern Festival in Miaoli, incorporates local paper recycling heritage into a smart civic installation. It pivots festival design away from wasteful temporary spectacles toward sustainable materials, showcasing how regional industrial memory and environmental governance can integrate into inspiring public art. <span class="src">— 經濟日報</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2ptTnNYZU90OUJiQTJFVTY0OHVDSmNpNWhNNG5acENRa2JQNlFySEh0QUF6UkZTX2pDSUI2N1RuYWdaN0w4ODJYbHBOMFAyc3czOTlHQVJ6VlhPeHRYWXZNNjlFOEZHOC1YMS1zUElrLUdCOHpraU9haVQwcDR5UUdaQkh2cGRvZU8xblF0bmJuUQ?oc=5" target="_blank" rel="noopener">在建國前夕佈局科技主權：布干維爾避開科技殖民的數位藍圖</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Imagining Tech Policy for Bougainville, a Nation in Waiting - Tech Policy Press</div>
+            <div class="item-sentence lang-zh-only">正準備從巴布亞紐幾內亞獨立的布干維爾，選擇在國家誕生前夕就深入探討科技政策，這展現了極具前瞻性的治理視野。許多新興國家在發展初期往往被迫全盤接受西方科技巨頭或外國基礎設施的數位殖民，失去自主權。布干維爾從零開始思考隱私、數位主權與在地社群需求的嘗試，向全球南方展示了如何在數位化浪潮中掌握自身命運，為去中心化的未來治理提供了珍貴範本。 <span class="src">— Tech Policy Press</span></div>
+            <div class="item-sentence-en lang-en-only">As Bougainville prepares for independence from Papua New Guinea, shaping a sovereign tech policy is a foundational governance priority. This deliberate, proactive approach offers emerging nations a blueprint for securing digital sovereignty, avoiding technological neo-colonialism, and designing inclusive digital infrastructure grounded in community empowerment. <span class="src">— Tech Policy Press</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2ptTnNYZU90OUJiQTJFVTY0OHVDSmNpNWhNNG5acENRa2JQNlFySEh0QUF6UkZTX2pDSUI2N1RuYWdaN0w4ODJYbHBOMFAyc3czOTlHQVJ6VlhPeHRYWXZNNjlFOEZHOC1YMS1zUElrLUdCOHpraU9haVQwcDR5UUdaQkh2cGRvZU8xblF0bmJuUQ?oc=5" target="_blank" rel="noopener">全球南方小島的數位民主自覺：把在地社群價值寫進未來科技治理</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Imagining Tech Policy for Bougainville, a Nation in Waiting - Tech Policy Press</div>
+            <div class="item-sentence lang-zh-only">布干維爾對科技治理的探討，深刻挑戰了矽谷中心主義的單一發展模式。傳統的數位治理往往被動追趕跨國資本的遊戲規則，而布干維爾卻試圖在基礎建設尚未完全定型前，將島嶼原住民的社群信任體系與自然共生哲學植入政策骨架。這提醒了全球政策制定者：科技政策絕非冰冷的演算法或網路頻寬問題，而是一種決定社會如何分配權力、保護弱勢文化主體性的關鍵價值選擇。 <span class="src">— Tech Policy Press</span></div>
+            <div class="item-sentence-en lang-en-only">Bougainville’s tech policy discourse challenges Silicon Valley-centric models by embedding Indigenous social cohesion and community governance into emerging legal frameworks. It demonstrates that tech policy is ultimately a critical instrument for cultural preservation and power distribution, rather than merely a race for infrastructure deployment. <span class="src">— Tech Policy Press</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNalFjM0FZVldfdmw2SW5YRDhkc04zSVFPb3ZsUjlOV1dvZVFPckZTZk9zcU9GYzdtSzQ0OS1JSEo2OGFxdmhWanNrVXJLT3p0bjlMLVhRU29EWVV4Q0FrUWRvY1VyMDRibUxtOUhVVWt4TkVsbVlXaUFIcFhNZU9ISEJlSEt1ak1KcWNVRVM1c0tHM1VxdUlzeVlBMTdWZFJtckdHclVn?oc=5" target="_blank" rel="noopener">千億美元砸向主權基金與新首都：印尼新政權的基礎建設野望與挑戰</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">プラボウォ政権の経済改革：ダナンタラ、スマートシティ、バリ島で1940億ドル - ニュースと統計 - IndexBox</div>
+            <div class="item-sentence lang-zh-only">印尼普拉伯沃政權啟動包括主權財富基金 Danantara、峇里島升級與智慧新首都努山塔拉在內高達 1940 億美元的經濟刺激方案，展現了透過硬體投資跨越中等收入陷阱的強烈企圖心。然而，這種高度依賴自上而下大型國家計畫的治理模式，面臨著債務風險、土地徵收衝突與生態破壞的嚴峻考驗。它標誌著東南亞巨鷹正處於轉型十字路口：究竟是走向永續現代化，還是掉入傳統威權基建的老路？ <span class="src">— IndexBox</span></div>
+            <div class="item-sentence-en lang-en-only">The Prabowo administration’s $194 billion investment in the Danantara sovereign wealth fund, Bali upgrades, and smart city mega-projects highlights Indonesia’s ambitious modernization drive. While aiming to leapfrog economic hurdles, this massive state-led development tests the governance balance between hyper-growth, environmental sustainability, and fiscal resilience. <span class="src">— IndexBox</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/workforce/vermont-names-andrea-delabruere-cio-digital-secretary" target="_blank" rel="noopener">公共數位轉型需要長期耐心：佛蒙特州數位資訊長人事布局的啟示</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Vermont Names Andrea DeLaBruere CIO, Digital Secretary</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/2d1f007/2147483647/strip/true/crop/5333x2592+0+159/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2Fa1%2Fd1%2F8583bb1d494b87ae92805d18e2ac%2Fadobestock-684412290.jpeg" alt="Vermont Names Andrea DeLaBruere CIO, Digital Secretary" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">佛蒙特州正式扶正代理資訊長 Andrea DeLaBruere，看似一樁例行的人事派令，卻折射出公共部門在數位轉型過程中最渴望的特質——連續性與穩定度。政府技術系統的更新往往耗時數年，頻繁更換領導層常導致專案爛尾與公帑浪費。由熟悉體制運作的內部代理人真除接掌，展現出務實推進數位基礎設施、提升公民服務滿意度的策略定力，值得追求政績快錢的地方政府深思。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">Vermont’s appointment of Andrea DeLaBruere as permanent CIO and Digital Services Secretary emphasizes organizational stability in public sector IT. Managing large-scale civic digital transformation requires leadership continuity to modernize legacy infrastructure, prioritize digital equity, and deliver resilient digital government services. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-11 08:03:58 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
