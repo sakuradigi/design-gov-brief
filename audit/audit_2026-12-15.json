@@ -1,0 +1,2152 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:03:44.748395+00:00",
+  "model_used": "Gemini 3.8 Flash",
+  "total_raw_articles": 214,
+  "total_verified": 179,
+  "total_failed": 35,
+  "selected_design": 5,
+  "selected_gov": 5,
+  "articles": [
+    {
+      "title": "Behind the curtain: the importance of transparency in gamification and AI",
+      "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T21:16:33+00:00"
+    },
+    {
+      "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+      "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T21:16:06+00:00"
+    },
+    {
+      "title": "Stop answering me. Show me where I am.",
+      "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T21:15:43+00:00"
+    },
+    {
+      "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T12:10:16+00:00"
+    },
+    {
+      "title": "How to lose a streak of loyal users",
+      "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-13T11:18:03+00:00"
+    },
+    {
+      "title": "Every blocker is a tool you haven’t built yet",
+      "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-13T00:33:57+00:00"
+    },
+    {
+      "title": "How learning about code changed the way I design with AI",
+      "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-13T00:33:37+00:00"
+    },
+    {
+      "title": "An ever sharper tool",
+      "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-13T00:27:02+00:00"
+    },
+    {
+      "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-13T00:26:12+00:00"
+    },
+    {
+      "title": "Your plane is built to withstand the worst. Why isn’t your product?",
+      "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "category": "design",
+      "region": "none",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-11T18:51:45+00:00"
+    },
+    {
+      "title": "Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft",
+      "url": "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T06:45:00+00:00"
+    },
+    {
+      "title": "Lucas Dorado’s visual world for Racquet Magazine is full of beauty, mystery and nostalgia",
+      "url": "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T06:30:00+00:00"
+    },
+    {
+      "title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
+      "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T06:15:00+00:00"
+    },
+    {
+      "title": "Lurpak celebrates the imperfection of real cooking with a gloriously chaotic campaign",
+      "url": "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T06:00:00+00:00"
+    },
+    {
+      "title": "Manual rebrands The Social Hub, and it’s about time",
+      "url": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T07:00:00+00:00"
+    },
+    {
+      "title": "Maev’s holiday campaign gives dogs a proper seat at the table",
+      "url": "https://www.creativeboom.com/news/maevs-holiday-campaign-gives-dogs-a-proper-seat-at-the-table/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T06:45:00+00:00"
+    },
+    {
+      "title": "Noah Gualtieri turns lunch breaks, backyard parties and everyday oddities into intricate drawings",
+      "url": "https://www.creativeboom.com/inspiration/noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddities-into-intricate-drawings/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T06:30:00+00:00"
+    },
+    {
+      "title": "What happens when you put The Shining in the world of Virtual Insanity? Lisett Ledón’s illustrations might have some answers",
+      "url": "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T07:00:00+00:00"
+    },
+    {
+      "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
+      "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T06:45:00+00:00"
+    },
+    {
+      "title": "Schwartz swaps the fairytale gingerbread house for a very British street",
+      "url": "https://www.creativeboom.com/news/schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-street/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T06:30:00+00:00"
+    },
+    {
+      "title": "Why are people shaping their beards like the Heinz logo?",
+      "url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T06:15:00+00:00"
+    },
+    {
+      "title": "Bug funerals, anime eyes and traditional Korean paper: step inside Hyeon O’s tender painted worlds",
+      "url": "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T07:00:00+00:00"
+    },
+    {
+      "title": "Jack Emery has turned his portfolio into a playable GTA-inspired city",
+      "url": "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T06:45:00+00:00"
+    },
+    {
+      "title": "Colourful new exhibition explores the lesser-known side of Tove Jansson",
+      "url": "https://www.creativeboom.com/news/colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansson/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T06:30:00+00:00"
+    },
+    {
+      "title": "From Libyan stamps to the language of home: inside the archive-driven graphic design of Bushra Mettawa",
+      "url": "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa/",
+      "source": "Creative Boom",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T06:15:00+00:00"
+    },
+    {
+      "title": "If You Speak Design: Adam Perlis on Building Alone, Listening First and the Designer’s Advantage",
+      "url": "https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T14:14:54+00:00"
+    },
+    {
+      "title": "How to Turn Agents into UI Experts with Chromatic",
+      "url": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T08:31:46+00:00"
+    },
+    {
+      "title": "Derek Henry: Connecting the Physical and Digital Through Design",
+      "url": "https://tympanus.net/codrops/2026/12/11/derek-henry/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T14:02:20+00:00"
+    },
+    {
+      "title": "Less Noise, More Good Stuff: Introducing Codrops Discover",
+      "url": "https://tympanus.net/codrops/2026/12/10/introducing-discover/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T12:00:48+00:00"
+    },
+    {
+      "title": "Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026",
+      "url": "https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/",
+      "source": "Codrops",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T16:20:01+00:00"
+    },
+    {
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "source": "Smashing Magazine",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T08:00:00+00:00"
+    },
+    {
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "source": "Smashing Magazine",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "source": "Smashing Magazine",
+      "category": "design",
+      "region": "none",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T10:00:00+00:00"
+    },
+    {
+      "title": "あいまいもこ ――象設計集団のA to Z",
+      "url": "https://www.japandesign.ne.jp/event/aimaimoko-totoma/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T23:15:45+00:00"
+    },
+    {
+      "title": "Furniture Music",
+      "url": "https://www.japandesign.ne.jp/event/furnituremusic-vacantcentre/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T02:00:24+00:00"
+    },
+    {
+      "title": "Forest Conversations",
+      "url": "https://www.japandesign.ne.jp/event/forestconversations-karimoku/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T01:00:46+00:00"
+    },
+    {
+      "title": "【求人情報】「カッティングシート®」などの企画開発を行う株式会社中川ケミカルが、グラフィックデザイナーを募集",
+      "url": "https://www.japandesign.ne.jp/news/2026/12/91312/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T00:00:16+00:00"
+    },
+    {
+      "title": "モノのレトリック",
+      "url": "https://www.japandesign.ne.jp/event/mononoarhetoric-kitlc/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T23:25:28+00:00"
+    },
+    {
+      "title": "ミニマルなデザインがものづくりの力を伝える、柴田文江×イトーキのワークチェア「SHIGA」が生まれるまで（1）",
+      "url": "https://www.japandesign.ne.jp/interview/itoki-shiga-1/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T01:01:53+00:00"
+    },
+    {
+      "title": "ミニマルなデザインがものづくりの力を伝える、柴田文江×イトーキのワークチェア「SHIGA」が生まれるまで（2）",
+      "url": "https://www.japandesign.ne.jp/interview/itoki-shiga-2/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T01:00:11+00:00"
+    },
+    {
+      "title": "【求人情報】デザイン文具メーカーの株式会社グリーンフラッシュが、商品企画／デザイナーを募集",
+      "url": "https://www.japandesign.ne.jp/news/2026/12/91306/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T00:00:37+00:00"
+    },
+    {
+      "title": "レイ・ハラカミの代表作を中心とした展覧会「rei harakami AMBIENT KYOTO」が、2027年3月に開催",
+      "url": "https://www.japandesign.ne.jp/news/2026/12/91370/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T03:00:02+00:00"
+    },
+    {
+      "title": "2026年12月に行きたい、おすすめのデザイン＆アートイベント6選",
+      "url": "https://www.japandesign.ne.jp/report/december-event-2026/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T01:30:22+00:00"
+    },
+    {
+      "title": "OPTICAL DRIFT",
+      "url": "https://www.japandesign.ne.jp/event/opticaldrift-scarts/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T01:00:27+00:00"
+    },
+    {
+      "title": "「ねずみくんのチョッキ あそべる！ミュージアム」が、麻布台ヒルズギャラリーで1月10日から開催",
+      "url": "https://www.japandesign.ne.jp/news/2026/12/91353/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": false,
+      "pub_date": "2026-12-08T03:00:58+00:00"
+    },
+    {
+      "title": "庵治石の端材に新たな価値を与える AJI PROJECT、2度目のREADY MADE+を開催",
+      "url": "https://www.axismag.jp/posts/2026/12/732534.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T08:42:27+00:00"
+    },
+    {
+      "title": "クリスチャン・ディオールの著書『ファッションの小さな辞典』日本語版刊行。時代を超えて受け継がれるエレガンスの哲学",
+      "url": "https://www.axismag.jp/posts/2026/12/733968.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T07:10:28+00:00"
+    },
+    {
+      "title": "Moooi、3つの新作照明デザインを発表。建築照明と装飾照明を融合し、空間演出の可能性を広げる",
+      "url": "https://www.axismag.jp/posts/2026/12/733116.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T01:02:11+00:00"
+    },
+    {
+      "title": "みなかみ町の間伐材から生まれたブランド「ekou」。森と暮らしをつなぐ「フォレスト ハンドソープ」を発売",
+      "url": "https://www.axismag.jp/posts/2026/12/732723.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T06:00:00+00:00"
+    },
+    {
+      "title": "下関と門司港の近代建築を巡る「関門海峡建築祭」。海峡を挟む2つの街で、歴史的建築物や産業遺産を特別公開",
+      "url": "https://www.axismag.jp/posts/2026/12/732817.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T05:20:00+00:00"
+    },
+    {
+      "title": "府中市美術館で企画展「郵便と／の美術」開催。切手やポスター、ポストからひもとく郵便と美術の関係",
+      "url": "https://www.axismag.jp/posts/2026/12/732709.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T01:00:00+00:00"
+    },
+    {
+      "title": "紛争下のミャンマーで竹を用いた3棟の診療所が完成。 地域の資源と技術を生かし、年間19万6,000件の診療を支える",
+      "url": "https://www.axismag.jp/posts/2026/12/733482.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T01:34:00+00:00"
+    },
+    {
+      "title": "森田恭通がヴェルサイユ宮殿で写真展を開催。光と陰が浮かび上がらせる、宮殿のもうひとつの表情",
+      "url": "https://www.axismag.jp/posts/2026/12/732833.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T06:15:00+00:00"
+    },
+    {
+      "title": "AI governance starts with your data: Building the evidence the EU AI Act and new US rules expect - IAPP",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTGdCWjVPd29QVHQ4ay13YVEwWnZsaF9hZ2dQeVB2aWM1dzdjdWVlRVpBbGFDd2ZCd1ZycmVidFVpS3RLOWlKbFQtTFByUnFwNjVjVUZXeDd6ZUg2VkNwUHJ6RW5tVXdMaHFQcks1OTVJcFEweU5xalQ2VEM3YVc4ZklEOTZGNWRQOElYSllkQkhJQUV4X2VSMFNNLWg4dVNNUUNuZUxOclZnYWNmVkVtU1pXMm5zVzc5RE9Wa2U5bTEzajJDaWxEaWtn?oc=5",
+      "source": "IAPP",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "title": "The Ladder That Lifted Asia Is Being Pulled Up and AI Governance Must Rebuild It - UNU | United Nations University",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY3dkd2o2RHZPbTAtQUZ1a0FvV1Y2WjRTNkxtVURkRUwtY2ZCanBjOGhDSEVXZXlNQ2Y0WXRSUExoNXlraUh3c1B6UF9McmgzdjBZNGhuYjR2RHVnaG5MQl9Wa0Fxay1mNWlRNFRTQzIxQlpxVlk0TlZ1SVNYWE5DdjFzSUFpOUJPY3Jzb3V6bzBLb1k?oc=5",
+      "source": "UNU | United Nations University",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T05:11:00+00:00"
+    },
+    {
+      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security - infoq.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDczdseEVaM1dVaXdmN18welNsZlFBUlJmWjhtMVRBaGx0MXJDeXJUdi1DdlNTUy00VUtVOGVFZEFfbWZ3TzlWNDRXUTVpZVR5ckxxNF9Xb1lfb3pmM3BPanB3bW9GcWpLYzlnY1RB?oc=5",
+      "source": "infoq.com",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T12:00:40+00:00"
+    },
+    {
+      "title": "Commentary: UK tech policy conflict is really about faculty involvement. Or lack thereof. - Kentucky Lantern",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT3FFX3JqRlNsRXRmcFptRTVBZnBpVE1pTXZSeVFyRGRPMnFUX09WZ25Wc05kajQtcERxeGJKaS1raWFiYVR1SVJlYktHbVZGcjU4cUpaOWxtQjYwU3h0M1FRcDgxaW5kclVoOENBQl9RQXVaTWJCLWZDV0hZaTMwcmRNdDlDNkhyNFUxc3FGbVFaMGZuVEFNMmp6Z3pON2xBV1J0NVRRSlIxUlFVeXN3b3JvakZDQQ?oc=5",
+      "source": "Kentucky Lantern",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T11:16:31+00:00"
+    },
+    {
+      "title": "Broligarchy? Accountability? The Words That Defined Tech Policy in 2026 - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLV9ucnlNSlVPSHJWNHQ4U01LZENOTzB3TmFNRjlzR0VTeE1CUU5xb2tnNU1UT1lwT0ZOb0dnSnZGekdFOHE2OUtrb09mRC1SYzlYOUVBUzBvcUFNb28wRjFkYmM5bXNWT3Y1NzVkdlJ2QVBIaFpJVUl1Wk9BX3ZDaTRLU05xQnJPWDJwWkg1eHRzVmJ5ZFNqTHB4dHVfZ3pl?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T13:50:27+00:00"
+    },
+    {
+      "title": "Radiology practices urged to build strong medical AI governance - News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLU9XY2JPZ0s1elJjbUJ4TFg5aW9oVmNxUzhhTGxtSkZhUXd2YVVPY3JTWjJyU2dzblZBemEtcndrX0dVTWhxNDc4bzlpM1RpTVVNeVJmTVMycXhCZWVmUUcyRDN6Qi1sN2JheWdzTHJZTkE2RWQzb2Vrc0ViUkpLNUFpZ243ZnB0anBaaEloTzZPbjhFYTJQczBtMk9KOGFiUmxfUkxmVTBNdmpSU0N5dw?oc=5",
+      "source": "News-Medical",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-09T18:12:00+00:00"
+    },
+    {
+      "title": "AI governance can help increase health equity - MobiHealthNews",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamJpVmYycTVPRm0yVmFXSEhJY0IwcnFQeGk3aU95UXF6emFVZ1l1OXlKeTZ4WTRoUERldG5XOVd3Q1FMaTQ5WkNwTWNZN04wY0RTeVJmNnJwTjVOdUhEa3cxUUVlQUV4VVppZDhaaHBZNHFST0RaajhsRFM2OEJRYm8yclF4THh2SWc?oc=5",
+      "source": "MobiHealthNews",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-11T15:04:22+00:00"
+    },
+    {
+      "title": "Agentic AI governance must answer three questions - Healthcare Finance News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTXI0ajMwWEREdnJmWm9GMV9MVVFKdnE0YVVPbWNuNW03WlVYdWRQUXE4ZG4xUHEtaDY2U193VEVtTW4tNGhmbDlERzhNcGVZWlNmbVI0U3NPMmpHTzhRUTVWeS1ENWwxU0RNS2hjTEM0NFAxY0FFSlBjSFM1VkQzUDM1QjJ6NVNfX0Y2UnlpMnhtOEd4aE1QQQ?oc=5",
+      "source": "Healthcare Finance News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T15:04:22+00:00"
+    },
+    {
+      "title": "Brian Wong on Hong Kong’s Definitive Role in Global AI Governance amidst Geopolitical Flux - Pekingnology",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LZGhXZDZzMmlLd1pqZWhwVzE3WGNRcXF0azBGdkN3Vkl5TC03aU9KbE82NU9yam1DczF0MVg1dzM1ZzVQVGRjMlgxZ19mYWdzZGk5LVczQlFmeUVjYjhGeDVla28zQWF1VW4yeUE4YXNPeVlv?oc=5",
+      "source": "Pekingnology",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T16:12:42+00:00"
+    },
+    {
+      "title": "AI Governance Is Now a Corporate Compliance Priority - What Boards and Executives Should Know in 2027 - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0h3TVlFT3dKYk43ckJ4Xzg4eG1aTldjRnladGFQSDJ2R21rYzAweXpKRGZVZ2phWTZyczNDRlV1aFRDMmhmd3pTMTJuVG9BdGkyV3FsM3NSVmx5RS03QzluMWRINXZ1b25QZHZ3VFFiNTRIbGlhSWhMa3JfYVdNaTY5Y2JLT2w4MVp1c3RKQmo4TXhVTUFCbHNnbWZ3bXpLTGlqZFhwb05KcFpabXF5VURzZzPSAboBQVVfeXFMTVJOQTNkcTJ0SUFuWDlXRWd6Qi1iRVZETFFsLXdZaFJTempfM3BRcWY0MDV6aVZETDNVX0dmNHRkdExzakFSRnN2TE01dk03MmVTTm05UzdUdHZJdGVqNGJER2s4LWhvbmpOeFI2cS1OMF84bGczV2VnMjZNOE1NRGdzbGl4cVpQejFBMlRLQnJEdWtpZGRlYlFpVnJoNVVWbjdDeTRXa01RV1pjSlpSQWxUWWt0ZGE2WHZR?oc=5",
+      "source": "The National Law Review",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T20:31:49+00:00"
+    },
+    {
+      "title": "AI Governance Tech Developer Singulr AI Commits To 100-Percent Channel Plan: Exclusive - CRN",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGREcUwxRkJ6TkJBd1JCNk1BbHNxc2hpRzdwMmdIOFlONmo5T1hhQTdaOHdBWXJHZW5FMkFBb1p1VWdzOHp6VWRYNTB6WVZiVklnYjNsTDBFT0s5T2RVTU9jazA1ZlV5YU5UOWVmRVJVR21zRUtLV0JpQ3AxOGNGS25YeEFVcnZVNUJrTG5MY1pRMTFYTzJMMTdMNnhCT3FzOTVWSllQb2lzTjRQb1lhQWdCanR2TFl1WGc?oc=5",
+      "source": "CRN",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "title": "HP brings AI governance to WXP with AI Command and Beacon - Techzine Global",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0MtZk1iaGx0YkdyT0RBYXhrVFliNk5SX29sR2l1NW8tMzlWUGFUUVdfZHNmdklIVmVnby1uYWJfVHhsUkZ1QnFHUmlVWXNoemR0VmVieWo4dE9IbldtYzZLdHpoUGwtblhxb2tZeWRDZTUta3VCdTNXLVFJcGZpeWpLdzgyZ3RGZll2TkpDTlB4WmxhcWlDcEMtaUU2M1hyano4YQ?oc=5",
+      "source": "Techzine Global",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-09T18:45:00+00:00"
+    },
+    {
+      "title": "Wipfli to host webinar on AI governance and tribal sovereignty - CDC Gaming",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVGkyQ3dvVndIOUl2amNyR2I0Zlh1Q3UzLXIzZFJBTDNVXzEyU0tsU21Rc3hFUjBUY0hybTU1Rk8ybEZqYlo0RGxZaXRpWnpqRU9Zc1cxMUpxT25xR0tjRS16TlBNUVItYUdhOW03STExSC1lbTZVX0FyQ1RSVTZNZnJGS05aSV85R04ySWRn?oc=5",
+      "source": "CDC Gaming",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T20:29:29+00:00"
+    },
+    {
+      "title": "A view from Brussels: A steadfast end of year for AI governance in Europe - IAPP",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2UyNVdwaU5YSHd2RzRfTGhGLWVmV3ZvTDBZaEVEY3N0YldVRTJKQUFmMTNZRnFSNnZWcHZTOWlpaFNtV0IxdV81TmlYeGRwMFVVRFdWWC0yOUxROUlsdjZiYnpCT3ZDYl9qY3VTRkU2bWVwcWktZGM5RXEtZG81VlowdHgzYUU5Y01Mc0xkSk5qS1J5bk9PMzB6ZUI?oc=5",
+      "source": "IAPP",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-10T16:10:45+00:00"
+    },
+    {
+      "title": "UN Food Agency’s Palantir Contract Threatens Humanitarian Principles and Digital Sovereignty - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVBKcnlxU1FQTC1UOXg0Z2kzZGhuT2FobVVCWE1QUHBTX0dBcGhMVnNSRXBUZklmeWQ1MHhudzRianNHR2VKckgtd2Zlc3VPMEtQSllDaEhFckpIdVVlZzlVOVg4S2JiYmN2ajhMYl85RVY5Zk9NX1plY1FqU05yWnNoUGZLdDR4Q2NJNzlzWGp6Y2xla3BPcEQzMXJxZG5Qd1RGRnVTTm5kTmp2YXZMdkYzOVpLOWgwUHdxODR3?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-10T15:26:26+00:00"
+    },
+    {
+      "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work? - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVVkM3lSQmRmMEVvZWtBenZDSE1YOWtmY2o5REdmUEJqSjVkOTNYQ3JiOTN1d0lKS3dTN2hBSmNmdGNNRXdEclJnTEZVdHYtMjFobGNyYnJMZDJuZE1Ba1pmbVJiNU1oTXZvNzBKcGlHR243OGExdzZvSnNJOWpJZjZmdmxnbmhZMERPZ0lLZk44b2pkdUx1em5peGswelRPcF9vXw?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-10T14:57:47+00:00"
+    },
+    {
+      "title": "Turf Wars Await Senate Democrats' Proposed Joint Committee on AI - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT3RJeFRUdUcyQV9McFZtUEVzV1RvMlhTbVdwMmVZQ0ltTU5TaTRwWUN1cnJXWmFYd1NUTENPd1MtcnNRX3NQV2c0OVRjSE9zNXB0Z0lueXltQmFlVHd1enpoeVE2MElMUEJNTkU4a185aURiQlRvQkVxdVUtRDNrUWVZVFhjb3dwU1ljVUUxYjczQmhRQ1o3dg?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T16:59:34+00:00"
+    },
+    {
+      "title": "Imagining Tech Policy for Bougainville, a Nation in Waiting - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2ptTnNYZU90OUJiQTJFVTY0OHVDSmNpNWhNNG5acENRa2JQNlFySEh0QUF6UkZTX2pDSUI2N1RuYWdaN0w4ODJYbHBOMFAyc3czOTlHQVJ6VlhPeHRYWXZNNjlFOEZHOC1YMS1zUElrLUdCOHpraU9haVQwcDR5UUdaQkh2cGRvZU8xblF0bmJuUQ?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T21:06:34+00:00"
+    },
+    {
+      "title": "When It Comes to AI, Congress Should Show Its Work - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLWhMSVlSdzFMX25odTduZUxZWE5pcThraW1MRTJySEU2TzZ3LVhFUUNzQ0VNZURHdERvNVN2V3RTdmNleDVqQWJzUHdHYkpSYmVnWjlyVWlBS2pqMU8wNV9xQnJqSDNpaC1tUFZOczEwNzNnNXpMRFgwVWViN3J0Z1RHenlFUQ?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T13:46:55+00:00"
+    },
+    {
+      "title": "Can AI Make The Internet Safer? Vendors Think So. Human Rights Questions Remain - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFZucFdmdmZsQkxXeWlDcTd4ZklGS2h4NGR1VnRfNkhvX1lPNXBwNDgwRngteHlOa0hrcTVWT3hsS2gwRDYxQVJOclc0RGd1UVR6RkpfdWQ0YUd5MGMtekszOGE0Q21pck11QWQ1R01NWHlBczBTbDNmMjBLTUlBSHIycUdFX0tGdmJjOVFmLWJDLUNNaGVMRHl1WDNRY1BjTnN6MXl5bF9WR1k?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-11T14:11:55+00:00"
+    },
+    {
+      "title": "HP expands workforce platform with AI governance tools - Engineering.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjFCVWYzSTVkRTkzaXc4Wk1wV3FFVHV4bnBFUW5JTzRtaVdNa0dNY2ZyMzFHcjh5TDJORDVQSWRxdGVuQ0dJam8tTlhtd0liRGozU1pHUzJxckFZeFZDZmlkMlBpWTd0V0oyOHVLWTd5SUdoclRFVXZNSnd3MmRjZzk2ZFQxd3FMMlhv?oc=5",
+      "source": "Engineering.com",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-11T10:28:29+00:00"
+    },
+    {
+      "title": "From AI to “SI”: What NIST’s Draft Risk Management Framework 2.0 Means for Your AI Governance Program - Foley & Lardner LLP",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU0Q2WkZOWTc3MkRXRHY0ZlVwWDNUNXd3dGlqSlRiQmZNRFdCWjc2R20tQmNLUElZbV9hVzBCTDRmMnd3V0xtRllLN3J3S0thTkJRV2pTcks3c3paR2VmdTlxM1E2cXJlUzhCQkZ5VEN3THM5UFRLTjEycDRBVVZuMFg5ckRRMFc1WHZpbEJmQjdDSkpuNUhvb0VqMHQ2dlpicF9QR1JqdF9aVVRmeXdpQXhwdUxsUUNFVU9FRl94ZDRNOEJmZU1SQTVKWTN2TDdmTTV3MHJKaUxBVzRzcEo4VXhQZmI?oc=5",
+      "source": "Foley & Lardner LLP",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T21:25:24+00:00"
+    },
+    {
+      "title": "How MSPs can turn AI governance into a recurring managed service - Channel Dive",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQck9lMl9aR2tKY1dtQnBwbWxIRVlEek9ueGY2QlFTZVIzZ3RocFg0R2sxckp6NjVnQWVUMUFBbWpzbG9yUERvNjFDUmgxS2RiRUZuaXViUi0wRlZCSER6TG1FRzhCZXFkM01vb1kwSnpJaVgwYU1hbUkxTWxmalFRbk5EYWdNamQ5TW9STFRVbnlsektJTzRIX29lckR1TWdZUVZ5bnZTblRfZw?oc=5",
+      "source": "Channel Dive",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T13:48:05+00:00"
+    },
+    {
+      "title": "The Human In The Loop Won’t Save You: A Better Model For AI Governance - Corporate Board Member",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOODBFaVo2YzYzdHRUajhxbFk3UktuekdUX0xMTzNxblI2MHZzZy0zOUw3dWE1RFRPQTB0MGZaQVZmMWZwVmZOc0dSQXZ0TmtuZGpaUTJaQjhvUmxoX015T0ZoOW1Ha0N4UXgycVBEbVZpSXpjY3hnVExVUUswOTZKN3pKZnkyQXVweTZSYkx0YWdEWHdTV3A3ZQ?oc=5",
+      "source": "Corporate Board Member",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "title": "Carahsoft to Distribute Axway Amplify AI Governance Software - ExecutiveBiz",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTRhWXBCaWpEWHlaRnVkVW1WWEZDcjFwTlJENFd4S2YwS1lNTWtyYWp6Tmc2TTkzdXJXc3pOYWpjdFVtck9uYXQ2aTk3QUh6UW9zbk4tVHozZ0JadDhCLXVaU3F2d21ERkFGSGdLbnFHRU5BdmtSWklNbklKYXhnMnBxQ0FjQU9jWGdIbmJWQmczMV9rdUowd3RETQ?oc=5",
+      "source": "ExecutiveBiz",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T16:52:19+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Sun Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOEwzbENtWEJOUmFFVURRTm9zX2xZT0lnamtDSkhqY28zYy11TTh4R0VOTWJ3T0Z0a0FGazU5WkRKM05MZHgxeHlkdnViUlRIdVdUV0xKTHByM3VTMHMwbHRzLVVfcU1UUXNGS3pMT2ZBU09BZjRLSG9UY2hWWl94V3dkcVpNYlFtaFhaaVpuZFZKS3M5Rk0yenMzcDcyNEtXemxxSmJuQWlGX2liVzRjOQ?oc=5",
+      "source": "Sun Sentinel",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T10:04:46+00:00"
+    },
+    {
+      "title": "HP Wolf and WXP: Expanding AI Governance and Cybersecurity - AI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOEh1OExjc2pFLVViMERocUtiVlZMMnJ3eURSZUFVT2ZRRFQ1TTdSdEZmdlNuZDN5dXQycm9wRmg3dGd3UEFlckxHS2NDMXBCWlR0UGdkaVEzaTJmeDV3ZGtBTmlkcjZGOWZyM3lHYmtsY3JMaXFWS3V3RGZyNnhnZlJCMUNtOVp4cVNxeHNMdFJ3NU13aVVINzA4UGRMQ1BOWmtYT3VzMFE?oc=5",
+      "source": "AI Magazine",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-10T10:30:00+00:00"
+    },
+    {
+      "title": "Beshear joins criticism of UK tech policy that could curb free speech. University says changes coming - WEKU",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ1F5a3BOall5dEpWRnJGSkJvQ1EzYU1tX2M2Z005MjZ4NTBIcURhSFBzUURSaW5BVTdLQ1ZKeVVVRUZMbXJLNFVMdFI3bWZwLWZERVdTTVpFOXQ0cGp2UnFzYWZjckhDeElVb0dwSmlYV3RpdmExWXFzbDNnNk1kMjZZYk9YZkJpR2pFa0pTd2FEYUFYSi1FYjlURy1JSGJKWkdQdGVnM1J4ckM1b0FwODF3UUUtbHBNOVRGNGgzZVdlTWhfd0xjZ19rNWZPel9PS1M2UWZqWmg3akRsWmtPQ1pxUGNIdw?oc=5",
+      "source": "WEKU",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-08T15:49:00+00:00"
+    },
+    {
+      "title": "Weak AI Governance Will Lead to Business-Critical Service Disruptions - Destination CRM",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWE44TDlDdUtTNHdVS19ISFdteTNicE9JNXQxaFFKb3R6ckduanVUc2YxajA3amczVGM2UjUtc1FEOEFQUnJsZzU1Y09WejVaYjR0MjJXTkFmMFdENEJoVkc3MkM1MVpYQmZleXJHTHFNbGcyRDE1Z0dabEtIV19yTVdOX2w0QzZFeDl1Ymd6elJIR1hSZzBZWDluR0xDR0FzblpfaGRQQjhNSTRDX1VVMUlWXzBibGFpVnpySDRoMjlWazd2andvTnR6MGJiVVcwVjJMVUtPX293QQ?oc=5",
+      "source": "Destination CRM",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T05:00:37+00:00"
+    },
+    {
+      "title": "Gartner: Only 41% of Organizations Have a Formal AI Governance Framework - HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLV91dXZ4WnVPaU9VRDJkZEpOemtrWEEyNllrR0s4cU9ISU5uX0lvSVhjMHRIWUZFanQ0clJTZmhFVTJwZ1FLTm5CZm1GdU5IZmM1elNoN1dHRVFXdjNULVdaSUJjQ1Q1U1NfSDAwMk5PU3QzSjZra2E5M0lUNXRoaGoyQ2ZlOGJaVHRrZDJTVUhnUldVM2ZPdllORjFKd1BjWnY1Z2gzUVBrNjVoYXprRE53VQ?oc=5",
+      "source": "HPCwire",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T19:32:48+00:00"
+    },
+    {
+      "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFFWcDBQV2NsMXNWd0JDekVJQTBlcjdYTkpoV2VWSnZzYUcwQ2hwRWJLY2FicEt4cEVXZ3VEalNuajBVbXNBWHNFclluN2E5TWM1MzFpenZfcDNUUE5DemNFWWFBeUdJSFB6T0g0WkdYSktqN3FfTVN5cnU2T0hvbFJickpiNVp4M2tSZEJoZlVDZXdiXzJEbzZ0RHpWTkFCajNTM0g0V3dQNEVHN0ZxVXlQYkN6QzBtVHRsdG5ac1BTZjVDeTViLXB0UTY?oc=5",
+      "source": "USA Today",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-12T20:59:04+00:00"
+    },
+    {
+      "title": "Meta Can No Longer Ignore Rohingya Reparations After the ICJ Genocide Ruling - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVE9ROHdIZ3BXaE1MdWtIcmxiaVdJLWZxWDdPd19rWlJXdXc3MlIzTUJWWVdnVG5ONjRiR213Z1p3b0d0U2tZdzVkYzhxejNRakFsWHpJMVdVbl84enJlWlZaNS1hVGdJSGc0dWNYT19IQS1CQ0JyMFRfR2ZnWk9hUUZndktTaHJWWUdoZWFfeVU5MUtraWQzSzd6cUV3VVFnUFhVcXpjQ2dyUQ?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T13:31:24+00:00"
+    },
+    {
+      "title": "Companies Can’t Afford to Wait for Congress to Get it Right on AI Regulation - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTVkc1BsQWQwM29YVGJZQzFpZ0hpR1ZuWDZWcDRVang1LWlwOEdkbHIyc0lRNWpaRlUwa29TLXlnbG5HeWxrRWdRMTg2UXRhQVRkeWhaSFBhLVdBSE9lNG91ZTBoVDlmZEJvUTZ4SjV6dFBsamQ3RzBFcnNOMjZTcVROV2RMcFhiZndIcFJaTzlRQ1YxNVVMRnU3NXVZM09XVTF4TWR5OVk?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-09T15:18:50+00:00"
+    },
+    {
+      "title": "AI governance gap leaves HR writing the rules on AI: report - Human Resources Director",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbnlZZkpoblcwUVFiSkM3bDBZXzBYcHNuOUQtVFJyZWxBMTE3eW1CMWMzSWVYVGNUTHB6WFVucEROR0hrMkgzR3NPUXhaWXNDYjRvYkllWjQzYVhDWnktOEo1TTVSNGEwTDYzclBuWktFbnRmSTBPLVRVSzR6UjV6TVB1Mnk0ZW9vRmpQRE1TdDFlcW55dEVFbUxxRkxxWEVVc3J2eF8yUHY0aG8zTTZkY3BiN2NhaTk5VG9XamFR?oc=5",
+      "source": "Human Resources Director",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-08T15:39:31+00:00"
+    },
+    {
+      "title": "G20 summit: Leaders split on AI governance, trade and Ukraine - KTVB",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeldSNUQtQnhsY2ZiQ1VmbVdFc01oRFRreC1XZWRoQWNfbmk3aDFSOFlCTEk2SEw0S21aWDk4TG9tWFF1MmllUlpOQjNmREdFalhLbTU2QUdVTV9obnhaNXBaOGdHbVZzemN5ajBacjBNNS1iYzVmT3JrY29ILXJ4NGlxaWNFUmxfOU9DeHVLMXJkZjNkR1loWFBqU3FzZE1tQkF0ZDk1U1B0VThSWm52TFEzWUdiSktGbGZybDdWZnlUVEZIblp2R1YxaGZISFRFTWh0OWQ2d195clkwYVE?oc=5",
+      "source": "KTVB",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T23:25:00+00:00"
+    },
+    {
+      "title": "Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) - Opportunity Desk",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXlMLUZua3o3NmNBNGktSGxoWGZ6OXVhQjA3c0wwQkh6ajM4MW9pYldEYzJSemo5TElBZTUtY2YwcUl2bElzYUdGVnFXcFIwRkZfX0xtd3lLS3ZxU0NvOFhEcFpDTk9taFJaY0VGb1FQUEloUGR1SzNGbkhuRldSMTVXRmVVUXY0U05jYi12amQyY0ZQY1IwTzdB?oc=5",
+      "source": "Opportunity Desk",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-12T07:33:21+00:00"
+    },
+    {
+      "title": "​AI Governance Is The Foundation For Responsible AI Adoption - RamaOnHealthcare",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVmw2VG1TUEJzUi1GOHQ5bDBlLWJ5c0tCcXlfel9wenFIaXp5Z2tGa0xCQTJOYm5tZDM3bUo2MFBHNi0xa1VuYTdHQUtydElqZmt6b2hoYjUxYzNNeVpVQk1nS2VLaWR3MEJlc2pONzc1bzN4ckhYektoVC12WExpMmllOEEwSnJZSThwTFM2ODg3OVU?oc=5",
+      "source": "RamaOnHealthcare",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-11T16:40:08+00:00"
+    },
+    {
+      "title": "Under the EU AI Act, AI Companies Still Decide What 'Fair' Means - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlZGYUU4a0Y2aUJKUGN6SVdsU2xjZzlNcERIYm94Z29nS0NMcUZZdU5FdVVnM09KUWluNW52SVVDakh6T3I5bFhKOWE3N3NmeW5DYmxCbnV3Yzdfc1JtalV1U2hiSGsxZHhLUG9OWVcwanc2b3Z4empHR0N4YXQ1RW9BQTEzMWdmUmptQmNZS1VBWEl3b3c?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T08:33:17+00:00"
+    },
+    {
+      "title": "Portal26 New MSP-Focused AI Governance Platform | The 10 Coolest AI Tools And Agentic Products Of 2026 - www.crn.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWEQwWFFZV0tqMUlVUHZDTjFBMmxFckJQOGpqMjBMUHQwOWJETzNNSk54UWVMTTcyWjRlR3dfYWdMWFpSV3VYOHJ2VEs0Z2YyR1UyZ090Ynp1WWlhTzJ1ZU9meHl2bWJDQjBnTWRuZUtlcUpUUjdCQWctcVpMUzd3aGtOZ0JmY2pYb0tiOHp0cTBCb2hBWDdR?oc=5",
+      "source": "www.crn.com",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-09T20:20:00+00:00"
+    },
+    {
+      "title": "METI's draft digital governance code adds a data pillar and a cybersecurity and safe AI pillar - Tokyo Brief",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXE3NFdlRG84eTdlM2w3S2hiYjE1NHNpaTZiQm5qTnIza2ZQX1BYdl93NGstamlQWU1lZmdyZU9JXzFTV1E0dEc4ZlBVY2dKaGVXT195UmZ2bmVIc0I0QTBqVC1BQnVhNHJ4S3RHOS1JRnVBS0xrb2h4RUZyWC1KeDFpSFlLaDVtYUJEWWxzRmFvWHM?oc=5",
+      "source": "Tokyo Brief",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-10T11:13:05+00:00"
+    },
+    {
+      "title": "How secure AI governance gives organizations room to innovate - EY",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGpKaWZTX0R0LUhNajhyR0NiY082ZTVQU2hNTFRUcjdtT1g0bXNfT0kzdTE2QXRvYUJFSlh2dElVYkw5a0NLa3gtcXhZMmhJRU1TOTA5RDhsVzdCX19kZmR5UXE0RndKNkN6NkF2SHVmOU03djN0dXo0Sm41eDVyMVRzRFpoZ0tDcU5pWEFPNFY2RklBeXdsc1BFdmMxRGFQZWFSVHR1SWI?oc=5",
+      "source": "EY",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T14:16:43+00:00"
+    },
+    {
+      "title": "Pacific AI Expands Healthcare AI Governance Suite to 1,040 Legal Instruments Across 72 Countries - FF News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNC1uZEpPVXNIbEtNb05iZ3VDcXdVZDlrQnpqdkNlYXdZblgzVW9kN2Y5ODUwVW1kVENKTDRVcFR1NHlHVHNBM1doTmhFMzRoZ1FRbXJYSFZCbXdBODZCRDl4LU9TMnVCOUpCYWtxSkZZczM3YzFlcVA3OXNCc1F5ajE0eFFveDFzeWJvd0JfV2I4ck1RRVY0UVp6c1EwUngxVDZoUmM3ZjByVmpzUWhHV3N4dw?oc=5",
+      "source": "FF News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T22:10:35+00:00"
+    },
+    {
+      "title": "Can AI Reliably Measure Online Hate? Five Questions to Ask First - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEVBckdUQUFJaTFmTGRCaElQUGwxbVQxOHU1WmNSM3U2eFoyU0Exc0J0VkV6c21jZmViOEJKZVZjX0x2MkpZTGN3OTQyQUt6bEw5RkJPQURpSnhERVVUYXowYnp5NmpQSEVKTC13bTNWQUpHUlRSRG96NWc4OWRvUHhibmF6ZmRFTi1RakZ4OHM3eTlKamFlNQ?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T16:08:01+00:00"
+    },
+    {
+      "title": "SanctumShield Expands AI Governance Platform with AI Agent Reviews and Verifiable AI Literacy - Cincinnati Enquirer",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQkFHQWlnRm81WDBfdFJiTDZHWmhrVVNqYUx2cXNvbFQzeDR2QTQwX3A0VV83ZTFVa1RaWlVlbUF2UG91VlYxczY1NTFEbjUwZ0Q3RmZ3U0RTX3IydW1sdWZRLXpUT0pIUTRYOGxqSW52VWtHdEc4Zl94SzhoTUtCVXhxWWY2eTVhQ19XekphNHNXVTVyMkRjbUlkOV9WcU5FTVhKUnRzdl9GWlpyYXVOX1dDdHhCY2lGZUd2Ti1SRFFkV3FueG1SN21JakRWZ1R1X3BzWmE5NWk4R1YxNDNPS0Rn?oc=5",
+      "source": "Cincinnati Enquirer",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T15:38:52+00:00"
+    },
+    {
+      "title": "Zifo Says AI Governance, Not Model Performance Alone, Will Define GxP Audit Readiness - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0F3a0JKLV9qSVNEM0dQNHZKZjF4ZUVhSHVDS1NxdFMxN01EcWI4dmdKelZJZWJfWUZIMEp3VHRhT0NhVDZrbWlUc2tUTEhrTUlVdTd4TEx1TDF2VXp5Y3ctalNOTklIQjNlWHNudERsME51d1F2Rkg0c1dLYkI1V3hCRXoxWFJycGRzRjJEclEyUmh3WEE?oc=5",
+      "source": "Yahoo Finance",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T14:01:00+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Ottumwa Courier",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnhRUzFzcEFLYXFhNTFsVk1sMEhtMFFtNnd4WE5UMXdEYU9Ba2ZkZnBSbUtoaFM3cklpT0VUUkpxYVhqdkE3ZnRpYTZvRkxHQzI2QXB2dXhLT3p6SE1CTzN4OVJhSEd6VnhwU3dzcWoyVk9Bc1NUVU9kRTRxUE1fSTFZbHlQLUlZVndCU0R2N0doMEpXNnRuQTRVRWxXNXBiRlN0MjNISkFWWmdqamljRWt2QlBRLTM1Yk54Y3lKb1dmSDhtNkxJSHA1OFY0NENQUlo0UG91Q1Y2YkNaZG83WVZGWVZKUjBnQUlkVkVzSU1CTzRWZHk3ZEo4SVJEYkk?oc=5",
+      "source": "Ottumwa Courier",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T21:10:00+00:00"
+    },
+    {
+      "title": "The Blind Spot in AI Governance: When Trusted Models Run on Unverified Business Data - CDO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTF81SXF1Z3VsOUhOWEg2TUFPNG1LSnlDYTZCWjFQQUdMbTNxcnhXWGdvVm1WYUxQU0k0aVcxcDNzcG4zNUJOWnlfYjNpbkJPZ3JlNXN6cFMzaDFMSzFYYkZ3Um4xSEJva09nbURQeVh1cThDUUV3MG5zUHl3MlROX1dCNE83RUxwTGJqTnhUSVVENjV4R0JuT1dyN1NnOEZLY3NUbFQ1MXNteS1QcXhyLTFGWTRrYUJVOVR1UGtjWENERDN5?oc=5",
+      "source": "CDO Magazine",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T13:00:00+00:00"
+    },
+    {
+      "title": "Legislation or Lag: Microsoft Wants AI Governance Locked In Before 2027 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2FXNE1QNkFSN0hpVU9uNWF3bHQweENrcHRhMUowZ3N4bVYxb3FUNDdHUkFrUHZaMVBrbUotOEZPOU4zMzhXeUJrRl9wM2UwZXp4Q0JNUFNOTzhkYTY5eW9FRXZfRWdUTGpCa2RCUHA4VUdiQm9URHVaQ25KRU5jVjRsTnNReC1ST2hhMWRuaEtWcDhaVjhRM0ZR?oc=5",
+      "source": "Yahoo",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T17:37:53+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade, Ukraine - PinalCentral.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa0JLaHJuOVRaMnZtb3dZQmxMUEhwMF81NndMWnhncWh1QVBNOTRjT0RDMGhNNnE2bE14b1gwWFd2QmRaUHFIdGVJbVJGMjcxM2Y2Q0N5TTBNLVFuYkc3SFFJU2lvSlNLSXEyNlNDc2prZDI5eTJ6OXBFNFQtb3hrd3VaWkQtRnZXUmpGWWRkNm1fd3U4cnJVYXJuRzhZeG5RdkxFRjdZMWg5b216M052OGlrZ25wZGVpdFh1QWJHemh0Z2hxLTdDQndCQmpvWFhHbTZTZ3VJN28tbG9JUWRKMDRRalJyVG0tZGd0RnQ2UkI?oc=5",
+      "source": "PinalCentral.com",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T22:39:00+00:00"
+    },
+    {
+      "title": "From AI to “SI”: What NIST’s Draft Risk Management Framework 2.0 Means for Your AI Governance Program - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaU4wNkxLNjJTMndZcGlPNmg1RjhFQ0RGeUItUEdIbUM0R1hMeXN6NmMxQmxkMG5vcUJmblMtT0hwc1dCTGJkSnJZTUx2cGZLRXVUWXllakJlVjJGYmNTck5TWURoRU1NZ01TZWNpTVNDa181TlhQcGNuWjV2TDhZQVo2SW9WcmV1RDFHZVVGQ21HNE1kV2F0SHptei1mSTVPQXZ1c01EOGJCdzlMNUHSAbMBQVVfeXFMTU5YMWRBRmlLRUNlOHhGVkE5dnBHWklOOUxPVUEzcDRWTV9oTlhRNU5KS0hGejhybUVNeGNMWjItWHhqOXFHS1cxcU81Uy04eDJDSnlOZmRXUXlrbElWWDVaQXhWZ25Na2RjVHNmMm1fbzVlazU0U0RsSUstTGg5M0cwNHFZc3lUWms3TVZpaXVnTENyUWRVWmViVnBCUWRTNHgzc1ZZSzBXYU9OdjZEM2g1WlE?oc=5",
+      "source": "The National Law Review",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T17:37:46+00:00"
+    },
+    {
+      "title": "FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance - Compliance Week",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNTROYnlLYk1TakNWc09OdmtyZ2FLd3BNa2FPYWxSczVyQUhIY0ZvVUx6TlBFYXVMTS1qRHVBRXh0Sk9xUld4Ny1MbjItRmo3UUMzdldZR3I0aHozbGdQUXNDd2VJekQxNG5UcF9lamN0U0U5LUFhaG9NUjFiNnpQeC1zNHhvYXM3RWxCMm9HNDRIUzZlczNDYWl1cU1zb09YOXJORlVCLThNRU9jQXh4emZiVDJzREdGVm84NTRuTmRQMzR2aWkzVndRRlVTSUtma3dTTFJDak5YWWVvR1E?oc=5",
+      "source": "Compliance Week",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T22:21:05+00:00"
+    },
+    {
+      "title": "Hon. Kelly Carnes Named Inspirational Tech Policy Expert by IAOTP - Cincinnati Enquirer",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUh3NXFWaG53TlhJVGhXZDl0dUYwOTFLOVhaTGIzOE1fbU1TTUNOUHBHRkxzZ1A4WDVRcElNRHplXzVRa3ZiYWhrd2ZMeWhXc0JaNXhRNDZ6eUVkQjhDNDR1SE9HaTVkRjROWENUY0tKc0IzcjhBeXdkUzg5V0tQVTBzMTM3ZldPaTNrQWhNdHdoeUZLR0dIZzdwamQyazEzVzA4VTRES3VnSHBDZjU1WTRiZDVoWGdQZ0Fn?oc=5",
+      "source": "Cincinnati Enquirer",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T16:37:10+00:00"
+    },
+    {
+      "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders - KWKT - FOX 44",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTGduTkxMNXdfWlE2T3dhalByZHNYYUJPUWR4eWhaTGc4eHdXNHZsZThrWG5qS2o4b190NE84aENEakloWEd0VzRGRWg3Z0dHZTdBelFzRmdMak4wY094Mmh1d2RBemg5aG1TWE0yV3RMdmhzNlVPLWFic0RNOXY4VE5NVlB5YUwweXlaZDZiVlBDVDEwaC1hZlFlZ19Tc3pVR1JsZkVKenVMV2xvcXRKQVFMSmw3aDdBT1ctOU82VFo0b0ZOLUJXLTFOQjVDV3ktQlZPbHJLWFfSAd4BQVVfeXFMTTdMU0ZhSlhYME11bkhGbllkY1d1cW5aa0l1RFM5dXdGTXVBeDZEM0pmZThDc3BTd2hVTXh4MTVtOVRaVnRTSTFNVEdyS21xeG9rVy1RZE5jQjktRm1DX2hpMVhrdWRpSm5WRk14SVRDQ05pSExTSHdpNTFUMi1scUp0WGRUTGw0NTJQaktoWlp5VFp5dXhzTWszRTJ0dVdvYVhqVTRTbVNGTzJ4TVdLUlFWOUdyclRBRFI2dWJpRTl2b3BxdTJ3Q29aMmJyRXU2QXJxVnJMc1ZpWFVlVDFR?oc=5",
+      "source": "KWKT - FOX 44",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T21:10:00+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - WKMG",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ19LUjczSXNabzdNSElocmttNEtVcFpWOHZWV0JPZGdKNG5qTGQ5bWp0blpfb1J1dkZKZmpMY1Zfdy1sWkhWck4xa2VZVjVVRXN6Y3lLRmRKWDhBWkIycjVLdXdHOHdTNlloYXFmaHVHTzA2M1dIUml1aXpXTDQwX0dFbC0tN1QzdEJzREctMEdMV1hmdElERDZyQVBJUUNIWGdGVmhUVnBoWWwwV05iN2hYU0lFSXI5Y0hTdE1aVjY4djM0RVpUSW5IVG93eUxDT202c25aRHY?oc=5",
+      "source": "WKMG",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T05:18:03+00:00"
+    },
+    {
+      "title": "F5 to acquire agentic AI governance platform Zenity for $700 million. - N2K CyberWire",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zTWNRdHNiaWFLQ3dXQnFILXVtNmE0cjFzN1k2U1JNYTBscjZob0ZRa0hhbE9mS3hycFJfZ3o0VUNWX1VTNTdFRU1UR3NwLUlkWVNaeXlhVEJFLTZxNnpIOGFfeXlYcEJ2eHBr?oc=5",
+      "source": "N2K CyberWire",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T23:25:57+00:00"
+    },
+    {
+      "title": "HP Inc. (HPQ) Announces New AI Governance and Workforce Services - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaE5wQy1sbGg2RjlTMTY3NVFGSHVMbTZGbHB4dVJzMWtKQkg3R0RxQTRYZlgxSEd0MFl3OTB5S3FvaFRQbzdwUWtIRnRLNW9OZTZQdFVoOEFmNVRHb2FHbjlmSnZyQnBJZ1NqY3FyRlVTcTdURVBMT1ItVzVJVmxJdVowTnktcF9xVXphVzR6QUR1UU5sZ0ctdkY3dUlGMTZyQVlzdVZVczhNcEg5aFlRNmxHblRHNWMyMjNZWTUzaWk?oc=5",
+      "source": "TradingView",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-09T18:45:00+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - seMissourian",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2RGSm9aS2laVUxYQTJGOGV4Q04teUdtcVFKaDItRnlMNUF2SW4xU1p2U0pIc2FreVFpaTZ4RDRBcmtlTWRicjFObXEzcmM5V2p5ZlJxMjhBUUpWMzMxaEtTSUZDM1pSanNaNE5Pdy1BeU1XYWltTFh1bkV0RDY5aWM4a2tMWFNpZjVZcDlTRGlpSGkzbDhGX1lPSlNaWW9VN05wOE8yQVVaS0tVVEF4bWR2Qy1zR3FJaFB1RERob0FzSE5CUGludVpR?oc=5",
+      "source": "seMissourian",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T13:50:06+00:00"
+    },
+    {
+      "title": "AI governance startup Juntong Future closes angel-plus round - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGgtR21kQklYNDl2OWlOcHBWU0VDTHVOYlNTWV9aV0tCMkdTWFFsYklKeFktc2UzQUpMOF9OcUJQeDVEa3JNUURGb1VCM1Jrd2VXUUpCWUxlclJhdVFmbDZEdGpVaXdyYVhVVmtCcVFHYWhaQ3IzSWtVaElELXhGWGRCVUNOMUotdzBmcEh0UXB2Tk9seWd0eTZB?oc=5",
+      "source": "Dealroom",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-08T17:59:50+00:00"
+    },
+    {
+      "title": "AI hacks have reached outer space - Tech Brew",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXpsQmNiRFFMd3JySkpqMS1Ca2ZUbGlBUktzaGFONmxCWlppMGZJakZxVGtGbFM3Y1AtT2MybWo4S2tzQy15bTg2VW5VMnduM29kZU0wQ00yWWUweUxyRzl3dmxPOWRRMndiQ3FCUks1OVZjQ2V5eG5KUmJqZWJVWk1uS2NNTjBqaERuQQ?oc=5",
+      "source": "Tech Brew",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T19:05:00+00:00"
+    },
+    {
+      "title": "LogicMonitor buys AI governance startup Openlayer - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR0ZWbjhlOHJaOVItREhNcGVzNFhYMElaZlFsUExMTFZMTkpCSFRqSkpMbGZKczdWdjUyQXNaVnh6VHBaUW5qVkh1eHBLeGFaU0ozVTdjSnY5MXp0dklPTzZIMWlrTkRRdVZDRnEwdVlfQUZaSHRyYnVNbDRiMHR6OERHY0dtc09HRjM4?oc=5",
+      "source": "Dealroom",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T17:11:53+00:00"
+    },
+    {
+      "title": "Major gaps in AI governance despite widespread adoption: Gartner - ARNnet",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmxfc3QyX2xzWEM0N1lKNWNyLU8wbnRPMkdSSzdjTUJzTWtiUjBfV2syZlprZ1RwX3RiMDdNTTZjeERwaUNSc2lmN19QX0Nsa1B6M1R2WVZOU1N2QjhpaGNlUU9WR0JONktBcF8tSC1ZN2ZfdmlidVhpNGtQMDlEdTV4Tk5YWEpNSkRwM3NkU0poMzJPT2F4RjlmaXBTdU5uODQtYXBjc1k0NEVjdlNJ?oc=5",
+      "source": "ARNnet",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T23:51:49+00:00"
+    },
+    {
+      "title": "Blue Mountain Achieves ISO 42001 Certification for Responsible AI Governance - TMCnet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1NhTjBia1VaOG1GMmNLWUgxTkZPb3MwaURyUlBaZ1dnSFIzRlpXakxMVXNLeVJGZkItQ1FzbG9QMU5tb3lwYjZLbXZNMWltdHZuQkZVdGpEMUJ6akMwQWZzQ3IyVEFCVnZ4YkZpUEpaT1pUSmhHb29JWXVfUzhJZkExd3psWUpGdk41d2NFRnFPTEVrOWJRMkxsdWRDTjdDMlYtdkJLQmVDQTY5YnVFSmU3VlZaWEE?oc=5",
+      "source": "TMCnet",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T15:26:01+00:00"
+    },
+    {
+      "title": "From The Boardroom To The Courtroom: Why AI Governance Is No Longer Optional - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPem9fVml2b0c0OFNZaFh4NFNjLUlpWGxyLXlxQ3dGcEp4ZzJsU1JnaFZfUkNkd2R3OGdWX1h4dnN0N1lQVk4wellyWmZxWWhjQlBmRXZfb3VCUmRQbWJZX1lqU2N2MUJlUkg2S3hsdl93WF9Bc0FwcjExR3ZtREFJeDFWUFI3WWdFbVlKS1dFYmVZZVZrb0hSWG5hR1B0VkIxWEVfd0VzNExDb3FRNmk2Sjh3NldCN3FrUHM5dnpObkluckdGYUhQR0xKLW1NVWhvWFlfZmd0eURLX0VfazVTd3FR?oc=5",
+      "source": "Legal 500",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T17:18:58+00:00"
+    },
+    {
+      "title": "China urges global cooperation on AI governance: spokeswoman - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlhmYnE5MlMyS1JxMHZRVzVhRGNYZjFPWE5odV9pWV85SGhMUzVNeXo0Y1pMeWpGUUprOUt1cklNME1MLXRkSjBPN1dTQ3M5c1gzcXVldTRiSmNmUnQ4RU5QSUFLQVd2MmF2VmFpbDhNQ2RIeUJ2dnV6c3pYSW5mRUpzVjYzcVhGR0RvT2tsZ2xSTDU4VUNRNFBLQ3c1YTZzR3BJeHo3aGpZcUQ4NlZXaA?oc=5",
+      "source": "巴士的報",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T09:07:00+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd2toY1pKOHM4MDZnWE0wcnRuNTZuZVVmcHVGVkt5Q2Z4V2NLUDdrelg3YUZnQUk5TGZ3dXpoOWlBYllFLVRBbHM4aTFRM3I1akMzSWpVNGVyRllCdmc4QTFGeTZ2ajRvUFlta0NOTExxWmxiSFRmcWd3VUpoOHQyTS13VzRtMXVhOExqNlRNN2FsdnpDeTRXRXVmOHlNMzl0OFFQRzRXek5XREdhNXkxSjhEeXlXRkxZMi1qZUllVVZEcGlTR0pNXy1TSXNPcW1XMTg0X0l2VEk2UFpBOUgwaHB1VzQ3SmNiRUxqSjhPdGMwTXByTU1HQQ?oc=5",
+      "source": "Dayton Daily News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "title": "AI governance is now an integral part of business strategy - IT Brief UK",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzFLR01wOWdmX0dTV25vQUZXclBULW5kTlcyUWszd0JtcEFMRkhhUjd6MGhKNjBMQnFuN09JRzB0YXgzQUoxUnNLMjFnUDJGR1pBR08tbVEzRkVuR24yeXI3MVVJZzI2UjJMOUJIY09jek16cEI2dHBfa1JPb2xfdkNrNnk5Yjd0X3JzQ2pqZw?oc=5",
+      "source": "IT Brief UK",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T08:15:00+00:00"
+    },
+    {
+      "title": "HP unveils AI governance tools, workforce intelligence services to help companies manage intelligent work - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZTFxLUxJVTk0Vjd4bDJUdFpyNGRVUjBSSWstb05qeFBRZTJPdmdmY3htczhrNlllZ1YtN29WbzVnYWU5V0p4a0s3Mm1udWRxMWJzMXJ4MF9KMnhlc2pFMUNieVoyZ2tKRjhCbUdQQm96R3ZhaTlPSXlTUmRWTjdPMkdQS0hMQTFyVWUwVlZZOVdvQ0w1U3N4Smk1VHp2NzlwWlVLNzlLZUNGYWNrdEFCVnJSZmlOcDVYMnpIa2Z5YkR6T0FiSFhNYlBCNkYtNGFGSzhkV25qWlFzYmdpTWUzQW9RaGYzejRzalFWczJOSHVwcEkxbWxSRUpZVjF0dWc0aHJadkxwQXJMVVBDSk1ITVdvOURtc1JVOWIzODNR0gGjAkFVX3lxTE1ESkpvMFJwRjRETlo1N3d3N1AwZ3UzYkFIYlFxS2JuOE9RZVlQQXVvQVZjblQ1d2gtODk4YWtvbm55eDhUWWVIQVNFdFY0eVdxaERjOGh3QjllcUhpMjdSRDM3dTRmcG9aSG1qSnFvNmMwbWRTbTBRMnZ3UGJfS2V3UEd2eGJnZDRlS0w1OFRPaFNaYS1RV05MS2xwOHRHeGk0VXJEVi1JbXVWQTJkMFgxNmhzTHBiNlBjRGMwb1ZVUG10LXJBRHV6SzNmLU0xVFE5U09ZV2JwQkVUck4xN0gyczhlQ2lrd2FrdWNBNUNZNGhaYlRGUWh6UzJ1X094WkZTUENhMGJmR1BzLTNFNDlSa0kyNGEtOThvSjdSYlhKbjBmaw?oc=5",
+      "source": "The Times of India",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T15:54:00+00:00"
+    },
+    {
+      "title": "Why India Needs A Robust AI Governance Framework - Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeU45ajZnTlh4dWJlRDVOS0haWU1LQ1psSDVSUFAtTUF6RXUxVWowU3Y2WkZHZGJCaWV1bExoS2dQS2tOQ2lmZkw2cFFnZ1AxSXM5eFNTX1dmbUJKWHJBSDFUUVhic3VsR2ZjUFBjRTZtWFp5aW93X2J3QklMNXRGbHlDd0FJeTJ2LWJpdDNQUEFGR2hWb1VaeG10XzJRRGgteEJ0M3ZfNHdtNzRsR2ViMGRn0gG0AUFVX3lxTE9hZ28yYUZfbEh0WkRCMFJKemNJUi1pbjI4blpKYUo5WVZxWVczOTk5NThWQnZqSWJaaUlsLUtIQ0dMUzZtNXViTG8yMllvSzRlVUJfUF9vcy1ZMkxGTG1lMHN5SGE1SURHY3otOEVPQUwweUVIVWtTV2duVG1tTVoxMTVSc3VTLUZTTUxlTWJKTldSekxnZl9PeTVMeUlVVGV1LVpTYXFLak5yQmlaYzZrazJLcw?oc=5",
+      "source": "Rediff.com",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T11:12:11+00:00"
+    },
+    {
+      "title": "The cryptography scare gets its first ban - Tech Brew",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVBQ2xEdmhQdnU4TFh5cXBDTUhuWHhnaVhSLTJlVGVtbGUtWXRJTWszeUNBbVl2c0VrXzFaX25WaXl1a0FIZTJKTk9MUEx5YmFDaEVDZ1dyYnVFZ0ZVQVZJV1dyUVNwN0UzTjhCMFE2d09YNzRKZld4LXRPbmZzNUpuTQ?oc=5",
+      "source": "Tech Brew",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T19:05:00+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Corsicana Daily Sun",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaG50LW9kc1E5TjA5aWZEaC1iT2lrbGh1N3dKMDd3RzQxcVUzZ1Jhd25kbkNvUVNybFFpQ2dUX0N1YTRWWjJ4b3pINV9sTGl4NFRKWk5ubl9nS1IwZWR5YWpOc0NmM3JfeVBWdEhIbTFFWTluMEFRTk9xd2NyMEVCZXlpNmR5clF1ZzQ0bVRwSmNCY3VSMzN1d2FVVGF6dnIxS0ljeERYVE02M1FhWWdtenQyRUM0VlJGNTBhR2Vqd0RWZHhMMXdkOGJfWm02alVPWFo2WUNRb2ZMcmJQbE5EaE9MOWJoaGQ0R1l3bmhtYTF3bldPVFE?oc=5",
+      "source": "Corsicana Daily Sun",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T22:39:22+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Eagle-Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV2NqNmFhcmY0b1g2WllYQ21qMHMxZThIUW9yMjIxbmlzSlN6OG1HaU9BQVNYRjBISUMwRHlRSUh2RXJoYVVyVHpnVkw2WVZkYjFSZXFNT3Z4QUY1cjRaSnR3NnJUMC0zX0Z1RkhBVlB0NmpFZ29lVjh1N3F0RXdPYzEyVlR3aXFUSThrVTVMSndPckFrQVluV2dBRzUwMVBjaEVZTUhVTTBncE5WTS0tLW1weW1TbnhWNE0tV3pxalZWZlZPV2lPZkdKN3J5akNQUXQwb19LaXdQVmdieG5PTy1yZEN0QU9RYnFKZA?oc=5",
+      "source": "Eagle-Tribune",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T21:10:00+00:00"
+    },
+    {
+      "title": "EU’s Six-Week DSA Review Risks Becoming a Box-Ticking Exercise - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVksxNnBBSkljMWVpVVAtaVJUdGRlUXo0SUQzM016dVB2QWI4bzBXay1Oazhlc29IZHg1YmF3R2Y4a2pkU085dVZGeFNwSXB2SlRwSE5jWkJDckFQcVptbDBIZ0JIcExEMllUcXdGd29QYnU1TDdPTGhYTUZmLXBSV0VkalVvSHpWQ3dwWWhKWkZkVWM?oc=5",
+      "source": "Tech Policy Press",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-09T12:08:46+00:00"
+    },
+    {
+      "title": "Pacific AI Governance Policy Suite Expands to 1,040 Laws, Regulations, and Standards in 72 Countries - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNzNMYnZURERaWEhIOHhkVTYtUGEtUE9nR1NFckFYRXphb3ZUUlJkRElTX2xxeENua1dnUXZTay1qcnN3am9zNTN4bUlMN1JtMmFGUk5QalJ6M2RqZEtWLUtBcUx2U1lUcFFLamhuR05hMzdHMURzSjNjX2hTMnBfNkJNRFBTbFNORHBZRm15TXpvRl9ra21Hc0h1d2xsN2x1S3ZUT2dGNXBGbUdYU0x2OXJUVVhZSm1uUEdqckM0aFBwZkRRc0pzOWJJNnA2MmluUDNTUlp4aF9rbkhMVVdsdUZNaFo5VnlGTF9tZU41Yi02UV84Tko2VE84UFpYM1E?oc=5",
+      "source": "GlobeNewswire",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T20:07:01+00:00"
+    },
+    {
+      "title": "Modi Highlights India’s Economic Reforms, Digital Governance at G20 Summit - indica News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGx0NzBvNVVDUkU1bkd6MFE3WDN4XzBmYnVOc0JsZ2hnd1ZjTVFVREEzQUo2a2hnalBONzhsaXlVUmZScnpkMWUxeTNvanlhRXZVY0NxdXBjUnJycGlpbEswbWR3RkZVei1UckVsTGRubHBVZW10LUNIM2lLaXgzUHlIQjNCZ0tPRk4wUF9jOHNuYUtqVzl2aWoxWlc?oc=5",
+      "source": "indica News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T19:52:03+00:00"
+    },
+    {
+      "title": "Darktrace warns of AI governance gaps in retail cyber risk - Australia",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaF9qVjJrS0JWTk9mS0NsOEFwUm5wLTdUZDVnZDM0eGNnZWtGakdCbnNGSTdHOHV6TGZmeUlfaWk2MTBXY2YtdnVFNEg1ZUpMaE8yTkktSUhTb3pfeVVDbG1hUW9zZW9Zc3hSd2VHb2FVQzdwV2JweXYwbGpyZEpYeHFnY0NnYlRfRGkzcnNIOUxuRXhMajhvMg?oc=5",
+      "source": "Australia",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T02:22:56+00:00"
+    },
+    {
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTVzZFdCSGN4bTBJb09nWlVOTC1UUjhhckNITl9SZlRzTmRlQ0c5WUtHU0RHTGFRaWZFbDhyc3I0LWw0SFpKREE5eGdjWXZzaFdnQTR3S3B6d2FEY2xILVZWOTAtZGUtYXQ1MjNlejJHREpsMUtRb0wyYjZ4WHY3UjVydUw2NGZjTkZjc0RSUjRydG93YkoxSDRoNEN2TDhOc2xoT2xlcWZFaVZCNGo5OVZTbV9CekVvT1NpeDBoRzg?oc=5",
+      "source": "Ars Technica",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T19:22:29+00:00"
+    },
+    {
+      "title": "Only 41% of organisations have formal AI governance frameworks despite widespread adoption: Gartner - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTzhhYm1JcmpyRlE4ZEdvR2p5NnN5T01Fc2o1ZHlXcG45S2piUlpXM3A3RDY1dFoxUzhzWFdYeW53SV9FRGR3Y05qQ1JoTTc1bnl5MVhUWXgycGk2VkMxcUtFdU03c3phU3FUOTBjM05rUEpNazFqQmNyRUpHcUZ6aUFLZXMxcEFSMFJBRnZJbi1fTFJYc0F6WDVZWWw2ZEwxZjJBV2dhUVJlOGdsSnltLTBkb2xLQ0lNNzhNQXVCUzhRa0N3bHpWVHVZX3JQeGdMWVAwNzVDcTdLaUxmZ1QwcDBHMDBvRWpvbVNQZl96TDJtSUJBSTg4dDE2VWJTMEFm0gGGAkFVX3lxTE1GWjJBLXVKTmdZQ0V3M28xZVZWOTdCZHZ4VmdabmlJY2RBYjMxSW5DTlhrM2pXMUVONlRwSS1lS1M1TmFXMTdSZ2hROVNlWi1XdG03TjFYWUZSam5LQ2lhYmQwbExnSkdJOGJQd29mX3NZdThxUi1OdDBBeWRhaWxPVnJOVFNWQlJpZGdMT0VJdmxjNmRMaWNTX3QzeEg0Z3lQZXhjalh1ZlJ4Y0Q1SGtzNjVhendkR1NLY0wtUU5wNms1WGFQMTc1dTBHMEtNNTJ2WVlwV05VekJzVHZEUks0N01VQkpvcnlEOVVuS2k3bW5hUWZWemlqcEtIVlpZeTYtNGtZaVE?oc=5",
+      "source": "ET Enterprise AI",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T12:46:10+00:00"
+    },
+    {
+      "title": "When AI Starts Running Parts of Your Business, Who’s Really in Control? - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ZlJtWEl1dWRPaTY1dHRfX3RIOEVYZW1wVDZjUkZQOWJDano2MVYzSEZaU2FmeWZfYkRNM2g4bEt3YXB3ckQ1WGVFX18waVdTY3Q3U2FwU1MxdDZCR1BhblZqTzVEellwY2hENUxB?oc=5",
+      "source": "Unite.AI",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T16:23:53+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Caledonian Record",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcVdqOFdBZlJxek1KYk9aeXVyNldLQlZCRUVQd252ajlHdlhMUUJXSHlJU3RXOWNseTItLXQ2OGw2N2d4YlZDWmR4N3Jrc2RHLTlEcTdhRlVpQVdhbWxKblVUWTVQd0NWRHJRZUNUdGtOc2F5bEluN3VXUm5UZ0p0b1FrbmJZSXFMYmlvbFQyNWNscWhJalEwVU5GbDh0QUI5VnY2UmRyaDJIazhGWnBQMEVKaTFTeGJTYU0yZVJOQlk2bWxRVGZicDJNOFcyb2pDNmlNSG1CT2ZCX2M2ZDlJRE5CR1BuRVlvc294WUprOWhTWG0wU3E5bjI2UjNIYzY4Wl96V3JR?oc=5",
+      "source": "Caledonian Record",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T18:18:08+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Toronto Star",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQelZYUHBsOHpieFlxLUxnZmsyb3FEWTB4bVpzWUhxTkNqOTZHSUM4bDY4NWpoRFhzUURlUEhMeE5fYmQta0h1T3lBS0VYazhXcnNQTk91SFlOZGlfMlpaX0pnRzczV2U3VnU1cEJPekdkYnYwZGEyWHQ0eUdaZ0hpZmxIOWtVQWduWjR5U0p6Tk51VGRkMU1KZDFDRUxkeERLVkJCbFdXVXQ4UjhhWDhWbnpmRnY0Z2ttSEFla2stS2MxSlNLa3V0QnNrNFpuRGFmNDh3UFRKZ2dpZDhTd3d5OUktXzNCRFBpTjdRWTRmalg4UFRnM2NlQXYzdVpMSFhvV0pnb3VYUkI5T2c3UDFES3o2SVc?oc=5",
+      "source": "Toronto Star",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T22:45:01+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Henry Herald",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMS01NV9FdV9xa2sySUJDWVBVVVlkSkRDMkoteVNRUTlTNXBoZUdsYVpkcGNSdHA3Mi1sQ2NzYy1sbTFfQzg0X3FjVHM3dllGcEdocHBtNUt0MFpZQk0yamlxSWpwY0FDYkhQVzJzNXlIbzRNNEhXMGVZZ01GalQ1YVJmSEVzYzg5aUJsTnkyMlpWS01vdjJKdnBUWkNEUlI3LWdCd2N3d0RUSHRDeENNZmo2b3NUUHNQR25lS3VSVFZ4LTdBN05NTHFzVFF1UjNEUUt6NkQ1Z3J5eF9HRkpaMmFkaE1DeEdfdEthWXJSSnBFbFVpUDVfY0tn?oc=5",
+      "source": "Henry Herald",
+      "category": "gov",
+      "region": "us",
+      "verified": false,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T21:10:00+00:00"
+    },
+    {
+      "title": "‘Saying no to AI only pushes it into the shadows’: Jamf India Head on new AI governance controls - CRN Asia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb0x5UDZyMU4zUHJ2cE40UGZsNUpWS2ljd0xvNHB0SkI2UXp5bDdPMzc3b2U5dUluMWU2dnJwc0hBQWt2QlM1dWhIM09xeWpTLUdGV0txRFh2NzhfN2pNZXcxd0JGcEhJbzZkWGwxYklfb3hJMmxvR3VQOWwycG9VTHNTSTVnNU1LUnBGY1Q3aG9fMHpJbjY5VHkxSXFLSlNTLUJuemFxSk5WaWpJeW1WZXRveFVhNjB5WkxHOHY5OGc3dFhVMlQ1X3FoNDQwZw?oc=5",
+      "source": "CRN Asia",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T06:40:09+00:00"
+    },
+    {
+      "title": "China urges true multilateralism in AI governance: spokeswoman - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXJpN0NQWndhMi1oLVh6aldUYi1DbkFWaEVabTNyVm9EZF9aYUhORlhhOGw1RXFVMnJOMHFsX3NiWGh4dEItNmZ6WUFBekJZRmRFbjkzU0RReHFtT0pnMFVrS1FsZlpJaDdISHBHSjY1Tl9LMnR3X3dxYnh2TGR3NnoyUERoOTFrRjIyNkd3UTFLM1FYNkZuMmxxVjZjWXcxYW1TclpZV29oSnZCLXFmWGstOA?oc=5",
+      "source": "巴士的報",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T08:34:00+00:00"
+    },
+    {
+      "title": "5 Certifications Building The Frontline Of Autonomous AI Governance - TechRound",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUGplYzdjdFdOTlA0b0w1NkY3cE5zekJiN0pGUnIwRzIyOHB1bWV3TzFHSkRnLWxFVmJJWHNBckJLQnFMdkl6YUg5NnlKd2Z6WUZYTmlCa2FVOFY5XzJjQVhkUzJhZllvWFVIWVJyX0dNSWFHQUxtRGJiQU5McFVia0hfOHNyVm4xeGp1RlVjMENKektpODVaSmpQX1dBWW9YVXhyVnlnY2Z6b2UyLTczc3piQ2Z6cnc?oc=5",
+      "source": "TechRound",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T10:46:43+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Temple Daily Telegram",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVVSTTZjcmhmd3gzbnFkcUtRdTlTYl9uWEZyNHkyY1poeGNqX2prejNVMWd5SkI5WndjaGlBRkViSkNOenFidEp3RTFpQ1hHU0FoYkwtVXNCRXhUQ1V4UDllQnRCbmhvVDY0MVFIZDFDaHhpN2dRMXRfTWEwR0pkNS00TTA?oc=5",
+      "source": "Temple Daily Telegram",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T22:39:22+00:00"
+    },
+    {
+      "title": "Old Law, New Tricks: Ten AI Governance Questions For Legal And Compliance Teams - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVGtYUEZsU3RqamNCQlkyN3lXTUxpdzgxM09zTDIyYm0xeDlrWE4wUjByN21jRm9qbkFIcEdKbG11a0Q0S2ZjX3lhNy1RclpfLVdlR0lkRWNOMG1SMUFJYS1BeGp6UUxHVFotTGhjcWNGeVBhNm82VWxXeHZlWDA3S0FMVWJ4WVczdVlUZUkzcF8yc0lwcHJCeVRnSVFOaURfeXg2b0lvbFFrNUpLZ240YWV0WjJKOS1rNzlGaVp4MnVKTkkxUnJMc055Q3pOdlZKWDl0VDFfMEwwQmtBcVJLSg?oc=5",
+      "source": "Legal 500",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T08:00:00+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - Marietta Daily Journal",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQemUyRUx5MmppaWp5RHZITk14NzVrX1hCelRuWlh6amo0WHhOZ19EODNyZkp4S2Z5R1Bzckd3ZnJZQjEzOXVYOXhWY0dwM0JFNjIxbmpKbnEzRUVKNEpEeWFSSWpCaWtfX0h0SGVIdzhKM2t4RUhQcVMxQVNiazgxaHYtb0xVSjFEcWF5eS15cXprR0VlT0FSZjdzQnRDWFlrWmtuU18yUURXUWllNW82QTZCVHY5enJ0THgxNlFBVW1xY1ByYVBmYmhnanFwT1QzVUx6MXBFM0s4ZFJiREFqYU9CT19FdmVoMTdGemdlNDUzQQ?oc=5",
+      "source": "Marietta Daily Journal",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T21:10:00+00:00"
+    },
+    {
+      "title": "Supreme Court’s 9-0 ruling against Paramount helps users fight privacy violations - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaXRMdXJORUVHWXFoc1BZVi04MDdjeUdqbzdtNXhMMjRJYUNuR3NGQnp2dUJBUllEemRxWTlKMzlIazN6Z0lBbk5ldWFwTkJyUnJ3LWVwYkE1MjBpRGhpUFpkQnkxVWxJSHB0VGtxcG1WTWFvT2JoOVhLNGl5b1FXS1EtaE5PN2RCN1FCM3lidWtkbWNLNUM0bzNZYnM2ZXFNOGoxWWlFUzVGTWxfT3V4UlF5QkMtUXhLdlZQU3dzbWs?oc=5",
+      "source": "Ars Technica",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T20:25:04+00:00"
+    },
+    {
+      "title": "AdRem Systems Corporation Urges Businesses to Prepare for AI-Driven Cyber Threats in 2027 - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLWFBZ3VVem9uRXhhdkhQQ1hNNXhHaTZDOVMwQm5DVExRc2VXdHB5dXQ1MHc4VEwwSXlwZE5RRDBKZzh6NXBfQTRkcU0wZFBlV3FKZ0hwMVpvY3JLSjM5aFRlU3QzVlhIMjg3aXdzUUFkUURWcE8wbXhUM3Zuemc5M2dUQ3VvSmNVRE5EeWZHdkhLTmdzdV94cmJDeElFMjBHcXl6VVQxTUowYklxdTFjQ1lqcHdVN3F1WWtPNVVRV2lPaUlvOExYTE1fMGc0dllVQ1g4SXU4bkFqWmhaR0E?oc=5",
+      "source": "The Detroit News",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T15:14:47+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLTdQMi1DckRwV0dUaWM0SFdLRm9IZWRSTkd3S3p4c2RYaVA0cnR6TWNNVFliQjhLM1E1UkJ5bWxDLUxMQmNLMHozdDROMTZ0eUtwbEJ5TjFKaDJvTGM4T2VVZzBwQ1dNY29LQTFQcER6bUlnSmxkZ2NpMFNTSjhZTVVSOXpfWmRHTHpTMnVR?oc=5",
+      "source": "The Globe and Mail",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T11:36:12+00:00"
+    },
+    {
+      "title": "The Nvidia saga enters its indictment era - Tech Brew",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1N3Y2ZXVJNU5Xby1tQWV2SkdYS19BeTU5RzhRZUNSbUlfZ1NhbW5FZFh3SHlXb21RSVNkYnhDOW9kU01Vd09qZHJTNmZqRUZIWUdLZmtGSlUyN0IzSzBwN2RsalloUG13V2RYaXJselZuMDBUWExpV1gzQVZ2dWM?oc=5",
+      "source": "Tech Brew",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T19:30:00+00:00"
+    },
+    {
+      "title": "As AI governance takes centre stage at GITEX, Microsoft calls for stronger global AI safety safeguards - Zawya",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPV19MSVZDTHNOcjJrbEYxU09UZGJCQmtkYm9BRjVpNEMwVUNkS1NTNzBTeG9KMV91Q3RJX2paTFQ1WW95UGN4OUE1WmpoS21GcW94amtLUy1CdGNpc3hSQ0FYZ3hhNzRyR1laS280OE5uMW1CanByeHlLQ0JWOHZHUzEwU0RLY3NRZ3h2U19aWlRZZXFma09zajlvZnhmeUJIQTRkcWFSYy14YjFyejJPMVAxWko2Wk83Vkl1WC1aNGdON3NEZnlUT0NSWTBpVUtMblhkMmZTQzZmU1pQcEtoUzFqUWM4YUVzdzZGZElvZlhyLWM1Rnh2ZVdPNA?oc=5",
+      "source": "Zawya",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T08:55:00+00:00"
+    },
+    {
+      "title": "Dell says AI governance & costs will shape adoption - IT Brief Australia",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2VhSWRnamN1aUtfb3lrWnd3YW1aU1JNTTFWWFNuTnFzSjBOakdmaDJ6X1lvb2gxNDNKX2V6eWtHeG4zSGhWT1JPTXZuWGtmaWdZNlpqRjJpOXYzS2RMOFRfb0pGSHBOT1NRVGlfM3NrellJWDROamhDekctMUc3QnlWUTc?oc=5",
+      "source": "IT Brief Australia",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T23:19:00+00:00"
+    },
+    {
+      "title": "Who Decides What AI Is Allowed to Do? CISOs to Watch on AI Governance - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMDJUNElZcWp3T3VXVGpNM1ktN2RSb01mdTRFUm1mQ2F3OGtrZ1Y5ZmFiS1Z3RFpRU0dsTmExU3hlR2RnTlkwbkE3ek9vSUpNckRXLUdXTi1fWDNwckl2SjlnNmdtNGdpcDJUUVZDdlR6TGZ6cGZVaFZ3NmtJbVBOQzRFcTR6YllwdkNqWGY5MVY0YzBHenNjNVR6bkxZVDIzemYybFhEWEVhU1U?oc=5",
+      "source": "Security Boulevard",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T20:36:41+00:00"
+    },
+    {
+      "title": "Governing the grid: inside the Digital Governance Council - Lexpert",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFFQVXVqc3R4NWt5alVQMnZzZDA4WVBXajFMemZURFBRUVI4N1JseVBaak1UM1lNTk82MzhUSUpqLUVSaU1NLWVXUGtsNVJNajFDUExWVUdhNzZDRVZsQWthQjZ3MGlEbk5NNEo3RDFxVUdyTGpTX0MzelJYaExCSlQtcUZnRWNYc1N4R3VMdWVLTEZnbGRtblVQYVA0VGE4d1BERHdJa3FLQQ?oc=5",
+      "source": "Lexpert",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T00:27:38+00:00"
+    },
+    {
+      "title": "Berkman Klein Center Fellowship Programme 2027–2028 at Harvard University: AI Governance, Technology and Public Interest Research - Global South Opportunities",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tU2h0Z2JUZVZTaVRwekRnU2tsQWN4dVV1UUljSkExZUdkcmFhQWZxck9CVUxQQ1ZyUjFSSnJleUVmcVVXQTQtQWdlY1BjdHZiZ1ZXRlhZWGJPWDNIcVkxYzF1X1E0OTlGOS1aM3BsMTlETHFUWVE?oc=5",
+      "source": "Global South Opportunities",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T16:47:59+00:00"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - EverythingGP",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZTZVeHhMd29ZSW9qcnJNWVJXM2tSZkMtaElVNnIxRklUbFNZeUhjMTgwUVJhN0dfNUxPZ2RsYXZ2NFpRRG00cEVIZ2l0eXVJZzR4ZGU1dlRGUlg2VVNNQ3JnX0JYUFdBOEZqT0pLNElZMXloQTRJMHQ0NjBRVGg2aTBuOUtSUTZnSFpHV2tfR2RlaEpuUlpJUnFSNmROUDBONkJRUEFXSHBVR0NWTEZtREhwNXd5MmZMM0NPZ2dndXZuYXkycVdLSQ?oc=5",
+      "source": "EverythingGP",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T22:02:23+00:00"
+    },
+    {
+      "title": "Australia’s bumpy ban-iversary - Tech Brew",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MdE9Hd1pEd3M5clU3eE5iY3gyTmRiaWxuejQtSDFxUkYtcHh1SDdDV0Nna1VvaDFsSFo5bTBTRWdQNUdKdE1XWG9HaG05WnV4OFE5TTI4cUd6OG10dmdIcHRoQUtMNm9mNFg3YmFvdw?oc=5",
+      "source": "Tech Brew",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T19:05:00+00:00"
+    },
+    {
+      "title": "What we (don’t) know about the cyberattack - eKathimerini.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONWhydmJEOWtja3gzazRleUhEbTJTbTlVYU5CQ2lic3ZNV0ozYXBiVmhvQkptVmZWOFQ3MU1wSXU1bXpBUVBwU29VaGFaN2dMRHU1TXB4Q19tZ25GOHFsbl9wSFo3ZkQ0VHhxMWcwc055WjRFVjBjdV8wSHRTTmxweUs5anh3bjZnTEUyZGNmaw?oc=5",
+      "source": "eKathimerini.com",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T12:32:37+00:00"
+    },
+    {
+      "title": "Cinchy Perimind Observe AI governance tool - Dynamic Business",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPakdkWXB4dzFUQ21yd0VBNzZFYjV0QVREVmkyV3dfSkFGMEljdG1OZ0lHYURWdmRZTHQwMVlOLThrczF4VzBOV0hMSWlTMl9YQ2NXQkRYaWRpUWJvcnZobGE1UTR3LXdQUFNZRm5tYno2NTUta3RqTDRvcnhVN043RkxfUjNpX1o0MmdSOA?oc=5",
+      "source": "Dynamic Business",
+      "category": "gov",
+      "region": "us",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T08:18:09+00:00"
+    },
+    {
+      "title": "AIガバナンスに強い弁護士、殿村桂司氏が2年連続首位 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwcE9oeHp6dXNUZ3BVemp3cGZVdnFGbGJwalhSelpHQ1J6a25ZeFhiZ1h0cTYzWEVTaHUtRExpRUYzbHM1dWxqQ1cwaF9BdTlhcDAtYTF2M3UxOThlbWUwb1E1MGFvQVY0UXI2Vg?oc=5",
+      "source": "日本経済新聞",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T20:00:00+00:00"
+    },
+    {
+      "title": "金融AIガバナンスのグローバル動向 第1回：MASおよび海外規制動向から読み解く金融機関への示唆 - ABeam Consulting",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pTjVsaklDYXF4ZWhqMmlWUWNGcFBCMDlGVkdhdDBmemxhdXhNTmNnTERJZlk1RlMwSU83eHVacmJ4NnhKN3hka3RGVkpXc1BSMWRz?oc=5",
+      "source": "ABeam Consulting",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T01:17:48+00:00"
+    },
+    {
+      "title": "中国 AIが雇用に与える影響のモニタリング強化 AIガバナンス確立の方針も - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qTXhhbElpM3habGxBMkhBSzFkd1dOQ2FTbjZRaF9QRm9NRVFKdFhJV05LQ2lxR0R2ZVBXWjdsT1lTNC1IQnFULXdQZ1doZzhXNGYySTgxTQ?oc=5",
+      "source": "TBS NEWS DIG",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T12:23:23+00:00"
+    },
+    {
+      "title": "スマートシティからレースサーキットまで Samsungの「The Wall」が管制室の運用を支える - 共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12UnpvQWVTZVlnd2Vmc2luRV9CSjZtdElIQzNtWXNNOEt2eFBjT0N2Y3FGdG02N1M4UzdNNmFGbnNRMXNSekdyUklTS1k2Y3BFcVlUOGppVnhZNE0?oc=5",
+      "source": "共同通信PRワイヤー",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T01:00:00+00:00"
+    },
+    {
+      "title": "フィジカルAI：情報処理から「物理世界」へのシフト - スマートグリッドフォーラム",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UVHM0aTdTUmF6T1JkQ3J1bnA5bjh4LXd2cTVBZzZQbEJXRUVvXzJpUmFTMXd4bWRKemRHWllrNUVGZ0lFd283cmU3ZlVpbURPM29KeDA1dVV2SWRzeFE?oc=5",
+      "source": "スマートグリッドフォーラム",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-12T16:01:23+00:00"
+    },
+    {
+      "title": "デジタル技術で市民の課題解決 スマートシティへ沼津市と企業がタッグ 「X-Tech NUMAZU協議会」開催 静岡・沼津市 - テレビ静岡",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjcTJXTnRQMXFmeUZ4RDFqVFhRUlI4WlVfQ1NsbHRvelpLUHhocU9oQk1nSVV6YnpZNDIxTmZFalBxNjU0cTM4Z2pjVzZzYkJFc2JVdEdoZGhlVHI0NkFWQXZTMA?oc=5",
+      "source": "テレビ静岡",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T02:05:00+00:00"
+    },
+    {
+      "title": "AIガバナンス協会、業種業界の垣根超えAIガバナンスの普及目指す - 週刊BCN＋",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qei1hNVBWZVFhaXF2a0EwaGtxbFpXUC1pQWtQendSVldlSElHTzh0TExuemhSOV92MDRyNDdwaGFHVklvS2ZKdjMyR2Rac0dOcXBjTG8xSGN2LW9jdzZSLVFaQnYzT2xLVnI0SFpMa2xUNXNNQTc4?oc=5",
+      "source": "週刊BCN＋",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T07:38:30+00:00"
+    },
+    {
+      "title": "中国 AIが雇用に与える影響のモニタリング強化 AIガバナンス確立の方針も（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WMUpPZGF5ZFFnSVZZeHdSS04xaVNLU2VYZmt0dWUyNkhSSHpzOWgwbmR6aGVJaEZTSXJOU3ZkbVlwQ2RtTFlwSV9qQmprMmxtaHZaS2JtYWR4OHFtQkVIMU90Zy1WYWpQM256Qm01WFdVVHpxS2tSczVWOU9xZUU?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T12:22:37+00:00"
+    },
+    {
+      "title": "スマートシティデータ交換プラットフォーム：市場シェア分析、業界動向と統計、成長予測（2026年～2031年） - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2NFJmYlBUVWJDamptajVnUUNSMVFaeFYzSUF0aUtZX3RkaE1iX1ZQQ3dxY1V4OEpoNkJCeXhlOWJ1MEc3a1FCRGtlNEEwa0U?oc=5",
+      "source": "Newscast.jp",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T06:29:00+00:00"
+    },
+    {
+      "title": "DeNA、スポーツ・スマートシティ事業を5年で倍増へ eスポーツ大会運営に本格参入 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMSmI1OWZSd0F2MkQ2azJ4QWltelBtZTRuUGk1cW9ucFpOVmpnOWhaZl8zRW14djdGMUpvZi11UDQ5bVlpRTNLLUlfSmMtQmU4d3YzM1hCWVE2Sk1qNm9wN0VXM09fXzJVZVE?oc=5",
+      "source": "ITmedia",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T05:58:43+00:00"
+    },
+    {
+      "title": "経産省のデジタルガバナンス・コード改訂案、データの柱と、サイバーセキュリティ・安全安心なAI活用の柱を新設 - Tokyo Brief",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVFqQ1RRMUluejZyUVhObnBQaXFSNEg0TGcwU3ZWUndfZUMwakFHa0N1V2xmbTNFU2QxVER6elFCUFNfZnZTLWZmMTVOSHpGWDlva3MycWI0UTJza1RtMjB4TXpJZmVWMy13MVVMLTk3VGVpRFpQaFJvTG9DRXBEU2tYTzhRcHhsSGt3aTN2T28wWnA2MjU0?oc=5",
+      "source": "Tokyo Brief",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T11:13:05+00:00"
+    },
+    {
+      "title": "DAIJOBU、「AIガバナンス・セキュリティ構築支援サービス」提供開始 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhRnNoV0Rua3pNQkZyY2Z4R1NwT3RWWjlvRmZqYk9ObHN4aE95TlpCTVRfdTFPTlRXVWhqdmFxYTByQ2dublBsZllvbVZucllsYkE?oc=5",
+      "source": "ICT教育ニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T01:17:23+00:00"
+    },
+    {
+      "title": "AIガバナンスが直面する5つの緊急課題 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16THRWdldiaG9ObW5BaGhaU2lQYzhzcUh6N0F0WVZRUElNS213bzBTblV1cjFDbjJrSTd5aUQyb0s0Q3BwdVNDQTlHMlhZQThjcU83VGt5V3l5cHhYay02bXpMTkJzUmJpN1BFVHRpVEg?oc=5",
+      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T02:34:00+00:00"
+    },
+    {
+      "title": "国交省、九大箱崎キャンパス跡地のスマートシティ整備を後押し 福岡市初の国家戦略民間都市再生事業 - LIGARE（リガーレ）",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oTGlxem96WVFjQWpkUlp2VFhSNklzMFQzTHBwMGtoVXJiWGI3SXdmTHB5N1hnNDNidnltNTJyVW1QSjhCZTJscjVha0c?oc=5",
+      "source": "LIGARE（リガーレ）",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T03:12:23+00:00"
+    },
+    {
+      "title": "沖縄県石垣市で自動運転EVバスの実証運行を実施 - 株式会社マクニカ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82dlZLN3BCeWtQMm5sMGxDN2psYkRsSzhyWFg0ejEzOGQwZ0lIVjBJRV9RNjNUYmFWVkVTQUNjM0dObGpJNGFPMF9tcFphMTFoOEZUa0lueXBEMndDNUg4ZWRkUHJSTHdySkQwRg?oc=5",
+      "source": "株式会社マクニカ",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T06:22:12+00:00"
+    },
+    {
+      "title": "スマートシティの構築は、データ基盤の構築から始めなければならない。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONS04Ri1xanQ5d1B5T3FBRHNkcUo1d2tHVGhzMTRmaTM2M1hOelNpaFVWTHQtZHEta1RfWk5SVXYwZ1dKZDFNUTdDcWNUdFNWVVgxRzBDd3M1Rkl3dDczOXJKVXJUQWdjR0dDUlhEZWwxZW9hb09LMzd6TnBXcDgyanRmZE1vVkZmek5QbUF3?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T08:48:16+00:00"
+    },
+    {
+      "title": "中国 AIが雇用に与える影響のモニタリング強化 AIガバナンス確立の方針も (TBS NEWS DIG Powered by JNN) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVnl5cEIwYk5TQmVScjViUzdveGd1bFc1RFRqYm1nR195OWdwYkNyeENGM1p3VmtDVDNZVU1vY2Z1Y0s3SXNpYzUtMG1TZ05JLTUtNEZ5dEw2czVnal9MSVdhaDJ1b3JjUzJWMmFQQlBSQ2tNVGoyVkZKTkUxa1JlaklLbmItenlCYk80bkV3?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T12:22:37+00:00"
+    },
+    {
+      "title": "DeNA、スポーツ・スマートシティ事業を5年で倍増へ eスポーツ大会運営に本格参入 (産経新聞) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdlhnUXVHRUk4VEZJWEFnOEFWLXh4cktPTVFyUGhtSXBRRjBMRGpzcDhaeDF6YWJPQUpvVDdxMDFaa2szeFV0WklRcmNxOVk1OTBOZ3d0ZjNldHF2SkZQQXBqaDVubWRGWVk1Qmw0QU9qQkxQS25BMFpweXcxczJ3eWJMYnlqd2RjUzNqcUd3?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T09:46:46+00:00"
+    },
+    {
+      "title": "シンガポールはいかにして国全体をスマートシティの実験場へと変貌させたのか。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2NJRkdHRzNpblVaOE9fOHNwQ09WTVllaVpVTXo5Q0JZMVlHandpY3pWcXdza3NtN05zVlR4MFNFZnVJR2E1R3lRUmJYSXpEaDVJVjlsQjNKbEpvblY4ay10SFVFUEVSX2ZWTzJFaGpqNXBqUl8yNzZhZEdGYTkzT0t3cGhjQXdGbktLYUVuZVhFR2tCNVBEcUMwakY?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T07:41:19+00:00"
+    },
+    {
+      "title": "スマートシティ：アメリカの経験とベトナムへの示唆。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVVqR0RJWUIwUnBNVXJjd3ZlY2FJT0hnWEN3d2VzVWtkOFlsenljdkhCcHMwamdrRFNDNTVfcjZYUkhtZ3dPemRtMk91elY4b2xFcTVycFJxNExISE9oeHlScUk5N3hOSXhvUjVwazZrY3JHaHlLaUxpUG5zTVpWS3l6ZzE3cW9i?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-12T06:19:07+00:00"
+    },
+    {
+      "title": "DeNAとRiot Gamesが「VALORANT Esports Japan」におけるパートナーシップに基本合意 - 株式会社ディー・エヌ・エー | DeNA",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9qOXA1eldVY2M5Wno0V2s5SzZhU25HNFJ2cjJ2RGZHSkZudDgwWXJFb1JQaXBmQ0FQSkRBTlZYdnl0c0kt?oc=5",
+      "source": "株式会社ディー・エヌ・エー | DeNA",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T01:33:54+00:00"
+    },
+    {
+      "title": "スマートシティ：カメラが警報を検知できるようになれば、駐車場は自給自足型になる。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGRfRUhRMFhyRkJ2V2ZEdFQ0MUJTNDBVSWd2NXZOTUFIUkowSWhvTl9KalFKX2RyNE84a2szQU9MMHpBR05XOU9PZGJsZnNQZC1NY2xySGhfTXVSc2hiXzFSLXdKcTZ2ODl6S2tyVWJxYVNYem83MzlkbWp6eDNKYlU5aXlWd3A4RDloNGs4RHg?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T17:01:29+00:00"
+    },
+    {
+      "title": "スマートシティ：二桁成長を実現するための資金確保という課題。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVzFrU2VRaWlYY2FDVVpwRUlNa3RqcG1oV1BQLXBIQlZ6UFdTZnp1Tm1TdV9yWG9PS0NjZ0trVmdFZW4wUlcyZERMbVYzbHJxZXlUYTJMaTFlYWVuN0hYUGhXdFFFeGlsS1pHTWdWWjd3XzRmcHlWdngxTWxnUG92Q3l5QVllX1p3M2c?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T05:39:01+00:00"
+    },
+    {
+      "title": "第3回スマートシティ集積回路設計コンテスト2026の中部地域準決勝には、12チームが出場した。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzdPbzJpZ1FKTWJfeW8xa21fSW9LRXJQbGtnYUVhekwzWEpsTWRONkRvQnE0YjN3YnV2ZEZEYndxRzhJWGhLY0R5Zk1RYUJBN1VoQzFmaUFFT2s4b0t5cEZNTUoxbFNGbnNCYzJpd2R3TE9XZ2pEUjlrUENacFFIYWhNRHRGak9GWHQxUUROMk9NUTZBTzJzRmE5ckJ1V2tpU0l2Y0ZOSVNOY1dTQ29GdXJVTlRCUUphdmN4NWlmSXpKZ01ta2xQMG5iWmtEYktqOWFHZ1F3bw?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T07:13:53+00:00"
+    },
+    {
+      "title": "スマートシティの市場規模、シェア、動向、2032年までの世界予測（MarketsandMarkets） - ドリームニュース",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFYjVtb2JXWTZZVmdGeEdCRjVwOUJ4dndMbGY2cS1FbEozdHgtY2ljVGE4M3AzWEhycW1GLUVQemMwWm8xTEhXWjhoUTNiV2xQZGZz?oc=5",
+      "source": "ドリームニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "title": "ベトナム中部で、12チームがスマートシティ向け集積回路の設計を競い合う。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVng5aVEyMjRKQ000bWFjbVZoZkU1alRKMFRTbXduUTdXLV9IQjZzQ2dWM2IyazhteVhxWktUOW1LZElmZGpQMWJ0Z3A5Mk9IWHVaV2s1d2U5TExMRnBFU3BaSnNYbGNPVmgydUg0cVgxNFMyMEh6Yndkbnk5WkFKNmRxWktBM2tjdlQ1aUxxR3BBWWRRZmFN?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T08:32:12+00:00"
+    },
+    {
+      "title": "ディエンビエンは都市計画とスマートシティ開発を加速させる。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzB2VFM3c0FJb2haR0xYNm53ak1EaXJXWWpEXzhINlNKNGNjeWoyVEhzc296X1FSazNOT3hpMWF6TjQtNU9yTHFKQjRtbUd3NkxTbjliTHhha05jTmRIYXRacHRCYjhYemVjcHR4eVRqVWJwOXNMZmtpNHZ6NzB3eVozMXBrWlZnekNoZ25xUUNyeldkdFE?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T04:19:25+00:00"
+    },
+    {
+      "title": "横浜市初の大型Park-PFI事業「大通り公園１区～3区リニューアル事業」 「ODORI GARDEN by BASEGATE」に事業名称決定 - 株式会社ディー・エヌ・エー | DeNA",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HSXM1WVl0NjJmRTNOQjVQWFpoTWtSNDZ5VWEwTGQzMTFKTUVSTm41VEZ1aHU1ZkwxWUp4RDBKVVo0eE5o?oc=5",
+      "source": "株式会社ディー・エヌ・エー | DeNA",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T04:04:42+00:00"
+    },
+    {
+      "title": "GitLab 19.6、AIガバナンスと自動化されたセキュリティでエージェント型開発を拡大 - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXBsZUlZeWdrNjY0X0FiSlBLclNRLTlRajI4d1Q5SU1tV25NUFpEZFAzdlhNcm9UVmJiZEo2VkVtc3RDRXRDdXlSTGIzbkp1TFFLY1RBMWVaTTlkYWc1eVhPWHZsTEN0N1duam9PUlZzemVMS1dsWmoyLW1XUmVtaTlfSDF2bkN6dHZ0OHA5OGpRRmJBb2ZhMFVCVC1OY2JfYjBvT0lYZjdqazZpMTRQX3I4UzFIOVlqb01xUg?oc=5",
+      "source": "news.lavx.hu",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T15:12:24+00:00"
+    },
+    {
+      "title": "Viettelは、デジタルガバナンスと管理能力を促進するデジタルテクノロジーエコシステムを導入しました。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT05pdDdnWHVTc3gtQkNWZDczV0hzWGdvemRNS0pWRktUUkQxSjQtQzc4bVRVZXBWYW1MaEY1TkFGSEJuRmdrWUs4WXF4alF3QWl3ZkdzbWJUMGhmR0xZLThhWkdySjFMNkpnVlhDN3FQX0hxaE85ZDdIOWswSlkyb09aYjM3d1lWWUtfbFRGUk5pUF9JejFzNzVZaTRIVWV2OWFwY3lob2NOZXM1OGo3MGFmNA?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T08:41:12+00:00"
+    },
+    {
+      "title": "ザライ省は、28のグリーンシティとスマートシティからなるネットワークを構築する計画を立てている。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0xZSDY3SklNZmVKdTQxU19zeVc0cmtRTkw1ZFNSTzBqQUI5ZXpFd3BBajltMUhWck5NZS02N1NMaDRWdjdlSlVMaGd5TE5EVHhaaUMzNkNfRVpRbU9hOFBYbDRYYUVfQlV4QzFSTVpQUmlIaU1vckVIcndubWRTMHE4Q3VTNVFlT1RxZFJ5b1pFS2Zk?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T07:51:39+00:00"
+    },
+    {
+      "title": "ASEANとスマートシティの会合、横浜市・大阪ガス等が取組発表 - アセアンポータル",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWM2lCNS10OENBOWt1WGkycDMxMlNpY2d5eFUzUWFDMk9zc1BDVDRBWVFhU1RZdllQS3MxZ3dWeHNTeTFtMUhiV1BKRXJxd2FtaXMyXw?oc=5",
+      "source": "アセアンポータル",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T07:41:58+00:00"
+    },
+    {
+      "title": "ハノイ電力セクター：デジタル化の加速とスマートグリッドの構築 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFZiWTh2WHBjWjJtRkY1LVBNNnI5ZzQtQzkyOEU2ZTBzU3FPc0lQd0czYWlCd2Z1VERwQWFmMTQ2VFptMjQ4ZHkwQVNUMHZ5eV9XODdNMHl3N1Nva0wxTWlXYksyYW5EY2V1WWVocXFxMXhVNE1YVWV5R24xYjVocWxpV1I4UGMxMm1jc3JaRHlOVEZURkxqUw?oc=5",
+      "source": "Vietnam.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-12T02:45:02+00:00"
+    },
+    {
+      "title": "NITECとPresight、カザフスタンでスマートシティ合弁会社を設立 - ニュースと統計 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXA1RXpRTzFfRGQzUnNLSVphQzFDeG1LQmJVMUM2VXFwSE5RVDQ3SVVOMl9QdmQxcGU3REc2S0lQT1lsNVI4RTVCcE9fdl9SMG5TazQxZ2hXeGNZUTNNakNKYWF0RzhBbHZObmk3cU8xUGxOQXhGRWd3cHpwanYzZXJwQjhJVjdVMmhwdGpBczNwd0h2V2tGbQ?oc=5",
+      "source": "IndexBox",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-12T20:41:02+00:00"
+    },
+    {
+      "title": "「産学連携から製品化への“魔の川”を渡る実践スキル」と題して、元三菱重工業(株) 技監/元岐阜大学スマートグリッド共同研究講座 特任教授 蜷川 忠三氏によるセミナーを2027年1月19日(火)開催!! - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vVjJ0TkN5UG12Wk53T1pCTURXSm9VeUtpcmdJTjVqdUR0d0xqdUtULXlEVWpndUFlMklsWVFjUnFaQ3p5dGROWkllcHd1VGd1TERQSW1QU3k0d0ZWa0FpZ3dUR1JUWk9hUWc?oc=5",
+      "source": "PR TIMES",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T01:00:02+00:00"
+    },
+    {
+      "title": "プラボウォ政権の経済改革：ダナンタラ、スマートシティ、バリ島で1940億ドル - ニュースと統計 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNalFjM0FZVldfdmw2SW5YRDhkc04zSVFPb3ZsUjlOV1dvZVFPckZTZk9zcU9GYzdtSzQ0OS1JSEo2OGFxdmhWanNrVXJLT3p0bjlMLVhRU29EWVV4Q0FrUWRvY1VyMDRibUxtOUhVVWt4TkVsbVlXaUFIcFhNZU9ISEJlSEt1ak1KcWNVRVM1c0tHM1VxdUlzeVlBMTdWZFJtckdHclVn?oc=5",
+      "source": "IndexBox",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T14:32:53+00:00"
+    },
+    {
+      "title": "中国 AIが雇用に与える影響のモニタリング強化 AIガバナンス確立の方針も (2026年12月10日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5abUVaWW1TRThMU2xQaC1pMUtFQno5N1BPQU42c2N6cGI1MHFsLXNtZ3pOM0pndkc1bjA1VEk0M2dhUlc0S0hiWjR2azZrclRnRmxEWGthdjVKV2xmTmc?oc=5",
+      "source": "ライブドアニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T12:23:23+00:00"
+    },
+    {
+      "title": "スマートシティの市場規模、シェア、動向、2032年までの世界予測（MarketsandMarkets） (2026年12月14日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sRWpQdXNTcEx2YUZIZ0JoRE10ZHoyN1lpNDJXZUtrMzhWckp5MG1Va1JtYktfd3VrUDF0QXJYVmlwMmRUSnQ0YnhLMFZBTkN0dHVEcEoxZkdFTDZtLXQ5VV93?oc=5",
+      "source": "ライブドアニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "title": "スマートシティからレースサーキットまで Samsungの「The Wall」が管制室の運用を支える (2026年12月11日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QOEZuTDFNNGJsa29qZWNNQVJkcHM3ZW1hY1QxRlFsam1vYTAxSTZlOGF2SGJQWi1seC12SmtHSTJwVEVwaWY5RE9UMFhQM2VQUHIyclNlUDFGcnB0MnFxV0JB?oc=5",
+      "source": "ライブドアニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T01:00:00+00:00"
+    },
+    {
+      "title": "【画像】中国 AIが雇用に与える影響のモニタリング強化 AIガバナンス確立の方針も - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xRFY1cEd4dEJSQ3ZxRFdfQjlJbzJ2RnV5RG1hX0txTkVmUnRmVVByY1JJU2ViZlpuMmhhd3Y1eFg1cXZuYndVR3RTLXprbFE3TnBucUFTVzFObjVMcDVjQk1COU5VY09CTFJESVpiVVFwZDc3YmJJN29SM0Q?oc=5",
+      "source": "ライブドアニュース",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T12:23:23+00:00"
+    },
+    {
+      "title": "中国がグローバルAIガバナンスフレームワークの構築を呼びかけ - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1R2M21jUFFTeGozSno3cnNVOTVtRFZlbGdTdlRabXlqTDNSRVlDaGx3R0RoU2QzOGxDeno4OTBDZU9kNnhkTXZkWkVzWXlxNV9aeVBYS3pyZ1JfeXd6MUJaa3k4WXE3TllKd2diVWN2LVQ4LTlsWThFdFNYM014Y1Y0bEE4M1czd25iYVpjal9Wd1NoMXlSN1lsWUFza1l1cUFV?oc=5",
+      "source": "Laodong.vn",
+      "category": "gov",
+      "region": "jp",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T08:55:03+00:00"
+    },
+    {
+      "title": "How AI Is Changing the Role of the State Chief Data Officer",
+      "url": "https://www.govtech.com/spotlight/how-ai-is-changing-the-role-of-the-state-chief-data-officer",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": false,
+      "pub_date": "2026-12-14T22:32:00+00:00"
+    },
+    {
+      "title": "With Cyber Incidents on the Rise, State Governments Respond",
+      "url": "https://www.govtech.com/security/with-cyber-incidents-on-the-rise-state-governments-respond",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T22:10:15+00:00"
+    },
+    {
+      "title": "2026 in Review: The Year That Cybersecurity Went Autonomous",
+      "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/2026-in-review-the-year-that-cybersecurity-went-autonomous",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-13T10:10:00+00:00"
+    },
+    {
+      "title": "The Tech for Better Productivity? You Probably Already Have It.",
+      "url": "https://www.govtech.com/voices/the-tech-for-better-productivity-you-probably-already-have-it",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T23:04:07+00:00"
+    },
+    {
+      "title": "The Tech Helping States Prepare to Meet the H.R. 1 Mandate",
+      "url": "https://www.govtech.com/health/the-tech-helping-states-prepare-to-meet-the-h-r-1-mandate",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T22:39:47+00:00"
+    },
+    {
+      "title": "New Jersey Working to Restore Systems After Unemployment Cyber Incident",
+      "url": "https://www.govtech.com/security/new-jersey-working-to-restore-systems-after-unemployment-cyber-incident",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T21:29:13+00:00"
+    },
+    {
+      "title": "Live Coding Is the New Frontier in Gov Tech Creativity",
+      "url": "https://www.govtech.com/artificial-intelligence/live-coding-is-the-new-frontier-in-gov-tech-creativity",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T19:44:34+00:00"
+    },
+    {
+      "title": "Vermont Names Andrea DeLaBruere CIO, Digital Secretary",
+      "url": "https://www.govtech.com/workforce/vermont-names-andrea-delabruere-cio-digital-secretary",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T23:29:03+00:00"
+    },
+    {
+      "title": "What’s New in Digital Equity: New Data on Access Gaps",
+      "url": "https://www.govtech.com/network/whats-new-in-digital-equity-new-data-on-access-gaps",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T22:37:18+00:00"
+    },
+    {
+      "title": "Five States Facing Payment Services Outage After Cyber Incident",
+      "url": "https://www.govtech.com/security/five-states-facing-payment-services-outage-after-cyber-incident",
+      "source": "GovTech",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T21:03:50+00:00"
+    },
+    {
+      "title": "Social Security disables connections with state unemployment insurance systems following slew of cyberattacks",
+      "url": "https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T23:20:07+00:00"
+    },
+    {
+      "title": "New York orders utilities to strengthen encryption amid AI-driven cybersecurity concerns",
+      "url": "https://statescoop.com/new-york-orders-utilities-to-strengthen-encryption-amid-ai-driven-cybersecurity-concerns/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-14T20:05:07+00:00"
+    },
+    {
+      "title": "Maryland Gov. Wes Moore declares state of emergency following cyberattack on state’s unemployment system",
+      "url": "https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T22:06:41+00:00"
+    },
+    {
+      "title": "Newsom executive order prepares California for tougher AI safety rules",
+      "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T19:14:09+00:00"
+    },
+    {
+      "title": "Vermont taps DeLaBruere as next state CIO",
+      "url": "https://statescoop.com/vermont-taps-delabruere-as-next-state-cio/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-11T16:39:34+00:00"
+    },
+    {
+      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power",
+      "url": "https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T21:20:46+00:00"
+    },
+    {
+      "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+      "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-10T16:08:42+00:00"
+    },
+    {
+      "title": "CDT report urges collaborative effort to improve AI-generated information",
+      "url": "https://statescoop.com/cdt-report-urges-collaborative-effort-to-improve-ai-generated-information/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-09T22:59:14+00:00"
+    },
+    {
+      "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+      "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": false,
+      "pub_date": "2026-12-09T11:43:49+00:00"
+    },
+    {
+      "title": "How Tennessee helped shape OpenAI’s approach to government",
+      "url": "https://statescoop.com/how-tennessee-helped-shape-openais-approach-to-government/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "verified": true,
+      "has_og_image": true,
+      "pub_date": "2026-12-08T20:43:24+00:00"
+    }
+  ]
+}
