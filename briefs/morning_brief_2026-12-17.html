@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從視覺反骨到實體韌性：當設計擁抱真實毛邊，公共治理邁向算法攻防新防線 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-17</div>
+    <div class="headline">從視覺反骨到實體韌性：當設計擁抱真實毛邊，公共治理邁向算法攻防新防線</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Design is always education; it means transforming the world and social relationships, not merely fabricating pleasing forms.</div>
+      <div class="quote-text-zh lang-zh-only">設計本質上是一種教育：它意味著改變世界與人際社會關係，而非單純製造賞心悅目的形態。</div>
+      <div class="quote-author">— Enzo Mari</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">美學不再追求平滑完美，粗獷塗鴉與動態共振成品牌新語言。</li>
+        <li class="flash-item">智慧治理告別盲目追新，資安與國際標準重回核心定海神針。</li>
+        <li class="flash-item">算力全面接軌實體硬體，無人機與主動防禦重構城市韌性系統。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/event/creativewomen-nakkaart/" target="_blank" rel="noopener">翻轉被忽視的世紀美學：大阪中之島特展重構女性創作史</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">つくる女性の100年</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/11/2400098ac29203c0b66f814339bfa1e6.jpg" alt="つくる女性の100年" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">長期以來，主流設計史的敘事多半由男性視角編織而成。這場即將登場的百年女性回顧展，絕非只是把被遺忘的名字「補回名單」這麼簡單，而是向整個文化界拋出提問：當我們把女性在工藝、視覺與空間實踐中的生命經驗放回核心，原本單一線性的現代設計脈絡會產生怎樣的質變？重寫歷史從來不是為了清算過去，而是為了替當代多元的創作語彙找回失落的根基。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">The upcoming centenary exhibition at the Nakanoshima Museum of Art explores the profound trajectory of female creators over the past hundred years. Moving beyond token representation, it challenges orthodox design histories by restoring female perspectives to the forefront, offering contemporary practitioners an enriched foundation to reimagine gender, aesthetics, and cultural narratives in design. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/interview/creating-with-ai-kitazawa/" target="_blank" rel="noopener">不做被演算法牽著走的畫匠：角色設計師與AI共處的自主邊界</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">AIは表現の幅を広げるツール。キャラクターデザイナー北沢直樹さんに聞く、AIと自分の作業の線引き</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/11/261019_JDN-0233-1.jpg" alt="AIは表現の幅を広げるツール。キャラクターデザイナー北沢直樹さんに聞く、AIと自分の作業の線引き" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">許多人還在焦慮會不會被 AI 取代，但成熟的創作者早已把思維轉向「如何讓 AI 替自己的直覺打工」。北澤直樹點出的關鍵在於：AI 可以提供成百上千種視覺突變，但決定哪一個突變「帶有情感靈魂」的，永遠是人類的情感沉澱與文化品味。這意味著未來設計師的價值不再是手刻技藝的速度，而是你的調度力、世界觀以及懂得何時對演算法喊停的批判意識。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Character designer Naoki Kitazawa illustrates how generative AI has evolved from a productivity tool into a co-creative partner. The true challenge lies not in technical execution, but in establishing clear creative boundaries. Human designers retain irreplaceable value through emotional judgment, cultural sensibility, and curation, transforming raw machine generation into resonant, soulful design. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/typography-christoph-koeberlins-expressive-pangea-mono/" target="_blank" rel="noopener">打破工程排版的冷硬鐵律：Pangea Mono賦予等寬字體人文溫度</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Typography: Christoph Koeberlin&#x27;s Expressive Pangea Mono</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_pangea-mono-visuelle.jpg" alt="Typography: Christoph Koeberlin&#x27;s Expressive Pangea Mono" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">等寬字型在多數人眼裡是程序員專屬的無聊方塊，受限於固定的字寬網格，往往在功能與美感間左右為難。Fontwerk 推出的 Pangea Mono 卻大膽引入兩種光學尺寸與可變軸，證明了嚴謹的數位格線也能長出優雅呼吸的字體姿態。這項突破告訴品牌與介面設計師：我們不必在「程式碼的秩序感」與「雜誌級的排版張力」之間做單選題，技術規格完全可以和溫潤的人文表達無縫交融。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Christoph Koeberlin&#x27;s Pangea Mono font for Fontwerk challenges traditional monospace limitations by introducing optical sizes and variable weight axes. By infusing mechanical code-friendly grids with expressive, humanist elegance, it demonstrates that technical precision need not sacrifice visual warmth, offering digital designers a versatile typographic tool that bridges UI constraints and editorial storytelling. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/sanity-bleed-visual-brand-identity-content-os/" target="_blank" rel="noopener">告別冰冷企業藍：Sanity用塗鴉衝撞網格開創軟體品牌新風格</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Sanity by Bleed: Visual Brand Identity for a Content OS</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_sanity-design-by-bleed-bleed-com.jpg" alt="Sanity by Bleed: Visual Brand Identity for a Content OS" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">看看當前 B2B 科技產品的視覺識別，滿大街都是平滑、冰冷又同質化的藍色圓角矩形。Bleed 為 Sanity 打造的全新識別卻反其道而行，把看似粗糙的手繪塗鴉標記，狠狠砸進極度精準的系統網格裡。這種刻意保留未加工感的設計手法極具啟發性：在一切都被自動化演算法過度磨平的時代，一點點「未修飾的毛邊」與強烈反差，反而是品牌傳遞真實生命力與創意主導權的最佳武器。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Designed by Bleed, Sanity&#x27;s new brand identity defies SaaS conventions by pairing a raw, unpolished scribble with a rigorous, OS-inspired layout. This deliberate clash between spontaneous human mark-making and structural engineering provides a refreshing design blueprint, showing how tech brands can stand out in a sea of corporate homogenization through authentic imperfection. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/space-doctors-brand-identity-tunes-culture/" target="_blank" rel="noopener">讓隱形文化化為可視波形：Space Doctors演算法識別的策略美學</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Space Doctors Brand Identity Tunes Into Culture</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/sd-hero-1600.jpg" alt="Space Doctors Brand Identity Tunes Into Culture" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">顧問公司的品牌識別向來最難做，因為他們賣的是無形的「洞察力」。The Collected Works 巧妙利用克拉尼物理圖形，把無形的社會趨勢頻率轉化成不斷演化的動態圖騰。這不僅僅是一個動態識別，而是一套「視覺化的策略隱喻」——它讓大眾直觀理解，文化不是靜止的標籤，而是隨環境共振的活體系統。頂級的設計不是裝飾表面，而是為抽象概念找到最精準的物理具象。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">The Collected Works developed a generative visual identity for cultural consultancy Space Doctors, using Chladni sound patterns to visualize invisible cultural shifts. By translating systemic strategic thinking into dynamic, resonant visuals, the project proves that branding can transcend static logos, serving as a functional metaphor for how ideas vibrate and transform within contemporary society. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyalctNU9mN09neHpOamNna21ZSFBZQm1Ta1JZb2M0NVFfS19iMHpmVS1WbFpHQU1FakZjMUJRMHZoYmMzbnEwYTFJZlRpNFhmcWEzRmFR?oc=5" target="_blank" rel="noopener">當攻擊來自演算法：新北市府以智慧算力建立公部門認知防禦新常態</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">以AI對抗AI的防禦架構 新北市府勇奪2026雲端物聯網創新獎「優等應用獎」 - 中央社 CNA</div>
+            <div class="item-sentence lang-zh-only">隨著駭客攻擊全面導入自動化模型，傳統靠工程師輪班盯螢幕的防禦機制早就宣告瓦解。新北市府這次獲獎的「以 AI 對抗 AI」架構，標誌著地方治理正式跨入即時演算法對決的深水區。這件事的啟示在於，公部門資安不能再把資源花在事後寫檢討報告，而是要在第一時間以算力壓制算力。公共信任的防線已經轉移：誰能建立自主動態調整的防禦神經系統，誰才能保住智慧城市的運作底氣。 <span class="src">— 中央社 CNA</span></div>
+            <div class="item-sentence-en lang-en-only">New Taipei City&#x27;s award-winning cybersecurity framework demonstrates the necessity of fighting AI with AI in public administration. As cyber threats leverage automated machine learning, conventional perimeter defense proves inadequate. This shift illustrates that modern municipal resilience depends on autonomous, real-time algorithmic defense systems capable of safeguarding sensitive civic infrastructure and maintaining public trust. <span class="src">— 中央社 CNA</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBweHlSVWtmeEZIMmJmR1BoNzlLT2hhMzFqcC1Mb21mMjlEbGNtX3ZYZXhIZGtYTDhUX21rcDBmRm5DNXZ3cW5UZGJqUklLOGJkMjdtZ2RxbE5iRk5kVGFmOUpGbm5ldlRYeGJSVFhVek45aEZUUXc?oc=5" target="_blank" rel="noopener">跳躍式創新不是萬靈丹：新興智慧城市無法繞過的治理基本功</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">新興国のスマートシティ、リープフロッグが起こること・起きないこと【第50回】 - デジタルクロス</div>
+            <div class="item-sentence lang-zh-only">大家都愛聽「新興國家跳過信用卡直奔行動支付」這種浪漫的跳躍式神話，但城市治理遠比裝個 App 殘酷得多。這篇分析切中要害地指出：數位介面可以秒級上線，但地底下的排水管網、法治透明度以及市民對體制的信任，是完全沒有快速通關票的。這給所有城市規劃者的警惕是：科技只是加速器而非基礎，如果過度迷戀數位創新的虛名，而忽視厚重的基層制度建設，智慧城市最後只會淪為建商的空中樓閣。 <span class="src">— デジタルクロス</span></div>
+            <div class="item-sentence-en lang-en-only">While emerging economies often achieve rapid leapfrogging in digital payments and cellular connectivity, smart city initiatives reveal clear developmental limits. Software cannot substitute for underground pipes, institutional trust, and long-term regulatory frameworks. This analysis reminds civic leaders that genuine urban modernization requires patient structural governance, rather than merely superficial technological overlays. <span class="src">— デジタルクロス</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/security/cybersecurity-back-at-no-1-in-nascio-2027-cio-priorities" target="_blank" rel="noopener">科技狂熱後的理性回歸：美國各州CIO重將資安列為首要施政先決</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Cybersecurity Back at No. 1 in NASCIO 2027 CIO Priorities</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/f283fc3/2147483647/strip/true/crop/7417x3605+0+197/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2F50%2F76%2F51b644944d1abd36bee4394216e7%2Fadobestock-1703430465.jpeg" alt="Cybersecurity Back at No. 1 in NASCIO 2027 CIO Priorities" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">過去兩年全球都在狂追生成式 AI 的炫泡應用，但最新調查顯示，美國各州技術官員在 2027 年的優先清單中，又把資安拉回了冠軍寶座。這並不是科技保守主義的抬頭，而是一場成熟的治理反思：當政府各部門急著把市民資料丟進雲端模型時，若沒有底層的零信任架構，所有的數位創新都會變成致命的脆弱點。先把門鎖好、把資料管好，智慧政府才有資格奢談未來。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">The 2027 NASCIO priority ranking places cybersecurity back at the number one spot for state CIOs across the US. After years of chasing generative AI novelties, digital leaders are returning to fundamentals. The takeaway is unequivocal: innovative public services and AI integrations remain dangerous liabilities unless underpinned by robust data hygiene and resilient defense frameworks. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiREFVX3lxTFBYcEljUFVXUTFPbGpSeUFIdU9lOUNoYWZYbVlzaFRSMDZ2dHpRNW9aSGRkOUpGZ1czRmF5OXR6NGhibWFk?oc=5" target="_blank" rel="noopener">告別概念驗證的野蠻生長：ISO 42001成AI時代公信力新門檻</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">思邁智能獲 ISO 42001 認證，AI 治理與資安合規再升級 - CIO Taiwan</div>
+            <div class="item-sentence lang-zh-only">許多企業與公部門引進 AI 還停留在「看它能不能跑出驚人成果」的展示階段，但思邁智能取得 ISO 42001 認證釋放了一個明確訊號：AI 落地已經全面進入合規與問責的制度化時代。未來採購或採用演算法，光靠功能強大已經行不通了，你必須證明演算法的公平性、資料來源的乾淨度與風險承受邊界。把治理標準寫入系統底層，將是所有科技服務商取得市場入場券的唯一標準。 <span class="src">— CIO Taiwan</span></div>
+            <div class="item-sentence-en lang-en-only">Synology&#x27;s attainment of ISO 42001 certification underscores the paradigm shift from exploratory AI implementation to rigorous algorithmic governance. As generative models penetrate critical workflows, standardized compliance, ethical oversight, and risk mitigation become foundational prerequisites. Companies must demonstrate systematic control and transparent management to build durable client trust in enterprise AI solutions. <span class="src">— CIO Taiwan</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GZEFXMHJ1c1hnWHFBS2x4dFR5Zk9GU3hkb01wcTZuZ1JBYWgzczNMLXVIQ19xYWhIWUxVU2N5b2F6MVFBSllKS0lwWUk4SVRYQkE?oc=5" target="_blank" rel="noopener">演算法落地實體世界：台灣以Physical AI構建無人機防救災新韌性</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">吳政忠續任台灣雲協理事長推動安全韌性智慧島從AI智慧城市到無人機防救災串聯ICT產業打造Physical AI新生態 - 蕃新聞</div>
+            <div class="item-sentence lang-zh-only">如果 AI 只活在文字生成或聊天視窗裡，它對應對氣候變遷或地緣危機的幫助極其有限。台灣雲協推動的「Physical AI」藍圖，正是將運算力深度整合進無人機、邊緣感測器與實體基礎設施。這代表智慧城市從「螢幕上的數據儀表板」，轉化為「能自主探勘、動態避災的實體行動網絡」。唯有讓虛擬智慧擁有實體骨肉，社會才能在災害來臨時具備真正無法被輕易擊垮的系統韌性。 <span class="src">— 蕃新聞</span></div>
+            <div class="item-sentence-en lang-en-only">Taiwan Cloud Computing &amp; IoT Association is championing Physical AI by integrating intelligent algorithms with drones and edge devices for municipal disaster resilience. This transition moves AI beyond digital interfaces into tangible infrastructure. By empowering real-world operational hardware with autonomous cognitive capabilities, civic systems gain adaptive strength to withstand severe emergencies and climate disruptions. <span class="src">— 蕃新聞</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-17 08:03:28 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
