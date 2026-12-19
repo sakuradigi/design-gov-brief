@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>空間感知重構與實務落地：從微型在地載體到全球分裂的AI治理 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-19</div>
+    <div class="headline">空間感知重構與實務落地：從微型在地載體到全球分裂的AI治理</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Technology is society made durable.</div>
+      <div class="quote-text-zh lang-zh-only">技術，無非就是凝固下來的社會關係。</div>
+      <div class="quote-author">— Bruno Latour</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">空間與觸覺復興：東京微型聚落與水泥文具重塑日常感知。</li>
+        <li class="flash-item">公共治理走出沙盒：地方政府加速推進實質性行政變革。</li>
+        <li class="flash-item">全球AI規範面臨分裂：地緣價值角力加速國際體系碎片化。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/734187.html" target="_blank" rel="noopener">當豪宅區化身創意聚落：東京複合空間打破生活與產出界線</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">元麻布の住宅街に出現したクリエイターの活動拠点「EPAZABU」 ロッテフェール・フェルメール「iro-iro」展を開催</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/IMG_7791.jpg" alt="元麻布の住宅街に出現したクリエイターの活動拠点「EPAZABU」 ロッテフェール・フェルメール「iro-iro」展を開催" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">過去創作者工作室常被擠到都市邊陲，但東京元麻布這座將住宅、藝廊與工坊融為一體的「EPAZABU」，正在示範微型創意聚落如何重塑社區紋理。這不只是文青集散地，而是把生活、工作與展演無縫縫合的實踐。當頂級住宅區願意讓創作成為日常風景，代表城市空間的價值正從單純的資產保值，轉向對文化生產力的實體投資。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">Located in Tokyo&#x27;s upscale Motoazabu residential district, EPAZABU integrates living quarters, workspaces, and exhibition galleries into a hybrid creative sanctuary. This initiative challenges traditional urban zoning by embedding artistic production directly into neighborhood life, illustrating how mixed-use creative micro-communities can foster localized cultural ecosystems and rethink the relationship between daily living and creative labor. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/column/adobe-202611/" target="_blank" rel="noopener">生成式AI進入專業實戰：它不是替代品而是溝通加速器</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">AI時代、プロはどう作る？アドビと広がる表現の最前線 | AI時代、プロはどう作る？アドビと広がる表現の最前線：第2回soda design・柴田ユウスケ</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/media_189aee6db344b6ddb95e10c7d7722c534bdff93f1.webp" alt="AI時代、プロはどう作る？アドビと広がる表現の最前線 | AI時代、プロはどう作る？アドビと広がる表現の最前線：第2回soda design・柴田ユウスケ" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">別再爭論AI會不會搶走設計師飯碗，第一線高手早就把它當成縮短想像落差的利器。日本設計團隊分享如何用AI在前期會議快速把抽象氛圍具象化，省下無效拉扯的時間。這揭示了設計專業的位移：未來比的不是誰更能刻細節，而是誰能精準引導工具、在最快時間內凝聚跨部門的視覺共識。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Soda Design illustrates how commercial designers integrate Adobe&#x27;s generative AI tools into pre-production workflows. Rather than replacing human artistry, AI serves as an agile visualization aid to align abstract concepts between clients and creative teams before physical shoots, shifting the creative benchmark toward editorial judgment, rapid prototyping, and conceptual alignment. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/industrial-design-polygon-concrete-rollerball-pen/" target="_blank" rel="noopener">建築粗獷感收進掌心：混凝土文具對抗數位時代觸覺貧乏</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Industrial Design: The Polygon Concrete Rollerball Pen</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_this-concrete-rollerball-pen-brings-touch-architecture-jc-torres.jpg" alt="Industrial Design: The Polygon Concrete Rollerball Pen" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">在什麼都數位化的年代，拿在手裡的分量感反而成了奢侈品。這款把粗獷混凝土與冷冽不鏽鋼結合的多面體滾珠筆，本質上是一場觸覺復興。它跳脫了文具追求極致輕量與塑膠光滑的思維，讓建築材料走入掌心微型尺度。這提醒所有產品人：當螢幕奪走大部分注意力，能激發物理觸感記憶的物件，才具備難以取代的情緒價值。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">The Polygon Concrete Rollerball Pen merges raw faceted concrete with precision stainless steel, challenging the predominance of lightweight and slick digital interfaces. By reimagining an architectural material at the micro scale of everyday stationery, the project champions a sensory renaissance, proving that distinct tactile gravity and material textures offer irreplaceable emotional resonance. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://tympanus.net/codrops/2026/12/18/emotion-agency/" target="_blank" rel="noopener">告別滾動條：用遊戲化空間重構品牌數位體驗的沉浸可能</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Technology as Emotion: Building the Emotion Agency Website as a Single World</div>
+            <img class="item-image" src="https://tympanus.net/codrops/wp-content/uploads/2026/12/emotion-agency-cover-framed.jpg" alt="Technology as Emotion: Building the Emotion Agency Website as a Single World" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">點擊、下拉、填表單，傳統網頁的互動模式已經無聊太久了。Emotion Agency 直接把官網打造成單一連續的 WebGL 虛擬世界，把換頁轉化為空間漫遊。這背後的訊號很明確：未來的品牌網站不再只是資訊公布欄，而是一座具備情感氛圍的數位展演廳。懂得調動空間感知與情緒起伏的設計，才能在注意力碎片化的環境裡把人留住。 <span class="src">— Codrops</span></div>
+            <div class="item-sentence-en lang-en-only">Emotion Agency transforms its corporate website into a unified, interactive WebGL environment where page navigation feels like traversing a seamless 3D realm. This design experiment breaks away from conventional scrolling layouts, demonstrating how spatial web mechanics, real-time shaders, and sensory pacing can elevate digital storytelling into deeply memorable, emotion-driven brand architecture. <span class="src">— Codrops</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/graphic-design-jkr-reimagines-new-york-philharmonic/" target="_blank" rel="noopener">褪下古典樂貴族包袱：紐約愛樂用街頭幽默重構百年招牌</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Graphic Design: JKR Reimagines New York Philharmonic</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_jkr-rebrands-new-york-philharmonic-street-creative-boom.jpg" alt="Graphic Design: JKR Reimagines New York Philharmonic" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">誰說交響樂團一定要擺出正襟危坐的架子？JKR 替紐約愛樂打造的全新識別，大膽拋棄古典音樂常見的高冷符號，換上充滿在地街頭節奏的字體與都會紀實攝影。這場視覺翻新宣告了高雅藝術的大眾化轉向：品牌不需要透過故作深奧來彰顯品味，接地氣的街頭幽默與人文溫度，反而能讓百年老機構在當代城市裡重新找回心跳。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Design agency JKR has rebranded the New York Philharmonic by discarding conventional classical music elitism in favor of bespoke display typography, authentic urban street photography, and vibrant city wit. Coinciding with Gustavo Dudamel&#x27;s arrival, the identity successfully democratizes high culture, repositioning the historic orchestra as an organic, pulsating expression of New York&#x27;s collective daily life. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9kZU9KUXk4dmNLS1V6U2JEZWFwamFDbERRRm9kUlVxZEFaVW9zczJudUp6d2VmdU5BaXotRzlHR2xRMGlfWGVJcWxmSWlPSjJVMUtLUU81bHRzWE9YOVVaclVyQWZvMXREbmZrZXh0cUhOeC1mcDdSYUhB?oc=5" target="_blank" rel="noopener">甩開空洞白皮書：奈及利亞示範數位治理如何落地社會現場</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Beyond Policy to Impact: NITDA Charts Path for Digital Governance at MSCG Workshop - NITDA | National Information Technology Development Agency</div>
+            <div class="item-sentence lang-zh-only">許多公共轉型常卡在寫完厚厚報告就結束的尷尬窘境。奈及利亞科技局在工作坊中拋出關鍵課題：治理如果只停留在官方政策層次，就只是空轉，必須轉化為對公民生活有感的實質改變。這給全球公共創新的啟示是，科技治理的核心從來不是技術多炫，而在於如何把跨部門、民間組織與產業串起來，建立能持續解決問題的協作機制。 <span class="src">— NITDA | National Information Technology Development Agency</span></div>
+            <div class="item-sentence-en lang-en-only">Nigeria&#x27;s National Information Technology Development Agency (NITDA) convened a major workshop to shift digital governance from theoretical policy formulation to measurable societal impact. The dialogue underscores that emerging digital economies must prioritize agile multistakeholder execution over static documentation, ensuring institutional reforms genuinely improve public service delivery and drive sustainable socio-economic inclusion. <span class="src">— NITDA | National Information Technology Development Agency</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXRKbG4wclJmWDNORDM3RlVSQ3dhVWxpTmpyUHdJRG5YY0dtT19rR2pVUl9aWUxOWEQ2M0hnRzJBQjlOZ0Ryc1BKNnRrU2VnRzRXTEdhT1ExWEczeVJaZFB0c1l3RzJDMHlydGVLUWF5Wmk1MmZ5Z0ZUM2hlTjdCZE9ySl9pa2NHRkhYemdpYUhPRDBMaTI0?oc=5" target="_blank" rel="noopener">全球AI治理陷入價值分裂：大國角力下的規則重整</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">China’s Vision Amid Divided Global AI Governance - United Nations Sustainable Development Group</div>
+            <div class="item-sentence lang-zh-only">當西方把持著AI倫理話語權時，中國正藉由聯合國平台推動另一套治理藍圖，並試圖拉攏全球南方國家。這篇文章點出了當前地緣科技最棘手的現實：全球並不存在單一公認的AI規則，而是分化成講究人權透明與側重主權安全的不同陣營。對產業界而言，這意味著未來的科技創新必須面臨更加碎片化的合規環境，跨國治理不再只有一種標準答案。 <span class="src">— United Nations Sustainable Development Group</span></div>
+            <div class="item-sentence-en lang-en-only">An analysis published via the UN Sustainable Development Group highlights China&#x27;s strategic vision for global AI governance amid escalating geopolitical divergence. As emerging economies navigate competing regulatory models between Western civil-liberties frameworks and state-sovereignty paradigms, the international community faces fractured digital standards, requiring nuanced multilateral diplomacy to bridge governance gaps across the Global South. <span class="src">— United Nations Sustainable Development Group</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFA1TW9NNGdKSTgtSjgxcDM2M0o3Sk1xRWs5ejcwZDk3WjQ4RlV3NU1MdVlhbzEwdjBwRHo4d3J0TEgxRjg2STJqMFNQdDhWcjlJS2txRTYxampRUmg1bEdwVW9ib0xNdnNOdTdsOVBwSXpQMklQVTQ3WA?oc=5" target="_blank" rel="noopener">地方智庫辦起AI專門報：治理知識如何向在地產業深耕</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">広島経済研究所、AIガバナンス専門メディア「The AI Governance Times」を12月18日に開設 - ニコニコニュース</div>
+            <div class="item-sentence lang-zh-only">以前大家總覺得科技監管是中央或跨國巨頭的事，但廣島經濟研究所推出《The AI Governance Times》，證明了風向已變。這代表AI治理已經滲透到地方產業的毛細孔，中小型企業同樣面臨技術應用的倫理與法律考驗。這類專業資訊平台的普及，正在打破知識壁壘，讓治理討論不再曲高和寡，而成為地方商業生態轉型的必備工具。 <span class="src">— ニコニコニュース</span></div>
+            <div class="item-sentence-en lang-en-only">Hiroshima Economic Research Institute launched &#x27;The AI Governance Times,&#x27; a dedicated regional media outlet tracking artificial intelligence policy and corporate compliance. The initiative marks the decentralization of AI governance discourse from national capitals to local business ecosystems, empowering regional small-and-medium enterprises to understand regulatory implications, manage risks, and adopt ethical AI practices effectively. <span class="src">— ニコニコニュース</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/artificial-intelligence/govt-transformation-is-top-priority-for-tennessee-ai-council" target="_blank" rel="noopener">告別沙盒實驗期：田納西州示範地方政府把AI推上第一線</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Govt. Transformation Is Top Priority for Tennessee AI Council</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/767afe5/2147483647/strip/true/crop/3861x1877+0+224/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2F5c%2Ff7%2Fdab7a72f48a8b26e0294a00a57f5%2Ftanner-boriack-gmoaeh48m8c-unsplash.jpg" alt="Govt. Transformation Is Top Priority for Tennessee AI Council" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">很多公部門玩AI只敢停留在小規模黑客松，田納西州最新報告則清楚宣告：實驗階段結束，現在要全面進入體質翻新的深水區。從擬定六大策略到直面隱私與流程風險，它展現了成熟治理該有的格局。這件事對所有公共管理者的啟發是：引進AI的真諦不是跟風買軟體，而是藉由技術倒逼舊有行政體系打掉重練，建立具備應變彈性的現代化政府。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">The Tennessee AI Advisory Council&#x27;s second annual report outlines six strategic priorities designed to transition state governance from exploratory sandboxes to institutional transformation. By coupling operational scaling with systematic risk management, the framework exemplifies how forward-thinking public agencies can modernize legacy administrative structures and deliver more responsive, accountable public services through deliberate technological integration. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXRKbG4wclJmWDNORDM3RlVSQ3dhVWxpTmpyUHdJRG5YY0dtT19rR2pVUl9aWUxOWEQ2M0hnRzJBQjlOZ0Ryc1BKNnRrU2VnRzRXTEdhT1ExWEczeVJaZFB0c1l3RzJDMHlydGVLUWF5Wmk1MmZ5Z0ZUM2hlTjdCZE9ySl9pa2NHRkhYemdpYUhPRDBMaTI0?oc=5" target="_blank" rel="noopener">當AI主權遇上多邊體系：聯合國平台上的數位話語權之爭</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">China’s Vision Amid Divided Global AI Governance - United Nations Sustainable Development Group</div>
+            <div class="item-sentence lang-zh-only">延續全球AI治理的分歧議題，這背後更深刻的博弈在於多邊主義能否接住失速狂奔的算力霸權。中國的提案反映出新興力量正試圖借聯合國之力打破西方制定的遊戲規則。這讓大家看清一個殘酷事實：未來的AI安全標準不僅是技術演算法的優化，更是國家主權與國際話語權的重新洗牌。沒有真正包容的對話機制，全球AI生態只會加速割裂。 <span class="src">— United Nations Sustainable Development Group</span></div>
+            <div class="item-sentence-en lang-en-only">Examining China&#x27;s AI diplomacy within the United Nations context exposes the friction between digital sovereignty and global multilateralism. The strategic push to recalibrate governance norms reflects how rising technological powers leverage international forums to challenge Western dominance, demonstrating that tomorrow&#x27;s AI guardrails are determined as much by diplomatic coalition-building as by algorithmic safety research. <span class="src">— United Nations Sustainable Development Group</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-19 08:04:06 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
