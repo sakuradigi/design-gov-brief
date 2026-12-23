@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從入口空間到運算邊界：當歷史質地遇上數位治理的日常實踐 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-23</div>
+    <div class="headline">從入口空間到運算邊界：當歷史質地遇上數位治理的日常實踐</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Doors and entrances are not merely physical thresholds; they are the social choreography of hospitality, boundary, and belonging.</div>
+      <div class="quote-text-zh lang-zh-only">門扉與入口不只是物理上的界線，更是展現待客之道、邊界設定與歸屬感的社會編舞。</div>
+      <div class="quote-author">— Georg Simmel</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">建築入口不只是門面，更是窺探城市公私界線的微型社會史舞台。</li>
+        <li class="flash-item">企業導入生成式工具已過甜蜜期，權限管控與日常協作才是決勝關鍵。</li>
+        <li class="flash-item">公共治理迎向跨國取經，愛沙尼亞數位韌性成培育本土政策的新養分。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/news/2026/12/91364/" target="_blank" rel="noopener">跳脫美編思維：從實體包裝到品牌整合的多工設計力轉型</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">【求人情報】幅広いグラフィックデザインを手がけてきた株式会社ビーチ・プロデュースが、グラフィックデザイナーを募集</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/62d768e4d8bd9.jpg" alt="【求人情報】幅広いグラフィックデザインを手がけてきた株式会社ビーチ・プロデュースが、グラフィックデザイナーを募集" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">日本設計工作室開出全方位平面設計師職缺，這不只是一則單純的徵人啟事，更反映出傳播介質高度碎裂化的當下，品牌端不再只需要『只懂排版』的執行美編，而是渴望能貫通紙本、包裝到數位社群的全局敘事者。設計師的真正價值正從精雕單一物件，轉移到如何替特定客群梳理出有溫度且一致的視覺感受。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Beach Produce&#x27;s latest recruitment for graphic designers highlights an evolving industry expectation: agencies require versatile creative minds capable of bridging print, packaging, and digital branding seamlessly, rather than isolated visual specialists. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/732530.html" target="_blank" rel="noopener">玄關作為微型公共空間：義大利熱那亞門廳裡的城市階級史</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">ジェノヴァの「入口」をたどる写真集『Ingressi di Genova』。 建物のエントランスから都市を見る</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/52edb18257b83a26a3632340808aea2b.jpg" alt="ジェノヴァの「入口」をたどる写真集『Ingressi di Genova』。 建物のエントランスから都市を見る" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">攝影師 Niccolò Biddau 將鏡頭對準熱那亞建築的『入口』，拍下的其實是地中海城市的社交暗碼。入口從來不只是進門過渡區，它是私密領域與喧鬧街道妥協的緩衝帶，封存了貴族榮光、階級劃分與公共生活的變遷。看懂一個城市的玄關設計，等於掌握了當地居民如何理解信任與界線的文化基因。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">Niccolò Biddau&#x27;s photo book explores Genoa&#x27;s residential entrances, demonstrating how these architectural thresholds act as cultural and historical archives that articulate the dynamic balance between private life and urban public space. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://tympanus.net/codrops/2026/12/22/the-spark/" target="_blank" rel="noopener">告別卡頓：WebGPU 粒子系統帶來的沉浸式網頁視覺革命</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Building The Spark: A Composable Particle System, Rebuilt for WebGPU</div>
+            <img class="item-image" src="https://tympanus.net/codrops/wp-content/uploads/2026/12/the-spark-cover-4x3-1.jpg" alt="Building The Spark: A Composable Particle System, Rebuilt for WebGPU" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">利用 WebGPU 重塑高動態粒子特效，象徵網頁視覺設計正式跨越傳統瀏覽器的效能藩籬。過往受限於運算資源而難以在線上重現的複雜光影與物理碰撞，如今正以極低延遲走入日常互動。這提醒數位設計師：瀏覽器早已不是靜態海報的容器，而是能即時運算、賦予使用者深度沉浸故事的次世代互動舞台。 <span class="src">— Codrops</span></div>
+            <div class="item-sentence-en lang-en-only">The Spark project showcases how rebuilding composable particle systems with WebGPU and compute shaders unlocks desktop-grade 3D visual experiences directly within web browsers, expanding interactive digital storytelling. <span class="src">— Codrops</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/packaging-luso-brand-identity-bulletproof/" target="_blank" rel="noopener">百年礦泉水的品牌回春術：讓地域符號在極簡貨架上重獲新生</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Packaging: Luso Brand Identity by Bulletproof</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/luso-hero-1600.jpg" alt="Packaging: Luso Brand Identity by Bulletproof" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">葡萄牙百年泉水品牌 Luso 攜手 Bulletproof 重塑視覺，核心不在於追逐流行字體，而是重拾水源地 Bussaco 森林的精神守護者符號。在消費選擇極度飽和的今天，老品牌想打動年輕一代，往往靠的不是捏造新故事，而是用現代、簡潔的包裝語彙，重新擦亮歷史原本就有的文化靈魂與風土認同。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Bulletproof&#x27;s rebrand for Portugal&#x27;s heritage mineral water Luso revitalizes its 173-year legacy by elegantly modernizing the &#x27;Pureza&#x27; guardian icon, proving that timeless brand authenticity thrives through heritage-led simplification. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/julie-richoz-minimalist-portfolio-web-design/" target="_blank" rel="noopener">白邊也是主角：工業設計師個人網站的極簡呼吸感留白</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Julie Richoz: Minimalist Portfolio Web Design</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_julie-richoz-minimal-gallery-minimal-gal_v2.jpg" alt="Julie Richoz: Minimalist Portfolio Web Design" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">Thomas Hervé 工作室為設計師 Julie Richoz 打造的個人作品集，大膽在頁面左側保留整整三分之一的完全空白。這種克制到極致的版面配置，把視覺的主導權徹底還給器物本身的材質與光影。它告訴我們，在資訊氾濫的數位介面裡，懂得『留白』與『慢下來』的設計，往往比塞滿動態效果更具備高級質感與說服力。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Thomas Hervé Studio&#x27;s minimalist portfolio for Julie Richoz leverages generous negative space, demonstrating how intentional visual restraint allows industrial craftsmanship to command full user attention without unnecessary digital noise. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETEpYZkl4WGFkbXNSWjg4X0dRRkpoZXZ1M2pqaVI3ZkxIUkE4OWpvVEdycGVpYVVzVERwMFJYSTRUdDNv?oc=5" target="_blank" rel="noopener">熱潮冷卻後的硬仗：企業導入生成式工具首重權限與營運韌性</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">權限與韌性考驗 AI 治理攸關企業營運 - CIO Taiwan</div>
+            <div class="item-sentence lang-zh-only">企業面對生成式 AI 的心態正從『嚐鮮跟風』轉向嚴苛的『營運體檢』。當內部資料與演算法高度交織，權限切分與系統韌性就成了不能忽視的地雷區。如果缺乏清晰的存取機制與容錯方案，導入 AI 不僅無法加速創新，反而可能引發資安外洩或決策失控，這標誌著 AI 治理已正式進入實戰深水區。 <span class="src">— CIO Taiwan</span></div>
+            <div class="item-sentence-en lang-en-only">Enterprises are transitioning from exploratory AI adoption to structural resilience, discovering that granular access control and operational risk management are prerequisite foundations for sustainable AI integration. <span class="src">— CIO Taiwan</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9RUWVqVmRvTWwtM3dBRGducVNVbkVuUTRpWTFraTJmaTZjTmdWVk4xMngwRUlkZTBDdFhlR281VV9yQ3lBVzhMNDg3b1E1bjVUcC1wWEtCQ2w1OE9JRWVHeDV5Y3dWN25PSHZvRV80elhBdw?oc=5" target="_blank" rel="noopener">年薪逾十萬美元延攬人才：史丹佛為何重金下注政策研究員？</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Stanford AI Governance Lab Policy Fellow 2027 – Earn Up to $115,000 Annually in the United States - Global South Opportunities</div>
+            <div class="item-sentence lang-zh-only">史丹佛大學開出優渥待遇招募 2027 年度 AI 政策研究員，反映全球學術與智庫圈對『懂技術又懂法規之橋樑人才』的極度渴求。過去技術開發往往遠遠跑在公共政策前面，而現在各國正試圖在規範制定上奪回主導權。高規格的人才投資，正是要搶先在未來的科技主權與國際治理規範上建立話語權。 <span class="src">— Global South Opportunities</span></div>
+            <div class="item-sentence-en lang-en-only">The Stanford AI Governance Lab&#x27;s funded policy fellowship demonstrates the surging strategic value of hybrid experts capable of translating rapid technological breakthroughs into robust global policy frameworks. <span class="src">— Global South Opportunities</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE91c21CY1VEU1JmMUJfeThsMERCb01SLTREcm8wZUpCaVhCZTdTazZqTlVzZkpGTG1vUlctdXdHNnNxMWcwc3pxWWt4WQ?oc=5" target="_blank" rel="noopener">別讓新工具變孤島：破解 AI 導入失敗需緊扣日常協作工作流</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">失敗するAI-ガバナンス・コスト・社内定着の3つの壁を『AI×グループウェア』で越える - ビジネス+IT</div>
+            <div class="item-sentence lang-zh-only">許多企業導入 AI 之所以成效不彰，往往不是模型不夠聰明，而是它成了員工日常流程外的『額外負擔』。日本產業觀察指出，將智能輔助無縫內嵌進原本天天使用的群組通訊或辦公系統，才是跨越治理壁壘與高昂隱形成本的解方。唯有當工具像水電般自然流動，數位變革才可能真正落地生根。 <span class="src">— ビジネス+IT</span></div>
+            <div class="item-sentence-en lang-en-only">Businesses often struggle with AI adoption due to cost and workflow friction; integrating machine intelligence directly into everyday groupware dissolves resistance and accelerates institutional adoption. <span class="src">— ビジネス+IT</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/workforce/rhode-island-taps-former-governor-hopeful-as-tech-leader" target="_blank" rel="noopener">從選戰對手到技術掌舵者：羅德島跨越黨派的公務科技整頓局</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Rhode Island Taps Former Governor Hopeful as Tech Leader</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/9b305c1/2147483647/strip/true/crop/4928x2396+0+406/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2F50%2Fa7%2Ff491dc0047eea22791585ca2a9fe%2Fadobestock-219338666.jpeg" alt="Rhode Island Taps Former Governor Hopeful as Tech Leader" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">羅德島候任州長任命先前的競選對手、同時具備軟體企業經營背景的 Ken Block 接掌全州 IT 系統，展現了一種罕見的務實治理姿態。公共部門的數位基建長年受制於老舊官僚包袱與採購僵局，找來具備商業實戰與民間批判視角的技術領袖，或許正是打破公部門數位惰性的一記有力重錘。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">Rhode Island&#x27;s appointment of a former political rival and seasoned software executive to lead state IT reflects an outcome-oriented approach to overhauling legacy public tech infrastructure. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBISkZkQUYxTnBRWEtZUXpnbkxDSTR3UEMtM2VhVFBFa01kN3JfMWJYcjBPSk52QzFuaFJucUZmZml3aUVpT0kwejgtTzV3bnBRdlE?oc=5" target="_blank" rel="noopener">借鏡波羅的海數位先驅：南大聯手愛沙尼亞探索韌性治理新局</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">南大攜手愛沙尼亞塔爾圖大學 深化AI治理與國際學術交流 - 蕃新聞</div>
+            <div class="item-sentence lang-zh-only">臺南大學與愛沙尼亞塔爾圖大學展開深度合作，鎖定 AI 治理與數位轉型議題。愛沙尼亞作為全球數位公民與資安防衛的典範國家，其面對地緣政治風險所淬鍊出的數位韌性，正是當前臺灣在推動智慧政府時最急需的借鏡。跨國學術連線不僅拓展了治理視野，也讓在地實踐更具全球前瞻性。 <span class="src">— 蕃新聞</span></div>
+            <div class="item-sentence-en lang-en-only">National University of Tainan&#x27;s partnership with Estonia&#x27;s University of Tartu fosters critical transatlantic knowledge exchange on AI governance and institutional digital resilience. <span class="src">— 蕃新聞</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-23 08:03:00 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
