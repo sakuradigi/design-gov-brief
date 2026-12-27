@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從城市街道實驗到演算法基建：數位美學與韌性治理的雙軌落地 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-27</div>
+    <div class="headline">從城市街道實驗到演算法基建：數位美學與韌性治理的雙軌落地</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Technology is the campfire around which we tell our stories, but the flames must not blind us to the darkness beyond.</div>
+      <div class="quote-text-zh lang-zh-only">科技是我們圍坐講述故事的營火，但火光絕不能讓我們對眼前的黑暗視而不見。</div>
+      <div class="quote-author">— Laurie Anderson</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">澀谷將整座街區化為科技實驗室，探索公共空間與生成藝術的新互動邊界</li>
+        <li class="flash-item">從歷史傷痕轉化為網頁互動敘事，數位設計正成為集體記憶的新載體</li>
+        <li class="flash-item">地方政府跨機關資安聯防與行政公務 AI 化，推動底層治理的實質現代化</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/news/2026/12/91679/" target="_blank" rel="noopener">澀谷街區變身實驗室：用藝術與科技重塑公共生活</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">人と街とテクノロジーの関わり方を実験する「DIG SHIBUYA 2027」が、2027年2月に開催</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/131142-21-d5c15400f05c71bb42812749da38d8a1-3900x2600-1.webp" alt="人と街とテクノロジーの関わり方を実験する「DIG SHIBUYA 2027」が、2027年2月に開催" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">都市空間不再只是車流與人潮的容器，而是科技與文化對話的即時實驗場。「DIG SHIBUYA」打破傳統展演與街頭的界線，讓混合實境、數位藝術直接介入澀谷街區。這件事的啟發在於，未來的城市競爭力不在於硬體蓋得多氣派，而在於公共空間能否具備容納創意實驗的有機彈性，讓市民在日常漫步中重新找回與城市的精神連結。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">DIG SHIBUYA 2027 transforms Tokyo’s bustling streets into an open technological sandbox, blending public spaces with interactive art to pioneer fresh civic experiences. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/event/newyearexhibition2027-kemco/" target="_blank" rel="noopener">大學美育新典範：在校園空地找回當代棲居詩意</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">KeMCo新春展 2027「ひつじのまどろむ空き地」</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/280458.jpg" alt="KeMCo新春展 2027「ひつじのまどろむ空き地」" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">慶應大學的策展跳脫了嚴肅學院派的說教感，以「羊群小憩的空地」為隱喻，把校園美術館轉化為都市人放慢步調的精神避難所。在數位過載與社會節奏極度焦慮的當下，空間設計如何留白、如何營造撫慰人心的公共休憩感，比單純填滿展品更具社會價值，也為學院空間的公共轉化提供了極佳範例。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Keio Museum Commons presents a poetic New Year exhibition that reimagines institutional spaces as mindful sanctuaries, prompting visitors to pause and reflect in busy urban landscapes. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://tympanus.net/codrops/2026/12/22/the-spark/" target="_blank" rel="noopener">WebGPU 釋放算力邊界：瀏覽器端互動敘事的質感革命</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Building The Spark: A Composable Particle System, Rebuilt for WebGPU</div>
+            <img class="item-image" src="https://tympanus.net/codrops/wp-content/uploads/2026/12/the-spark-cover-4x3-1.jpg" alt="Building The Spark: A Composable Particle System, Rebuilt for WebGPU" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">當 WebGPU 與現代著色器語言成熟，網頁端算力瓶頸被徹底打破。開發者現在能在瀏覽器中流暢渲染數百萬粒子的複雜物理系統，無需昂貴硬體。這代表網頁設計正告別扁平靜態的排版思維，邁向電影級的動態即時互動；對設計師而言，代碼已成為與光影、質地平起平坐的核心感官材質。 <span class="src">— Codrops</span></div>
+            <div class="item-sentence-en lang-en-only">Rebuilding particle systems with WebGPU and modern shaders unlocks cinematic real-time rendering in web browsers, fundamentally reshaping interactive digital design standards. <span class="src">— Codrops</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/" target="_blank" rel="noopener">歷史傷痛的數位轉譯：用網頁互動重構世代集體記憶</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Designing for Memory: 197 Historias Ilustradas, from Book to Web</div>
+            <img class="item-image" src="https://tympanus.net/codrops/wp-content/uploads/2026/12/197-historias-ilustradas-cover.jpg" alt="Designing for Memory: 197 Historias Ilustradas, from Book to Web" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">面對烏拉圭獨裁時期的強迫失蹤歷史，設計團隊將沉重的紙本書籍重塑為沉浸式數位體驗。這不僅是技術搬遷，更是一場「記憶保存的現代化戰役」。它證明了數位設計擁有喚醒年輕世代同理心的巨大能量：透過直覺的滾動節奏與視覺層次，冷門的歷史創傷轉化為每個人都能觸摸的生命敘事。 <span class="src">— Codrops</span></div>
+            <div class="item-sentence-en lang-en-only">Transforming historical trauma into a captivating digital platform, this Uruguay project demonstrates how thoughtful web experiences preserve collective memory for emerging generations. <span class="src">— Codrops</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/event/bratislava-hiroshimamoca/" target="_blank" rel="noopener">世界插畫的跨國對話：童趣視角如何修補破碎現實</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">ブラチスラバからやってきた！出会う、つながる世界の絵本</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/BIB_flyer.jpg" alt="ブラチスラバからやってきた！出会う、つながる世界の絵本" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">布拉迪斯拉發原畫展巡迴至廣島，展示了繪本藝術跨越語言與國界的穿透力。在當前地緣政治緊張的氛圍中，繪本原畫以最純粹的情感共鳴，重新連結不同文化背景的人們。美學在此並非裝飾品，而是一種溫柔的外交工具，提醒我們即便在複雜的現代社會中，純真的視覺敘事依舊能搭建對話的橋樑。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">The Bratislava illustration exhibition in Hiroshima bridges cultural divides, proving that the universal language of picture books fosters empathy amid a fragmented geopolitical era. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HRGE1eVA5dm5UczZMX0xKU0loRVVfdEFpOHZqTEQ5UWZrc2U2d2YtRDNrZ1o0dFNPaC10d3lQaWg5c0c0T3hQRDhRRFpZZ0RNS0E?oc=5" target="_blank" rel="noopener">縣市級資安聯防突破：小資源撬動大規模防禦韌性</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">苗栗「智慧資安防護平台」奪第14屆智慧城市創新應用獎 48個公務單位聯防實現「零時差」阻擋 - 蕃新聞</div>
+            <div class="item-sentence lang-zh-only">非直轄市往往面臨資安預算與專業人力不足的困境，苗栗藉由單一平台串聯 48 個單位的聯防機制，展現了「集中化槓桿」的治理智慧。這件事的啟發在於，推動地方數位轉型不該各自為政，用資源共享與標準化流程建構防護網，才能在極限資源下達成整體防禦的最大綜效。 <span class="src">— 蕃新聞</span></div>
+            <div class="item-sentence-en lang-en-only">Miaoli County&#x27;s cybersecurity collaboration platform demonstrates how resource-constrained governments can aggregate capabilities across dozens of agencies to build resilient collective defense networks. <span class="src">— 蕃新聞</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnFvT3ZBUUNNUDM5dGdtU2FIeDQ2a19yRm9SXy1SdUdUZm9wQTJuRmdyTGJ1OGloSldiVmV3aV9JRUVPRjU2N2psdGRvWFFTZmV0OEc4NmRBRC0yOHN4LTJsNjljcVBmM0VkeE5hZ21qVnFZeDBqVmpzUjRCVWhPejE3WHFld3NBel9HYUFYd0EwUWJBd25HZC1TdE1QbGtGbE5wU1FDS2x5Z9IBsAFBVV95cUxNcTg2Z091TjBYajR5YXZDeE94cmMtSW55eVVzUlY2SWlzblNhNmZXbDF4Vmk4YXhVbm1Ub0RhSDlNOHNYbzM4SWIyV0F5eV9wNVluNzd6aGRaamRCM0stUEExVXZpVGxtOGk1S0FTejhrUWY4S3duX3dIZU5xNG9hbGt4NEhwOFNjWlRaWEhPR01mVWw5VW5XS0FBeXRHQ09LLVFZQWRtTTRLNXk3NmxVWA?oc=5" target="_blank" rel="noopener">印度技術治理躍進：數位基建如何重塑全球南方信任</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Modi’s tech push transforms governance: Drexel study - The Financial Express</div>
+            <div class="item-sentence lang-zh-only">莫迪政府近年強勢推動的技術治國方案，已讓印度從傳統官僚泥淖走向大規模數位公共基建。德雷克塞爾大學的研究點出關鍵：當身分認證、數位支付與福利發放深度結合，政府效能的躍升能直接轉化為公民對國家的信任。這為全球發展中國家提供了一套跳脫傳統路徑的現代化躍遷範本。 <span class="src">— The Financial Express</span></div>
+            <div class="item-sentence-en lang-en-only">A new academic study highlights India&#x27;s technological governance overhaul, showcasing how unified digital public infrastructure effectively leapfrogs legacy bureaucratic hurdles in the Global South. <span class="src">— The Financial Express</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.govtech.com/network/whats-new-in-digital-equity-spacex-calls-for-end-to-bead" target="_blank" rel="noopener">低軌衛星挑戰傳統寬頻：數位平權政策的架構路線之爭</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">What’s New in Digital Equity: SpaceX Calls for End to BEAD</div>
+            <img class="item-image" src="https://erepublic.brightspotcdn.com/dims4/default/87d8c32/2147483647/strip/true/crop/6608x3212+0+591/resize/1440x700!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2F66%2F66%2Fdbc4f12b496e9db24a5931e629ae%2Fadobestock-733648038-editorial-use-only.jpeg" alt="What’s New in Digital Equity: SpaceX Calls for End to BEAD" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">SpaceX 呼籲終止巨額有線寬頻補助案，掀起了數位平權該押注「光纖實體建設」還是「低軌星鏈」的本質辯論。這反映出科技迭代正在挑戰既有基礎設施的法規框架：消弭數位落差不再只是花大錢鋪管線，決策者必須重新定義偏鄉連網的成本效益與技術適配性，避免公共資金鎖定在過時架構中。 <span class="src">— GovTech</span></div>
+            <div class="item-sentence-en lang-en-only">SpaceX&#x27;s push against legacy broadband subsidies sparks a critical policy debate on whether satellite constellations should replace costly physical infrastructure to bridge the digital divide. <span class="src">— GovTech</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMi5AJBVV95cUxPZXc2N2owTTVoMHZ3OWZGRXFhUmJoNWRNZmh2UDdtSVNteVRnM0RfYURhcGd1cHlMeW11di1JVGVvcHNoTFlkLVRKMnZTZlVLc3h0UFRwY2FKODg3SDFDUzlXcFdESzBzVG1qUndyeDVVMHNoSmRYWW9NNWlDTHpkcXE3aEVIbjJaMDZDRWk2Y25TU0hrNjRweDVXVEY3ODF4VllLYVlsaHFxOFl6SG9pZ19TNkFJby1TUDBkZmp2dkNiZTZjWUtOaGlnUlNxZ2ZGS0N6U18xcW5vQjg1Z0RNenZaNXBkWG1xUmFvOTNMdFp6U25Ocjc5REROSFprSG5GRVJHd3RMNC1CZkNzczlzUk5fWDJsc0pfZlFOUTJxUnVMNE82UF9nVVFWcFZlUFp0Y2pfaXY5UVJlNGk4b1JFOEZkMXlReWlNQ2R6ZGJjOHROdndUZi00b1ltRXFpM09xOXdTbg?oc=5" target="_blank" rel="noopener">首都圈城市外交升級：智慧雙城聯手直面高齡與韌性挑戰</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">臺北接棒主辦「臺北市－東京都MOU 後續推動業務高層會議」明年3月於臺北智慧城市展與東京夥伴實體相聚 - LIFE 生活網</div>
+            <div class="item-sentence lang-zh-only">台北與東京實體推動 MOU 後續工作，象徵城市外交正從形式化的宣傳走入實務對接。台日兩大都市同樣面臨極端氣候、高齡少子化與智慧城市轉型的嚴峻考驗。這種超越國家層級的都會夥伴關係，讓政策解方得以在具體場域中快速互相驗證，展現了現代城市敏捷治理的強大動能。 <span class="src">— LIFE 生活網</span></div>
+            <div class="item-sentence-en lang-en-only">Taipei and Tokyo strengthen high-level bilateral collaboration, focusing on actionable smart city initiatives to tackle urban aging, resilience, and climate vulnerabilities together. <span class="src">— LIFE 生活網</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMivwNBVV95cUxQemNUOVdXMVlmS1U3aTJSemVWcUt2aDhxa1JDWXJnVUtYMENFck9EQXB2QmR6UWIwMVN5RVBPZXFGTi1HTWFjMERIbmdjdTFOZlZzT0hFTWNnMWd5ZW95TXNSLWhXNkJzcFdEVmdJUE9FeUk2eWtiNHhoeWREM2w0cF9KU2RCM2VxcnA2UFZxTEtEZ2hmRzdtS2U4NTNhWTdpNE0tZ2k0Tjh4UFhNb1BzYTlseFYySUgtSGdyaWNxWWZ4eUN2WlpKdEdXcE1GanFoLUxpZ1p6NjhISjR5TDB3S2ZwVURqaUJVSXFqNXhJWUpkZWFsWmI3VjZxZDJTUTlDTHVxd2h3VlBsWkVqeFY0Vk1JMHczYWU0Zi1KdW5jVzBXcExONWxUWGk0ZHFBdFoxSGRLUHoyTHBEenozeVN2T0czb1J5X3RWb2VZZ2FJOGJCek5hV2dQaFM1aUNuT0E0ZnBvOXA0djk0aUVTWVc4YVozekg0c21PdjNNbEtGZkxBbXlwZ2dZQUZaazZLTjVaODJYZkZNX0tEeGkyRm9JWG5jVzBOYlFyazR1aFFNVlZYSHVueW5VdHJEQ3I5Tm8?oc=5" target="_blank" rel="noopener">基層公務擁抱生成式 AI：法律行政轉型的實質起手式</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">智慧應用數位治理 行政執行署舉辦生成式AI實務應用與人才培育工作坊 - Yahoo新聞</div>
+            <div class="item-sentence lang-zh-only">行政執行署引入生成式 AI 培訓，標誌著前沿技術已正式打入高度依賴文書與法條的公法領域。這類培訓的本質不是追趕科技時髦，而是試圖鬆動科層體制的繁文縟節；當公務員學會把重複性行政作業交給 AI 輔助，政府體系才能真正釋放出人力，專注於更有溫度與價值的公共溝通。 <span class="src">— Yahoo新聞</span></div>
+            <div class="item-sentence-en lang-en-only">Taiwan&#x27;s Administrative Enforcement Agency adopts generative AI training, empowering legal civil servants to streamline redundant administrative tasks and modernize public sector workflows. <span class="src">— Yahoo新聞</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-27 08:02:40 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
