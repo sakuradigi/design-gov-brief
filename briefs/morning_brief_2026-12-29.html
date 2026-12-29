@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI狂飆下的治理真空、開源基礎設施省思，與城市韌性通訊新浪潮 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-29</div>
+    <div class="headline">AI狂飆下的治理真空、開源基礎設施省思，與城市韌性通訊新浪潮</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Technology is society made durable.</div>
+      <div class="quote-text-zh lang-zh-only">技術，不過是將社會關係固化並延續下去的載體。</div>
+      <div class="quote-author">— Bruno Latour</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">九成組織搶用AI卻缺治理，人才荒恐引爆企業技術債危機</li>
+        <li class="flash-item">告別無聊模板！網頁創意回歸，3D輕量化與開源精神再起</li>
+        <li class="flash-item">城市防災進入太空時代，5G結合衛星打造不斷訊極限韌性</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/designer/325_eri_tsugawa" target="_blank" rel="noopener">打破空間特權邊界：津川恵理為所有人設計的包容性城市美學</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">注目のデザイナー | 津川恵理</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/01_Main_UP.jpg" alt="注目のデザイナー | 津川恵理" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">日本新銳建築師津川恵理在 DESIGNART TOKYO 拋出深刻思考：空間究竟在為誰服務？過去建築往往淪為資本與視覺奇觀的俘虜，但她選擇聚焦於人如何重新感知環境，將公共空間從冰冷硬體轉化為人人共享的情感容器。這提醒我們，好設計的價值不在於炫耀造價，而在於能否撫平社會裂痕、賦予平凡日常更多呼吸的餘裕。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">Japanese architect Eri Tsugawa champions a human-centric approach to spatial design, redefining how public architecture interacts with urban citizens. Moving away from mere spectacle, her philosophy underscores inclusivity and shared spatial experiences, proving that progressive design should actively dissolve social boundaries rather than reinforce elitism in modern cityscapes. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/735789.html" target="_blank" rel="noopener">芬蘭設計為何不老？向自然借靈感提煉超越時間的永續造形</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">フィンランドのデザインは、なぜ古びないのか ――テキスタイル、ジュエリー、建築の「いま」を訪ねて</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/IMG_2340.jpg" alt="フィンランドのデザインは、なぜ古びないのか ――テキスタイル、ジュエリー、建築の「いま」を訪ねて" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">走訪芬蘭的珠寶、織品與建築，你會發現那種「不退流行」絕非偶然。設計師像解讀冰雪起伏與荒野紋理般，把有機哲學淬鍊成純粹造形。當現代數位產品每隔兩年就過時、流行趨勢瘋狂週轉，芬蘭設計給我們的啟示是：唯有謙卑向自然借靈感，不隨短暫市場風向起舞，物件與空間才能擁有穿越時代的長壽生命力。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">Exploring Finland&#x27;s textile, jewelry, and architecture reveals why Nordic aesthetics resist obsolescence. Rooted in snow-drift forms and organic geology, Finnish creators distill nature&#x27;s quiet patterns into timeless craft. In an era plagued by fast fashion and fleeting digital fads, their work demonstrates that durability stems from humility and enduring material truth. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://tympanus.net/codrops/2026/12/28/ffmpeg-history/" target="_blank" rel="noopener">撐起全球串流的幕後基石：FFmpeg二十年開源社群傳奇</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It</div>
+            <img class="item-image" src="https://tympanus.net/codrops/wp-content/uploads/2026/12/ffmpeg-fast-forward-cover-v2.jpg" alt="Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">從 YouTube 到你手機上的串流影片，現代數位影音帝國底層幾乎都仰賴 FFmpeg 這個始於 2000 年的開源專案。這篇回顧戳中了一個殘酷現實：我們享受著光鮮亮麗的介面，卻極少關注那些支撐整個網路文明運行的開源苦行僧。理解它的故事，不僅是重溫駭客文化的黃金時代，更是提醒產業反思公共數位基建長期資源匱乏的系統危機。 <span class="src">— Codrops</span></div>
+            <div class="item-sentence-en lang-en-only">Codrops traces the two-decade evolution of FFmpeg, the foundational open-source multimedia framework engineered by Fabrice Bellard. Behind the slick veneer of contemporary streaming platforms lies a fragile ecosystem maintained by dedicated volunteers, highlighting the urgent imperative to fund and safeguard mission-critical digital public infrastructure. <span class="src">— Codrops</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/" target="_blank" rel="noopener">告別公版介面！從視訊風箏到賽車地圖看見創意網頁新叛逆</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code</div>
+            <img class="item-image" src="https://tympanus.net/codrops/wp-content/uploads/2026/12/new-on-the-creative-web-2-cover.jpg" alt="New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">當全世界的網站都被企業標準化設計系統格式化成千篇一律的無聊盒子，這群創作者卻用視訊玩風箏衝浪、把 GitHub 貢獻圖變身賽車道。這不只是單純炫技，更是一場針對平庸網頁美學的溫柔反叛。它告訴前端與設計師：別被商業指標閹割了想像力，網路原本就是一個開放、怪誕且充滿驚喜的實驗遊樂場。 <span class="src">— Codrops</span></div>
+            <div class="item-sentence-en lang-en-only">Codrops highlights a vibrant wave of experimental web interactions, including webcam-controlled kitesurfing and gamified code visualization. As modern digital design suffocates under uniform enterprise templates, these quirky, interactive experiments remind developers and designers that the browser remains an open, playful frontier ripe for artistic rebellion and uninhibited creative joy. <span class="src">— Codrops</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://tympanus.net/codrops/2026/12/23/clipo/" target="_blank" rel="noopener">輕量化3D新革命：從Blender節點直通瀏覽器的流暢魔法</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage</div>
+            <img class="item-image" src="https://tympanus.net/codrops/wp-content/uploads/2026/12/clipo-cover-4x3-1-scaled.jpg" alt="From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">過去想在網頁呈現精緻 3D 動態，往往伴隨著漫長的載入時間與電腦風扇狂轉的代價。Clipo 首頁透過 Blender 幾何節點導出極簡 JSON 配方、再交由 Three.js 即時構建的技術路徑，打通了 3D 藝術家與前端工程的最後一哩路。這代表空間化網頁體驗終於告別沉重體積，兼顧流暢效能與精緻質感的互動時代已正式到來。 <span class="src">— Codrops</span></div>
+            <div class="item-sentence-en lang-en-only">Clipo’s innovative pipeline bridges Blender’s procedural Geometry Nodes with Three.js via lightweight JSON instructions, rendering complex 3D ribbons smoothly in the browser. This workflow solves the long-standing tension between rich spatial aesthetics and web performance, charting an accessible blueprint for the future of interactive 3D digital experiences. <span class="src">— Codrops</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SZ29fRWtKS0VuUUM4dGs0dDAwcGtCdWJHbzl3UzlPdFNXTFQtRkZDS2hLUDhOTFBYY2VOZm1MR0U3RkxQY3NrV2RrcERJZw?oc=5" target="_blank" rel="noopener">九成狂飆AI卻僅四成懂把關：組織正面臨致命的治理人才荒</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">逾9成組織已採用AI，僅4成建立正式AI治理架構，Gartner調查發現專業人才不足成最大障礙 - iThome</div>
+            <div class="item-sentence lang-zh-only">Gartner 最新調查揭示了一個驚悚對比：高達九成企業火速部署生成式 AI，卻只有四成建立了嚴肅的治理架構，而最大罩門竟是人才斷層。這暴露了當前商業社會嚴重的「技術狂躁症」——大家忙著搶先機，卻無人負責踩煞車。組織現在最急需的不是更多會寫提示詞的人，而是懂得以倫理、法規與敏捷策略拆解潛在災難的複合型治理人才。 <span class="src">— iThome</span></div>
+            <div class="item-sentence-en lang-en-only">A Gartner study reveals a precarious disconnect: while over 90% of organizations have deployed AI technologies, only 40% have established formal AI governance frameworks, largely due to a severe talent shortage. This gap exposes a dangerous systemic fragility, demanding cross-disciplinary professionals capable of balancing commercial velocity with ethical risk management. <span class="src">— iThome</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNNmlnZkh3TlpvTEVBS2cxendWNGp4TTRaOFd2eFFLdG5wdEhWSDVWdUpFcWhpZHJ0dUxoU2tGZ01Cc2ZPQ3BnVFlDWFZBTV9PbEFWYTN3YTVkMU1DSWZHd25qdG9hUXo0dmRhaGhfa1MyN1NBTXlHUXROYTJVbmxzb3BIczZGT2xnMVd5cklRZWVYWGNEXzJiWjFlTHJCWVJtbk5peg?oc=5" target="_blank" rel="noopener">當AI淪為網軍利器：健全治理已是刻不容緩的國家防衛底線</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Experts Calls for Stronger AI Governance to Tackle Cyber Crime - THISDAYLIVE</div>
+            <div class="item-sentence lang-zh-only">專家在 THISDAYLIVE 的疾呼絕非危言聳聽。當犯罪集團已經利用生成式 AI 大規模製造真假難辨的社交工程陷阱與自動化惡意程式，舊有的資安防禦體系瞬間降級為紙糊盾牌。AI 治理不能再被當成會議室裡的道德高調，它本質上就是新型態的國土與企業防禦基建；如果我們不先立下演算法防線，就只能淪為新世代數位劫持的待宰羔羊。 <span class="src">— THISDAYLIVE</span></div>
+            <div class="item-sentence-en lang-en-only">Cybersecurity experts urge global stakeholders to implement robust AI governance frameworks to curb sophisticated, AI-driven cybercrime. As malicious actors weaponize autonomous tools and hyper-realistic synthetic media, regulatory oversight and technological accountability cease to be abstract ethical debates; they are now indispensable frontline defenses for digital civil infrastructure. <span class="src">— THISDAYLIVE</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://statescoop.com/here-are-the-states-to-watch-for-cio-changes-in-2027/" target="_blank" rel="noopener">美國地方科技長迎換血潮：數位政府轉型面臨領導斷層考驗</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Here are the states to watch for CIO changes in 2027</div>
+            <img class="item-image" src="https://statescoop.com/wp-content/uploads/sites/6/2026/12/GettyImages-2300246334.jpg" alt="Here are the states to watch for CIO changes in 2027" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">隨著選舉輪替與退休潮席捲，美國多個州將在 2027 年更換資訊長（CIO）。在數位政府正大力推動公共資料雲端化、導入 AI 助理的關鍵時刻，換將往往意味著政策大轉彎或基建延宕。這提醒公部門管理者：數位轉型的根基不應繫於單一政治明星，而必須建立能抵抗人事震盪、維持連續性與透明度的制度架構。 <span class="src">— StateScoop</span></div>
+            <div class="item-sentence-en lang-en-only">StateScoop anticipates a sweeping wave of CIO departures across US state governments due to upcoming elections and retirements. Because digital government initiatives require long-term architectural continuity, these executive turnovers present major governance risks, stressing the need for resilient institutional frameworks that outlast shifting political leadership cycles. <span class="src">— StateScoop</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5lanEwNHFQZVNBU0IyN0xFeEtjMnByX3dkM0Zic2d4eEI3c1FIOFA0RDVYNmpvdmNnbG5QRmFkeEFfd29GZnZzNnFwNXh4cHVUWmh2OUVOcV9YMElWSl9NQ3pPdjZ6S0ZsTXpCcVg3Wnlzdk91?oc=5" target="_blank" rel="noopener">拒絕冰冷科技堆砌：嘉義用全齡共融定義真正有溫度的智慧城</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">2026智慧城市展 「家城×嘉義」勾勒全齡智慧宜居新藍圖 - 嘉義市政府全球資訊網</div>
+            <div class="item-sentence lang-zh-only">嘉義市在智慧城市展上端出的「家城×嘉義」策略，跳脫了過往地方政府愛炫耀的大螢幕戰情室與無人車噱頭，轉而深耕長照、兒少與全年齡的生活場景。智慧城市的靈魂從來不是高檔硬體，而是「誰被照顧到了」。中小城市不盲目抄襲科技巨頭的宏大敘事，而是聚焦解決真實生活痛點，這才是社會創新最踏實的樣貌。 <span class="src">— 嘉義市政府全球資訊網</span></div>
+            <div class="item-sentence-en lang-en-only">Chiayi City unveiled its &#x27;Home City&#x27; blueprint at the 2026 Smart City Expo, prioritizing intergenerational care and civic well-being over superficial technological showmanship. By designing data-informed services that directly assist elderly and youth populations, the initiative illustrates that genuine smart city innovation lies in social inclusion rather than expensive gadgetry. <span class="src">— 嘉義市政府全球資訊網</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE8yc0h0VHNBV3N5NjJJZUhWZUdKOG9fc1VfUVBTdnFsZVhwZ3ZtT3JXdWdOZXlySV9yMzh0MkVnaVdlUHpJNzFxaFJvLVUxbnlRb3BETDd2V3gxUmRjX2V1UXJrVnhrZXlkVDFheHc2Q3lFVXlEVWhWWQ?oc=5" target="_blank" rel="noopener">不斷訊的極限韌性：5G混搭衛星如何守護城市危機通訊命脈</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">討論牆 | 【智慧城市展】雙網合一「5G+衛星」成通訊王道！ 緊急狀況充分備援 - LINE TODAY</div>
+            <div class="item-sentence lang-zh-only">智慧城市展探討「5G結合衛星通訊」的雙網配置，道破了現代治理的底層焦慮：極端氣候與地緣政治威脅下，地表基地台可能在一瞬間化為烏有。把太空通訊拉進公共安全備援體系，意味著城市治理的思維正從「追求高效率」轉移至「防禦極限風險」。擁有不斷訊的備援底氣，才是智慧文明最硬核的生存保障。 <span class="src">— LINE TODAY</span></div>
+            <div class="item-sentence-en lang-en-only">Discussions at the Smart City Expo highlighted the convergence of 5G infrastructure and low-Earth-orbit satellites to ensure uninterrupted emergency communications. In an era vulnerable to climate disasters and geopolitical turbulence, this dual-network paradigm demonstrates that modern municipal governance must prioritize survival resilience over raw efficiency to protect civic life. <span class="src">— LINE TODAY</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-29 08:03:21 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
