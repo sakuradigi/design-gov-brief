@@ -17,6 +17,7 @@ import traceback
 import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse, urljoin
 
@@ -135,6 +136,11 @@ TARGET_DESIGN_ARTICLES = 5
 TARGET_GOV_ARTICLES = 5
 MAX_ARTICLE_AGE_DAYS = 7  # 只收最近 7 天的文章
 
+# 治理類排除純公關稿與內容農場來源
+GOV_SOURCE_BLACKLIST = [
+    'pr times', 'indexbox', 'dream news', '@press', 'valuepress', 'prwire',
+]
+
 
 # ──────────────────────────────────────────────
 # 1. RSS 爬取模組
@@ -219,6 +225,10 @@ def extract_article_from_item(item, source_name, category, region, cutoff_date):
     if real_source_el is not None and real_source_el.text:
         source_name = html.unescape(real_source_el.text.strip())
         
+    # 強制過濾治理類公關稿與內容農場來源
+    if category == 'gov' and any(b in source_name.lower() for b in GOV_SOURCE_BLACKLIST):
+        return None
+
     # 取得標題
     title_el = item.find('title')
     if title_el is None or not title_el.text:
@@ -308,6 +318,7 @@ def extract_article_from_item(item, source_name, category, region, cutoff_date):
         'description': description,
         'image_from_feed': image_from_media or image_from_desc,
         'og_image': None,  # 稍後由 fetch_og_image 填入
+        'body_excerpt': '',
         'verified': False,
     }
 
@@ -347,8 +358,41 @@ def parse_date(date_str):
 # 2. HTTP 驗證 & og:image 擷取模組
 # ──────────────────────────────────────────────
 
+def extract_body_excerpt(page_html, max_chars=1200):
+    """從文章 HTML 中萃取正文摘錄，提供給 LLM 更充實的分析上下文"""
+    if not page_html:
+        return ''
+
+    cleaned = re.sub(
+        r'<(script|style|noscript|nav|header|footer|aside|svg|form)\b[^>]*>.*?</\1>',
+        ' ',
+        page_html,
+        flags=re.DOTALL | re.IGNORECASE,
+    )
+
+    body_block = None
+    for tag in ('article', 'main'):
+        m = re.search(rf'<{tag}\b[^>]*>(.*?)</{tag}>', cleaned, flags=re.DOTALL | re.IGNORECASE)
+        if m and len(m.group(1)) > 200:
+            body_block = m.group(1)
+            break
+
+    target_html = body_block if body_block else cleaned
+    paragraphs = re.findall(r'<p\b[^>]*>(.*?)</p>', target_html, flags=re.DOTALL | re.IGNORECASE)
+    if paragraphs:
+        text = ' '.join(re.sub(r'<[^>]+>', ' ', p) for p in paragraphs)
+    else:
+        text = re.sub(r'<[^>]+>', ' ', target_html)
+
+    text = html.unescape(text)
+    text = re.sub(r'\s+', ' ', text).strip()
+    if len(text) > max_chars:
+        text = text[:max_chars - 3].rstrip() + '...'
+    return text
+
+
 def verify_and_enrich_article(article):
-    """驗證文章 URL 可達 + 擷取 og:image"""
+    """驗證文章 URL 可達 + 擷取 og:image 與正文摘錄"""
     url = article['url']
     print(f"  🔗 Verifying: {url[:80]}...")
 
@@ -389,6 +433,9 @@ def verify_and_enrich_article(article):
         article['og_image'] = og_url
         print(f"    🖼️  og:image found")
 
+    # 擷取正文摘錄
+    article['body_excerpt'] = extract_body_excerpt(page_html)
+
     # 嘗試取得真實頁面標題做比對
     title_match = re.search(r'<title[^>]*>([^<]+)</title>', page_html, re.IGNORECASE)
     if title_match:
@@ -404,40 +451,91 @@ def verify_and_enrich_article(article):
 # 3. 文章篩選與排序
 # ──────────────────────────────────────────────
 
-def get_previously_used_urls(days=3):
-    """從最近幾天的日報 HTML 中萃取已使用的 URL，避免跨日重複"""
+def is_junk_design_article(article):
+    """設計類垃圾/業配文章過濾器"""
+    bad_words = ['review', 'buying guide', 'deal', 'discount', 'headphones', 'earbuds', 'power station', 'laptop', 'hands-on', 'save', 'off', 'amazon prime']
+    text = (article['title'] + " " + article['url']).lower()
+    return any(bw in text for bw in bad_words)
+
+
+def get_previously_used_urls(recent_issues=5, exclude_date=None):
+    """從最近幾期日報 HTML 中萃取已使用的 URL，避免跨期重複（不綁定天數，適配隔日或任意出報頻率）"""
     used_urls = set()
     try:
-        tw_tz = timezone(timedelta(hours=8))
-        for d in range(1, days + 1):
-            date_str = (datetime.now(tw_tz) - timedelta(days=d)).strftime('%Y-%m-%d')
-            filepath = os.path.join(BRIEFS_DIR, f'morning_brief_{date_str}.html')
-            if os.path.exists(filepath):
-                with open(filepath, 'r', encoding='utf-8') as f:
-                    content = f.read()
-                    # 尋找 <div class="item-title"><a href="URL"...
-                    matches = re.findall(r'<div class="item-title">\s*<a href="([^"]+)"', content)
-                    used_urls.update(matches)
+        pattern = os.path.join(BRIEFS_DIR, 'morning_brief_*.html')
+        files = sorted(glob.glob(pattern), reverse=True)
+        if exclude_date:
+            exclude_name = f'morning_brief_{exclude_date}.html'
+            files = [f for f in files if os.path.basename(f) != exclude_name]
+
+        for filepath in files[:recent_issues]:
+            with open(filepath, 'r', encoding='utf-8') as f:
+                content = f.read()
+                matches = re.findall(r'<div class="item-title">\s*<a href="([^"]+)"', content)
+                used_urls.update(matches)
     except Exception as e:
         print(f"⚠ Error reading previous briefs for deduplication: {e}")
     return used_urls
 
 
-def select_articles(all_articles):
+def select_verification_candidates(all_articles, past_urls):
+    """先依時間與區域配額初篩候選文章，避免對 360+ 篇全部進行 HTTP 驗證"""
+    def sort_key(a):
+        return a['pub_date'] if a.get('pub_date') else '0000'
+
+    design_pool = [
+        a for a in all_articles
+        if a['category'] == 'design' and a['url'] not in past_urls and not is_junk_design_article(a)
+    ]
+    gov_pool = [
+        a for a in all_articles
+        if a['category'] == 'gov' and a['url'] not in past_urls
+    ]
+
+    design_jp = sorted([a for a in design_pool if a.get('region') == 'jp'], key=sort_key, reverse=True)[:15]
+    design_other = sorted([a for a in design_pool if a.get('region') != 'jp'], key=sort_key, reverse=True)[:20]
+
+    candidates = []
+    seen_urls = set()
+
+    def add_items(items):
+        for item in items:
+            if item['url'] not in seen_urls:
+                seen_urls.add(item['url'])
+                candidates.append(item)
+
+    add_items(design_jp)
+    add_items(design_other)
+
+    for region in ('tw', 'eu', 'us', 'jp', 'insight'):
+        bucket = sorted([a for a in gov_pool if a.get('region') == region], key=sort_key, reverse=True)[:10]
+        add_items(bucket)
+
+    return candidates
+
+
+def verify_articles_concurrently(articles, max_workers=10):
+    """使用執行緒池並發驗證候選文章"""
+    if not articles:
+        return
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        futures = [executor.submit(verify_and_enrich_article, a) for a in articles]
+        for future in as_completed(futures):
+            try:
+                future.result()
+            except Exception as e:
+                print(f"  ⚠ Verification worker error: {e}")
+
+
+def select_articles(all_articles, date_str=None):
     """從所有已驗證的文章中，選出最終要用的 5 設計 + 5 治理"""
-    # 取得過去幾天已經用過的 URL
-    past_urls = get_previously_used_urls(days=3)
+    # 取得最近幾期已經用過的 URL
+    past_urls = get_previously_used_urls(recent_issues=5, exclude_date=date_str)
 
     design = [a for a in all_articles if a['category'] == 'design' and a['verified'] and a['url'] not in past_urls]
     gov = [a for a in all_articles if a['category'] == 'gov' and a['verified'] and a['url'] not in past_urls]
 
-    # 1. 垃圾文章過濾器 (Anti-Junk Filter)
-    def is_junk(article):
-        bad_words = ['review', 'buying guide', 'deal', 'discount', 'headphones', 'earbuds', 'power station', 'laptop', 'hands-on', 'save', 'off', 'amazon prime']
-        text = (article['title'] + " " + article['url']).lower()
-        return any(bw in text for bw in bad_words)
-
-    design = [a for a in design if not is_junk(a)]
+    design = [a for a in design if not is_junk_design_article(a)]
 
     # 按日期排序（最新在前），無日期的放最後
     def sort_key(a):
@@ -494,7 +592,7 @@ def select_articles(all_articles):
 
     # 兜底保護機制：若經過跨日去重後文章不足，自動從所有已驗證文章中補足，確保版塊絕不空白
     if len(selected_design) < TARGET_DESIGN_ARTICLES:
-        all_design_verified = [a for a in all_articles if a['category'] == 'design' and a['verified'] and not is_junk(a)]
+        all_design_verified = [a for a in all_articles if a['category'] == 'design' and a['verified'] and not is_junk_design_article(a)]
         all_design_verified.sort(key=sort_key, reverse=True)
         for a in all_design_verified:
             if len(selected_design) >= TARGET_DESIGN_ARTICLES:
@@ -534,23 +632,24 @@ def dedupe_by_domain(articles, max_per_domain=2):
 # ──────────────────────────────────────────────
 
 def generate_summaries_with_gemini(design_articles, gov_articles, date_str):
-    """使用 Gemini API 產出白話摘要、每日大標題與快訊（支援 3.8 Flash 與優雅回退）"""
+    """使用 google-genai SDK 呼叫 Gemini Helium（支援 3.8 / 3.7 / 3.6 / 2.0 Flash 備援）產出摘要"""
     api_key = os.environ.get('GEMINI_API_KEY', '')
     if not api_key:
         print("⚠ GEMINI_API_KEY not set, using fallback (article descriptions only)")
         return generate_fallback_summaries(design_articles, gov_articles, date_str)
 
     try:
-        import google.generativeai as genai
-        genai.configure(api_key=api_key)
+        from google import genai
+        from google.genai import types
+        client = genai.Client(api_key=api_key)
     except ImportError:
-        print("⚠ google-generativeai not installed, using fallback")
+        print("⚠ google-genai not installed, using fallback")
         return generate_fallback_summaries(design_articles, gov_articles, date_str)
     except Exception as e:
         print(f"⚠ Gemini init error: {e}, using fallback")
         return generate_fallback_summaries(design_articles, gov_articles, date_str)
 
-    # 組建文章清單給 LLM
+    # 組建文章清單給 LLM（優先提供正文摘錄，讓洞見更有深度）
     articles_text = ""
     all_articles = design_articles + gov_articles
     for i, a in enumerate(all_articles, 1):
@@ -559,8 +658,11 @@ def generate_summaries_with_gemini(design_articles, gov_articles, date_str):
         articles_text += f"標題: {a['title']}\n"
         articles_text += f"來源: {a['source']}\n"
         articles_text += f"網址: {a['url']}\n"
-        if a['description']:
-            articles_text += f"原文摘要: {a['description'][:300]}\n"
+        body_excerpt = a.get('body_excerpt', '')
+        desc = a.get('description', '')
+        excerpt = body_excerpt[:1000] if len(body_excerpt) > len(desc) else desc[:500]
+        if excerpt:
+            articles_text += f"原文摘錄: {excerpt}\n"
 
     prompt = f"""你是一位懂設計、懂治理又超會聊天的「視覺美學與社會創新日報」總編輯。
 今天是 {date_str}。
@@ -598,21 +700,29 @@ def generate_summaries_with_gemini(design_articles, gov_articles, date_str):
 {articles_text}
 """
 
-    # 嘗試順序：Gemini 3.8 Flash -> Gemini 3.7 Flash -> Gemini 3.6 Flash -> Gemini 2.0 Flash
+    # 嘗試順序：Gemini Helium -> Gemini 3.8 Flash -> Gemini 3.7 Flash -> Gemini 3.6 Flash -> Gemini 2.0 Flash
     candidate_models = [
-        ('gemini-3.8-flash', 'Gemini 3.8 Flash'),
-        ('gemini-3.7-flash', 'Gemini 3.7 Flash'),
-        ('gemini-3.6-flash', 'Gemini 3.6 Flash'),
-        ('gemini-2.0-flash', 'Gemini 2.0 Flash'),
+        ('gemini-helium', 'Gemini Helium', 'LOW'),
+        ('gemini-3.8-flash', 'Gemini 3.8 Flash', None),
+        ('gemini-3.7-flash', 'Gemini 3.7 Flash', None),
+        ('gemini-3.6-flash', 'Gemini 3.6 Flash', None),
+        ('gemini-2.0-flash', 'Gemini 2.0 Flash', None),
     ]
 
-    for model_id, model_display_name in candidate_models:
+    for model_id, model_display_name, thinking_level in candidate_models:
         for attempt in range(3):
+            response_text = ""
             try:
                 print(f"🤖 Trying LLM model: {model_display_name} ({model_id}) [嘗試 {attempt + 1}/3]...")
-                model = genai.GenerativeModel(model_id)
-                response = model.generate_content(prompt)
-                response_text = response.text.strip()
+                config_kwargs = {'response_mime_type': 'application/json'}
+                if thinking_level:
+                    config_kwargs['thinking_config'] = types.ThinkingConfig(thinking_level=thinking_level)
+                response = client.models.generate_content(
+                    model=model_id,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(**config_kwargs),
+                )
+                response_text = (response.text or '').strip()
                 # 移除可能的 markdown code block
                 response_text = re.sub(r'^```(?:json)?\s*', '', response_text)
                 response_text = re.sub(r'\s*```$', '', response_text)
@@ -687,7 +797,7 @@ def generate_brief_html(design_articles, gov_articles, summaries, date_str):
 
     # 基本欄位替換
     now = datetime.now(timezone(timedelta(hours=8)))
-    model_name = summaries.get('_model_display_name', 'Gemini 3.8 Flash')
+    model_name = summaries.get('_model_display_name', 'Gemini Helium')
     replacements = {
         '{{DATE_STRING}}': date_str,
         '{{HEADLINE}}': html.escape(summaries.get('headline', f'每日設計與治理簡報 · {date_str}')),
@@ -885,8 +995,19 @@ def update_index_archive():
 # ──────────────────────────────────────────────
 
 def write_audit_log(design_articles, gov_articles, all_raw_articles, date_str, model_name=None):
-    """產出 audit JSON，記錄爬取與驗證結果"""
+    """產出精簡版 audit JSON，記錄來源統計與最終入選文章（避免儲存數百篇未入選原始資料造成倉庫膨脹）"""
     os.makedirs(AUDIT_DIR, exist_ok=True)
+    source_stats = {}
+    for a in all_raw_articles:
+        key = f"{a['category']}/{a.get('region') or 'none'}/{a['source']}"
+        if key not in source_stats:
+            source_stats[key] = {'raw': 0, 'verified': 0, 'og_image': 0}
+        source_stats[key]['raw'] += 1
+        if a['verified']:
+            source_stats[key]['verified'] += 1
+        if a.get('og_image'):
+            source_stats[key]['og_image'] += 1
+
     audit = {
         'date': date_str,
         'generated_at': datetime.now(timezone.utc).isoformat(),
@@ -896,19 +1017,20 @@ def write_audit_log(design_articles, gov_articles, all_raw_articles, date_str, m
         'total_failed': sum(1 for a in all_raw_articles if not a['verified']),
         'selected_design': len(design_articles),
         'selected_gov': len(gov_articles),
-        'articles': [
+        'source_stats': source_stats,
+        'selected_articles': [
             {
                 'title': a['title'],
                 'url': a['url'],
                 'source': a['source'],
                 'category': a['category'],
                 'region': a.get('region'),
-                'verified': a['verified'],
                 'has_og_image': bool(a.get('og_image')),
+                'has_body_excerpt': bool(a.get('body_excerpt')),
                 'pub_date': a.get('pub_date'),
             }
-            for a in all_raw_articles
-        ]
+            for a in (design_articles + gov_articles)
+        ],
     }
     audit_path = os.path.join(AUDIT_DIR, f'audit_{date_str}.json')
     with open(audit_path, 'w', encoding='utf-8') as f:
@@ -971,21 +1093,42 @@ def main():
 
     print(f"\n📊 Total raw articles from RSS: {len(all_articles)}")
 
-    # Step 2: HTTP 驗證 + og:image 擷取
+    # Step 2: 初篩候選文章並並發 HTTP 驗證 + og:image + 正文擷取
     print("\n" + "=" * 40)
-    print("STEP 2: HTTP 驗證 + og:image 擷取")
+    print("STEP 2: 候選初篩 + 並發 HTTP 驗證")
     print("=" * 40)
-    for article in all_articles:
-        verify_and_enrich_article(article)
+    past_urls = get_previously_used_urls(recent_issues=5, exclude_date=date_str)
+    candidates = select_verification_candidates(all_articles, past_urls)
+    print(f"🎯 Pre-selected {len(candidates)}/{len(all_articles)} candidates for verification")
+    verify_articles_concurrently(candidates, max_workers=10)
+
+    # 若初步驗證後某分類不足目標篇數，再並發補驗該分類剩餘文章
+    verified_design = [a for a in candidates if a['category'] == 'design' and a['verified']]
+    verified_gov = [a for a in candidates if a['category'] == 'gov' and a['verified']]
+    candidate_urls = {a['url'] for a in candidates}
+    fallback_pool = []
+    if len(verified_design) < TARGET_DESIGN_ARTICLES:
+        fallback_pool.extend([
+            a for a in all_articles
+            if a['category'] == 'design' and a['url'] not in candidate_urls and not is_junk_design_article(a)
+        ][:20])
+    if len(verified_gov) < TARGET_GOV_ARTICLES:
+        fallback_pool.extend([
+            a for a in all_articles
+            if a['category'] == 'gov' and a['url'] not in candidate_urls
+        ][:20])
+    if fallback_pool:
+        print(f"🔄 Verifying {len(fallback_pool)} fallback candidates...")
+        verify_articles_concurrently(fallback_pool, max_workers=10)
 
     verified_count = sum(1 for a in all_articles if a['verified'])
-    print(f"\n📊 Verified: {verified_count}/{len(all_articles)}")
+    print(f"\n📊 Verified: {verified_count}/{len(candidates) + len(fallback_pool)} checked (out of {len(all_articles)} raw)")
 
     # Step 3: 選出最終文章
     print("\n" + "=" * 40)
     print("STEP 3: 篩選最終文章")
     print("=" * 40)
-    design_articles, gov_articles = select_articles(all_articles)
+    design_articles, gov_articles = select_articles(all_articles, date_str=date_str)
 
     if len(design_articles) == 0 and len(gov_articles) == 0:
         print("❌ 篩選後無可用文章，程序終止")

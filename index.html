@@ -168,6 +168,70 @@ body {
   font-weight: 500;
 }
 
+.archive-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.archive-search {
+  flex: 1;
+  min-width: 220px;
+  padding: 9px 14px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.archive-search:focus,
+.archive-month:focus {
+  border-color: var(--accent-color);
+}
+
+.archive-month {
+  padding: 9px 14px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  outline: none;
+}
+
+.archive-count {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  margin-left: auto;
+}
+
+.load-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.btn-load-more {
+  padding: 10px 24px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-main);
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn-load-more:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
 @media (max-width: 768px) {
   .header-band { padding: 36px 20px 28px; }
   .main-content { padding: 32px 20px; }
@@ -198,6 +262,13 @@ body {
 <main class="main-content">
   <div class="inner">
     <div class="section-title">所有每日日報紀錄 · All Archives</div>
+    <div class="archive-controls">
+      <input type="search" id="archive-search" class="archive-search" placeholder="搜尋標題或日期關鍵字..." aria-label="搜尋日報">
+      <select id="archive-month" class="archive-month" aria-label="篩選月份">
+        <option value="">全部月份</option>
+      </select>
+      <span class="archive-count" id="archive-count"></span>
+    </div>
     <div class="brief-grid" id="brief-grid">
 <!-- BRIEF_CARDS_START -->
       <a href="briefs/morning_brief_2026-12-31.html" class="brief-card">
@@ -1453,6 +1524,9 @@ body {
       </a>
 <!-- BRIEF_CARDS_END -->
     </div>
+    <div class="load-more-wrap" id="load-more-wrap" style="display: none;">
+      <button class="btn-load-more" id="btn-load-more" type="button">顯示更多歷史日報</button>
+    </div>
   </div>
 </main>
 
@@ -1475,6 +1549,78 @@ function resetFontSize() {
 function applyFontSize(size) {
   document.documentElement.style.setProperty('--base-font-size', size + 'px');
 }
+
+(function initArchiveFilter() {
+  const PAGE_SIZE = 24;
+  let visibleLimit = PAGE_SIZE;
+
+  const grid = document.getElementById('brief-grid');
+  const searchInput = document.getElementById('archive-search');
+  const monthSelect = document.getElementById('archive-month');
+  const countLabel = document.getElementById('archive-count');
+  const loadMoreWrap = document.getElementById('load-more-wrap');
+  const loadMoreBtn = document.getElementById('btn-load-more');
+  if (!grid || !searchInput || !monthSelect) return;
+
+  const cards = Array.from(grid.querySelectorAll('.brief-card')).map((el) => {
+    const dateEl = el.querySelector('.card-date');
+    const titleEl = el.querySelector('.card-title');
+    const dateText = dateEl ? dateEl.textContent.trim() : '';
+    const titleText = titleEl ? titleEl.textContent.trim() : '';
+    return {
+      el,
+      date: dateText,
+      month: dateText.slice(0, 7),
+      searchText: (dateText + ' ' + titleText).toLowerCase(),
+    };
+  });
+
+  const months = Array.from(new Set(cards.map((c) => c.month).filter((m) => /^\d{4}-\d{2}$/.test(m)))).sort().reverse();
+  months.forEach((m) => {
+    const opt = document.createElement('option');
+    opt.value = m;
+    opt.textContent = m;
+    monthSelect.appendChild(opt);
+  });
+
+  function render() {
+    const query = searchInput.value.trim().toLowerCase();
+    const selectedMonth = monthSelect.value;
+    const isFiltering = Boolean(query || selectedMonth);
+
+    const matched = cards.filter((c) => {
+      if (selectedMonth && c.month !== selectedMonth) return false;
+      if (query && !c.searchText.includes(query)) return false;
+      return true;
+    });
+
+    cards.forEach((c) => { c.el.style.display = 'none'; });
+
+    const toShow = isFiltering ? matched : matched.slice(0, visibleLimit);
+    toShow.forEach((c) => { c.el.style.display = 'flex'; });
+
+    if (countLabel) {
+      countLabel.textContent = isFiltering
+        ? `找到 ${matched.length} 期（共 ${cards.length} 期）`
+        : `顯示 ${toShow.length} / ${cards.length} 期`;
+    }
+
+    if (loadMoreWrap) {
+      loadMoreWrap.style.display = (!isFiltering && matched.length > visibleLimit) ? 'flex' : 'none';
+    }
+  }
+
+  searchInput.addEventListener('input', render);
+  monthSelect.addEventListener('change', render);
+  if (loadMoreBtn) {
+    loadMoreBtn.addEventListener('click', () => {
+      visibleLimit += PAGE_SIZE;
+      render();
+    });
+  }
+
+  render();
+})();
 </script>
 
 </body>

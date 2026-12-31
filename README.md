@@ -2,7 +2,7 @@
 
 ![banner](assets/og_image.jpg)
 
-這是一個每日自動化整理「設計美學、UI/UX 趨勢」與「公共治理、社會創新、數位政府」的高品質開源日報系統。本專案結合了 RSS 自動爬蟲與 **Google Gemini 3.8 Flash** 大型語言模型（支援 3.7 / 3.6 Flash 備援），不僅僅是翻譯新聞，更能深度提煉出每一件時事背後的「趨勢意義與洞見」。
+這是一個每日自動化整理「設計美學、UI/UX 趨勢」與「公共治理、社會創新、數位政府」的高品質開源日報系統。本專案結合了 RSS 自動爬蟲與 **Google Gemini Helium** 大型語言模型（支援 3.8 / 3.7 / 3.6 Flash 階梯式備援），不僅僅是翻譯新聞，更能深度提煉出每一件時事背後的「趨勢意義與洞見」。
 
 文體設定為「懂設計與治理的好朋友，在晨間咖啡時間與讀者交流深度觀點」，讓冰冷的新聞轉化為溫暖而具啟發性的洞察。
 
@@ -30,8 +30,8 @@
 ## 🏗️ 運作架構 (Architecture)
 
 1. **GitHub Actions (`daily_brief.yml`)**：每日早上 8:00 (台北時間) 觸發，距上期滿 2 天才出報（隔日出；可用 repo Variable `INTERVAL_DAYS` 調整，手動 Run workflow 一律照跑）。
-2. **Python 爬蟲 (`generate_daily_brief.py`)**：拉取 RSS 進行過濾、配額與 HTTP 200 檢查，並擷取各文章的 `og:image` 縮圖。
-3. **LLM 洞見萃取**：透過 Gemini API 解析文章，產出大標題、快訊與各篇文章的深度中英雙語洞見。
+2. **Python 爬蟲 (`generate_daily_brief.py`)**：拉取 RSS 進行過濾、配額與並發 HTTP 200 檢查，並擷取各文章的 `og:image` 縮圖與正文摘錄。
+3. **LLM 洞見萃取**：透過新版 `google-genai` SDK 呼叫 Gemini Helium 解析文章，產出大標題、快訊與各篇文章的深度中英雙語洞見（支援 Structured JSON Output）。
 4. **HTML 渲染與靜態生成**：將結果套用美觀的版型，寫入 `briefs/` 並同步更新 `index.html` 首頁歸檔卡片。
 5. **部署至 GitHub Pages**：由 GitHub Actions 無縫完成發布。
 
@@ -42,10 +42,10 @@
 若您希望在本地測試或調整爬蟲與生成邏輯：
 
 ### 1. 安裝依賴
-專案主要使用 Python 內建函式庫（如 `xml.etree.ElementTree`、`urllib` 等），僅需安裝 `google-generativeai` 來串接 Gemini API。
+專案主要使用 Python 內建函式庫，僅需安裝 `requests` 與新版 `google-genai` SDK 來串接 Gemini API：
 
 ```bash
-pip install google-generativeai
+pip install requests google-genai
 ```
 
 ### 2. 設定環境變數
@@ -73,11 +73,7 @@ python generate_daily_brief.py --skip-gemini
 
 ## 📝 審計與除錯 (Auditing & Debugging)
 
-專案內建強大的審計機制，每次生成都會在 `audit/` 資料夾下產生 `audit_YYYY-MM-DD.json`。該檔案詳細記錄了：
-- 成功抓取的文章總數
-- HTTP 可訪問性驗證結果
-- 每一篇文章的區域標籤 (Region) 與來源 (Source)
-可幫助開發者快速釐清為何特定文章被選中或排除。
+專案內建輕量化審計機制，每次生成都會在 `audit/` 資料夾下產生 `audit_YYYY-MM-DD.json`，記錄各來源的抓取與驗證統計（`source_stats`）以及最終入選文章的詳細狀態（`selected_articles`），避免儲存數百篇未入選原始資料造成倉庫膨脹，同時方便快速除錯。
 
 ---
 
