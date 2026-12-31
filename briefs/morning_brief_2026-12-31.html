@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從工藝透明化到前沿AI監管：全球設計生態轉向與數位信任重構 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2026-12-31</div>
+    <div class="headline">從工藝透明化到前沿AI監管：全球設計生態轉向與數位信任重構</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">We do not merely experience our world through artifacts; artifacts actively constitute our subjectivity and social institutions.</div>
+      <div class="quote-text-zh lang-zh-only">我們不僅是透過人造物體驗世界；這些人造物更在深層形塑著我們的主體性與社會制度。</div>
+      <div class="quote-author">— Langdon Winner (政治學家與技術哲學家)</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">賓利開放歷史工廠參觀，宣告奢侈品定義已從排他所有權轉向透明製造體驗。</li>
+        <li class="flash-item">美國五州州長繞過聯邦自立AI監管框架，宣告前沿科技治理已進入地方突圍戰。</li>
+        <li class="flash-item">企業AI治理告別口頭約束，具備稽核實效的ISO標準成跨國產業鏈生存剛需。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/735628.html" target="_blank" rel="noopener">跳脫西方審美複製品：上海設計展揭示亞洲原創生態系的成熟與轉向</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Design Shanghai 2026──デザインの生態系を育てる、中国の現在地</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/01_Design_Shanghai_2026.jpg" alt="Design Shanghai 2026──デザインの生態系を育てる、中国の現在地" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">過去亞洲設計展往往被視為米蘭或巴黎的延伸展場，但現在局勢徹底翻轉。中國當代設計已不再滿足於複製歐美極簡或符號化的「新中式」，而是直接深耕本土強大的製造供應鏈與數位原生文化，長出帶有強烈在地自信的設計語彙。這代表全球美學權力正在去中心化，未來的設計潮流不再由單一西方體系說了算，理解亞洲本土生態的內生邏輯，將是品牌佈局全球的核心關鍵。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">Design Shanghai marks a structural shift where Chinese design transcends Western mimicry to cultivate an autonomous ecosystem grounded in local manufacturing and digital culture. This reflects a broader decentralization of global aesthetics, urging brands to recognize Asia as an originator of distinct design philosophies rather than just a massive consumer market. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/735443.html" target="_blank" rel="noopener">撕下神秘面紗：賓利開放骨董級工廠，將極致製程轉化為公眾信任資產</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">ベントレーが英国本社工場を一般公開。職人技と先端技術に触れるファクトリーツアー</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/Public-Factory-Tours-1.jpg" alt="ベントレーが英国本社工場を一般公開。職人技と先端技術に触れるファクトリーツアー" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">頂級豪車過往總靠神祕感與階級壁壘維持身價，但賓利首度將車主專屬的百年車廠巡禮開放給大眾，釋放了一個強烈訊號：在數位仿冒與量產飽和的時代，真實的人工手藝與製造現場才是最強的品牌護城河。把工藝流程變成公共沉浸體驗，不僅稀釋了傳統奢侈品的冰冷距離，更把工匠精神轉化為大眾皆可共鳴的文化資本，重塑了當代奢華的透明新標準。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">Bentley&#x27;s decision to open its Crewe factory to the general public redefines luxury branding. By transforming traditionally exclusive craftsmanship into a transparent, immersive experience, the brand turns authentic manufacturing heritage into public trust and cultural capital, demonstrating that openness now serves as the ultimate differentiator against generic mass production. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/maison-batard-brand-identity/" target="_blank" rel="noopener">當老派法菜遇上墨爾本街頭：用手感字體與幽默插畫打破高級餐飲的端莊包袱</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Brand Identity: Maison Bâtard by Studio Ongarato</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/maison-batard-hero.jpg" alt="Brand Identity: Maison Bâtard by Studio Ongarato" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">法式餐飲常給人繁文縟節、高不可攀的距離感，但墨爾本這間餐廳透過充滿手感溫度的手寫字體與略帶調侃意味的插圖，重新解構了這份傲慢。它告訴我們：品牌識別不該只是維持虛榮的儀式感，而該扮演破冰的社交媒介。在講求沉浸體驗的今天，視覺設計的最高境界，是讓客人在踏進空間前就卸下心防，把精緻飲食重新定位成一場輕鬆自在的人際同樂會。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Studio Ongarato&#x27;s identity for Maison Bâtard challenges the stiff formalities of traditional French dining through tactile typography and witty illustrations. The design shifts the narrative from elitist pretension to warm conviviality, showing how thoughtful visual identity can lower barriers and transform fine dining into an accessible, human-centric cultural encounter. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/thredy-tactile-oral-care-packaging-design-unfound/" target="_blank" rel="noopener">把牙線做成潮牌火柴盒：微小行為設計如何拯救被遺忘的日常健康習慣</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Thredy: Tactile Oral-Care Packaging Design by Unfound</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_unfound-takes-oral-brand-identity.jpg" alt="Thredy: Tactile Oral-Care Packaging Design by Unfound" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">牙醫喊破喉嚨要大家天天用牙線，但只有三成人做到，問題往往不在健康意識，而是傳統塑膠牙線盒醜到讓人只想藏進抽屜。Thredy 把牙線包裝做成火柴盒造型與鮮豔撞色，直接將它升級成能隨手放在茶几或口袋的時尚隨身物。這展示了設計介入公衛的絕佳範例：別再靠道德說教，透過提升物件的觸感與展示價值，改變生活習慣就能像隨手抽一張名片般自然。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Unfound Studio rethinks oral care by packaging dental flossers into vibrant, matchbox-style cases meant to be displayed rather than hidden. This project illustrates behavioral design at its best: instead of lecturing users about health, elevating the sensory and aesthetic appeal of everyday objects effortlessly bridges the intention-action gap in daily wellness. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/typography-superior-types-brutalist-grotesque-heaven/" target="_blank" rel="noopener">巨型幾何撞擊粗獷主義：字型 Heaven 如何在數碼螢幕上重拾物質實體感</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Typography: Superior Type’s Brutalist Grotesque Heaven</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_superior-type-s-heaven-sans-serif-built-brand-identity.jpg" alt="Typography: Superior Type’s Brutalist Grotesque Heaven" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">在當前無襯線字體千篇一律、過度追求中性與演算法友好的風潮下，Heaven 刻意反其道而行。它融合了冷硬的粗獷主義結構與誇張飽滿的圓弧輪廓，創造出一種具備雕塑量感與物理張力的視覺震撼。對視覺創作者來說，這提醒了我們：字體不只是承載訊息的隱形容器，它本身就是極具侵略性的建築式符號，能在扁平的螢幕世界中重新喚醒觀者的空間感官。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Superior Type&#x27;s Heaven typeface challenges the ubiquitous blandness of modern sans-serifs by fusing brutalist weight with exaggerated circular geometry. By treating typography as tactile architectural forms, the design restores physical tension and character to digital screens, demonstrating that letterforms can serve as potent emotive anchors in contemporary visual communication. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKanV5TlNrSGRPT2h3WVJQczU1Mko0WVRqaEtlSzFvV3JJYjJZcm5ORGI1MGRvcWVqMHdEMUdjX21rRkFmYklnVU5jRQ?oc=5" target="_blank" rel="noopener">單靠道德勸告已防不住提示詞攻擊：從被動防堵走向實戰級 AI 治理標準</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">恆逸＞一行Prompt就能幫駭客開門，AI治理別只靠提醒，ISO42001稽核能力先練起來 - iThome</div>
+            <div class="item-sentence lang-zh-only">駭客現在只要在對話框輸入一行精心設計的提示詞，就能穿透企業防線，這戳破了多數組織「只要宣導員工小心就好」的鴕鳥心態。AI 帶來的安全威脅具有生成性與不可預測性，傳統的靜態資安規範已完全失靈。導入具實操性的 ISO 42001 稽核體系，意味著企業必須把 AI 系統當作活體風險對象，從演算法底層建立即時監測與防禦機制，治理才不會淪為口號。 <span class="src">— iThome</span></div>
+            <div class="item-sentence-en lang-en-only">As simple prompt injections easily bypass corporate safeguards, relying on basic employee guidelines for AI security is futile. Adopting verifiable standards like ISO 42001 reflects a necessary pivot toward dynamic governance, where organizations must continuously audit and stress-test algorithmic architectures to survive volatile, AI-driven cybersecurity threats. <span class="src">— iThome</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTk0VWp1WXgzU2kxVFlVaFhHYmVYd3VkcUR4M2VZQklMZnowRGxFWGpleDl5dWxVU1daTVdYdnhOUWoyYU5ZTkdjZF9MM0VCWjBMY2J0aWFlemoteUZlczI0M090MkNHOEJaWXZueEFLY1E4QjZQQlR0Sy1lZXRnWmRaazJEY1BMZnhkOWw0R0lTNmNVU3hPeHhrN1Q0N0NX?oc=5" target="_blank" rel="noopener">十億級人口的數位底層建設：印度如何將公共治理重塑為普惠科技生態</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Prime Minister Narendra Modi highlights India’s Digital Governance Journey - News On AIR</div>
+            <div class="item-sentence lang-zh-only">印度近年的數位治理經驗，給了全球公共行政極大震撼。他們不是搞幾個漂亮的便民網站，而是從底層搭建起涵蓋數位身分、即時支付與開放資料的公共數位基磐，讓上億邊緣人口直接連上金融與醫療服務。這說明了當代國家競爭力的核心已轉向「數位基礎設施的普惠程度」，治理不再是官僚體系的由上而下管理，而是成為一個賦能全民經濟創新的開源平台。 <span class="src">— News On AIR</span></div>
+            <div class="item-sentence-en lang-en-only">India&#x27;s digital public infrastructure exemplifies how governance can transform from top-down bureaucracy into an empowering platform. By integrating identity, payments, and data exchange into an open stack, the country has onboarded millions into formal systems, showing that true governance innovation lies in building inclusive, population-scale digital ecosystems. <span class="src">— News On AIR</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3FBaTlpOU45ZmQ1bUdCWWFJVUlxSXl0alVTQm5KWEJoeFJPN0VZc28tUjlQa3d0SkNibFExZkF5UU5xd1ZHZWRwMTNnS0ZidnFBTkozS3I3dDEyR0IzRXFHR2xsejFMcGxEekJwNlNCV2FYdUVEVjJUY3JidkgyNmp0ZDFFSnM0V2x5ekR5cG55ZmZabjdCSkpWaw?oc=5" target="_blank" rel="noopener">借力 2027 峰會突破地緣框架：越南積極角逐新興市場 AI 數位貿易話語權</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">APEC 2027は、ベトナムにとってデジタル貿易とAIガバナンスを推進する機会となる。 - Vietnam.vn</div>
+            <div class="item-sentence lang-zh-only">面對美歐等科技強權主導的規則制定，東南亞新興經濟體正尋求集體突圍。越南將 2027 年 APEC 峰會定調為推動 AI 治理與數位貿易的舞台，反映出發展中國家不願淪為單純的數據代工廠或技術接受者。他們急需在跨境數據流動、算力分配與演算法倫理上爭取發言權，未來區域性聯盟在 AI 規則制定上的博弈，將深刻影響跨國企業的合規成本與戰略佈局。 <span class="src">— Vietnam.vn</span></div>
+            <div class="item-sentence-en lang-en-only">Vietnam&#x27;s focus on AI governance and digital trade for APEC 2027 highlights an emerging movement among developing nations to actively shape regional tech rules. By challenging Western-dominated frameworks, emerging economies are demanding equity in cross-border data flows and ethical standards, fundamentally shifting global corporate compliance strategies. <span class="src">— Vietnam.vn</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/" target="_blank" rel="noopener">中央裹足不前促成地方突圍：美國五州聯手建立前沿 AI 緊急熔斷與問責機制</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development</div>
+            <img class="item-image" src="https://statescoop.com/wp-content/uploads/sites/6/2020/02/alessandro-bianchi-_kdTyfnUFAc-unsplash-1.jpg" alt="‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">聯邦立法在科技巨頭遊說下陷入牛步，促使美國地方州長直接採取激進行動。這五個州聯手端出的框架，直接鎖定前沿模型的透明度揭露、研發者連帶責任乃至緊急切斷權，形同在地方層面築起防護網。這標誌著全球科技治理進入了「由下而上、逼宮中央」的新階段，也意味著科技巨頭往後必須面對更加破碎化且嚴苛的地方性法規考驗，合規門檻將成倍暴增。 <span class="src">— StateScoop</span></div>
+            <div class="item-sentence-en lang-en-only">Frustrated by federal inaction, five US governors have introduced a stringent regulatory framework targeting frontier AI, mandating safety disclosures, developer liability, and emergency shutdown mechanisms. This bottom-up intervention signals that tech companies will increasingly navigate a fragmented regulatory landscape, accelerating the urgency of ethical system design. <span class="src">— StateScoop</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE0yYllMeHlEM2h6ZzBKVjZDN0pSU0loYk16R2ZEel9TNlNrTG4yR0pGYVMxTEdiZWFvVWFLbHdWaVJlc0VnN0NUSFV0SGtsY2pjT2xwM01tX1h1UVhvc2FmR1BUb0tlMGRMNXdKT19YTHlUa3h1YkV3VnJFNNIBX0FVX3lxTFA0dG9fVXB6elhIZ25COGw3Tk5jZG1HY0ZUWEF0SEU2UDlISVJaeXZDNC13b2tfOXNubnhleHFSMWh4RFBvRHVqU0M1VjB0NEVid1QyYm9SdVVOcDU2MklF?oc=5" target="_blank" rel="noopener">從面板製造到演算法風控：傳統硬體巨頭培育內部稽核人才的求生戰略</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">群創深化 AI 治理布局 跨部門培育國際認證主導稽核人才 - 經濟日報</div>
+            <div class="item-sentence lang-zh-only">群創跨部門培育國際認證 AI 稽核人才的舉措，反映了高科技製造業的集體焦慮。在產線高度自動化與良率預測全靠演算法的今天，AI 出錯不再只是跳出錯誤訊息，而是會造成數以億計的實體損失與商業機密外洩。把治理能力內化到跨部門工程師身上，不再外包給諮詢顧問，證明了演算法風控已經與工安、環保標準同等重要，是製造業下一階段的核心生存技能。 <span class="src">— 經濟日報</span></div>
+            <div class="item-sentence-en lang-en-only">Innolux&#x27;s initiative to train certified internal AI auditors demonstrates that algorithm risk management has become as vital as industrial safety for advanced manufacturers. As automated production relies heavily on machine learning, building cross-functional governance expertise internally ensures immediate operational resilience against data leaks and model drift. <span class="src">— 經濟日報</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini 3.8 Flash</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2026-12-31 08:03:06 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>
