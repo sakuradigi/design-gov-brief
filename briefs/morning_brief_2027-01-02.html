@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>設計走向「透明化」與手作溫度，2027 AI 治理正式邁入「無聊卻關鍵」的稽核深水區 · 早晨簡報</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --base-font-size: 16px;
+  --bg-top: #F9F9F7;
+  --bg-bottom: #FCFCFB;
+  --text-main: #2E2C27;
+  --text-sub: #6B6A63;
+  --border-color: #E4E3DC;
+  --accent-color: #C6613F;
+}
+
+html { font-size: var(--base-font-size); }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: var(--bg-bottom);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.band { width: 100%; }
+.band-top { background: var(--bg-top); border-bottom: 1px solid #E1E1DF; }
+.band-bottom { background: var(--bg-bottom); }
+
+.inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 40px;
+}
+
+.band-top .inner { padding: 48px 40px 36px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-home {
+  font-size: 0.875rem;
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-home:hover { color: var(--accent-color); }
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.control-btn-group {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.btn-ctrl {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+.btn-ctrl:last-child { border-right: none; }
+.btn-ctrl:hover, .btn-ctrl.active {
+  background: #F0EFEA;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.day-date {
+  color: var(--text-sub);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+
+.headline {
+  font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.35;
+  color: var(--text-main);
+  max-width: 960px;
+  margin-bottom: 28px;
+}
+
+/* 每日格言區塊 */
+.quote-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+}
+
+.quote-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.quote-text-en {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.quote-text-zh {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  margin-bottom: 8px;
+}
+
+.quote-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+/* 「一句話快訊」區塊 */
+.flash-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 26px;
+  margin-bottom: 8px;
+}
+
+.flash-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flash-badge {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.flash-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flash-item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.flash-item:last-child { margin-bottom: 0; }
+
+.flash-item::before {
+  content: "⚡";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-size: 0.8125rem;
+}
+
+.section-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-main);
+}
+
+.list-block { margin-bottom: 48px; }
+.list-block:last-child { margin-bottom: 0; }
+
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.item:hover { border-color: #B4B3A8; }
+
+.item-num {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  font-variant-numeric: tabular-nums;
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.item-body { flex: 1; }
+
+.item-title {
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.item-title a, .item-sentence a, .item-sentence-en a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+}
+.item-title a:hover { color: var(--accent-color); }
+
+.item-image {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-top);
+}
+
+.item-sentence {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.item-sentence-en {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #7B7973;
+}
+
+.item-sentence .src, .item-sentence-en .src {
+  text-decoration: underline;
+  text-decoration-color: #B4B3A8;
+  text-underline-offset: 3px;
+  color: var(--text-sub);
+}
+
+.calm-line {
+  font-size: 0.9375rem;
+  color: var(--text-sub);
+  padding: 8px 0 0;
+}
+
+/* 頁尾中元資料與生成資訊欄位 (Timestamp & LLM Model) */
+.page-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-pill {
+  background: #F0EFEA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+body.lang-zh-mode .lang-en-only { display: none !important; }
+body.lang-en-mode .lang-zh-only { display: none !important; }
+
+@media (max-width: 768px) {
+  .headline { font-size: 1.625rem; }
+  .inner { padding: 32px 20px; }
+  .band-top .inner { padding: 32px 20px 24px; }
+  .toolbar { flex-direction: column; align-items: flex-start; }
+  .item { padding: 16px; }
+  .page-footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body class="lang-both-mode">
+
+<div class="band band-top">
+  <div class="inner">
+
+    <div class="toolbar">
+      <a href="../index.html" class="nav-home">← 返回日報歸檔總覽頁面</a>
+      <div class="controls-group">
+        <div class="control-btn-group">
+          <button class="btn-ctrl" onclick="changeFontSize(-1)" title="縮小字體">A-</button>
+          <button class="btn-ctrl" onclick="resetFontSize()" title="重置字體">標準</button>
+          <button class="btn-ctrl" onclick="changeFontSize(1)" title="放大字體">A+</button>
+        </div>
+        <div class="control-btn-group">
+          <button class="btn-ctrl active" id="btn-lang-both" onclick="setLanguage('both')">中英</button>
+          <button class="btn-ctrl" id="btn-lang-zh" onclick="setLanguage('zh')">繁中</button>
+          <button class="btn-ctrl" id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-date">2027-01-02</div>
+    <div class="headline">設計走向「透明化」與手作溫度，2027 AI 治理正式邁入「無聊卻關鍵」的稽核深水區</div>
+
+    <!-- 💡 每日格言 -->
+    <div class="quote-card">
+      <div class="quote-title">💡 每日格言 · Daily Insight</div>
+      <div class="quote-text-en lang-en-only">Good design is as little design as possible, but the best governance is the infrastructure you don&#x27;t even notice until it saves you.</div>
+      <div class="quote-text-zh lang-zh-only">好設計是盡可能減少設計的痕跡；而最好的治理，則是平時你察覺不到、關鍵時刻卻能接住你的基礎設施。</div>
+      <div class="quote-author">— Susan Leigh Star (社會學家，改編自其基礎設施研究視角)</div>
+    </div>
+
+    <!-- ⚡ 今日重點速覽（一句話快訊） -->
+    <div class="flash-card">
+      <div class="flash-header">
+        <span>⚡ 今日重點速覽 · Daily Flash Takeaways</span>
+        <span class="flash-badge">30秒速讀</span>
+      </div>
+      <ul class="flash-list">
+                <li class="flash-item">透明設計成為新顯學，從文具到加濕器都在打開黑盒子、建立信任。</li>
+        <li class="flash-item">健康 App 告別數據轟炸，學會「留白」與漸進揭露才是留住用戶的關鍵。</li>
+        <li class="flash-item">2027 年 AI 治理不談口號，各國企業與公部門迎來實質合規與稽核大考。</li>
+
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<div class="band band-bottom">
+  <div class="inner">
+    <div class="calm-line">以下為今日從全球設計與治理媒體 RSS 即時爬取、驗證並摘要的文章。</div>
+        <div class="list-block">
+      <div class="section-heading">🎨 設計趨勢、視覺美學與 UI/UX · Design, Aesthetics & UX</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.axismag.jp/posts/2026/12/736034.html" target="_blank" rel="noopener">從日傘影子到透明釘書機：AXIS 2026 年度話題設計的「看得見」哲學</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">2026年AXIS Webで反響を呼んだ記事10選</div>
+            <img class="item-image" src="https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/05/831f2c16dcb597b6c31f566e3604c007-scaled.jpg" alt="2026年AXIS Webで反響を呼んだ記事10選" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">AXIS Web 盤點了 2026 年最受歡迎的 10 篇報導，看似跨度很大，從會投射動物影子的兒童日傘、透明機身的無針釘書機，到改造古民家與 3D 掃描萬博大屋根，但背後其實藏著同一個脈絡：設計師正在把「原本隱藏的東西」攤開給你看。不管是機械運作原理、空間的歷史痕跡，還是被忽略的日常互動，透過「視覺化」與「重新賦予角色」，設計不再只是包裝漂亮的外殼，而是幫我們重新理解這個世界怎麼運作。這提醒了做產品的人，把複雜的邏輯變得透明好懂，往往比多加十個新功能更有魅力。 <span class="src">— AXIS Web</span></div>
+            <div class="item-sentence-en lang-en-only">AXIS Web&#x27;s top 10 articles of 2026 highlight diverse design innovations, from shadow-casting umbrellas and transparent staplers to adaptive reuse of historic buildings and 3D scans of the Osaka Expo ring. <span class="src">— AXIS Web</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://www.japandesign.ne.jp/column/souieba202612/" target="_blank" rel="noopener">12 家印刷廠聯手設計師做月曆：把冷門的「加工技術」變成一場大型派對</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">JDN編集部の「そういえば、」 | 編集部の「そういえば、」―12 Visions 1 Year</div>
+            <img class="item-image" src="https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/souieba2612.jpg" alt="JDN編集部の「そういえば、」 | 編集部の「そういえば、」―12 Visions 1 Year" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">當大家都在唱衰紙本印刷時，日本這群印刷廠跟設計師反其道而行，發起「12 Visions 1 Year」計畫，每月由一組廠家與設計師聯手做日曆，還把展示現場變成集章尋寶的互動派對。最讓人佩服的不是日曆有多美，而是他們改變了「B2B 技術展示」的邏輯。以前印刷廠只能拿著色卡拜訪客戶，現在直接把員工在廠內找數字的趣味過程、紙張加工的極限變成內容，讓觀眾主動去聊、去摸。這給所有傳統產業一個超棒的啟發：技術本身不無聊，端看你怎麼設計一個讓外行人也能玩進去的「對話介面」。 <span class="src">— JDN (Japan Design Net)</span></div>
+            <div class="item-sentence-en lang-en-only">The &#x27;12 Visions 1 Year&#x27; project pairs 12 Japanese printing companies with 12 designers to create a collaborative calendar, turning technical showcases into an interactive, conversation-driven exhibition. <span class="src">— JDN (Japan Design Net)</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/morus-muon-4-industrial-design-puts-water-display/" target="_blank" rel="noopener">把水位變成視覺主角：Morus Muon 4 如何用透明玻璃解決家電痛點？</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Morus Muon 4: Industrial Design That Puts Water on Display</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_this-glass-steam-humidifier-turns-its-water-jc-torres.jpg" alt="Morus Muon 4: Industrial Design That Puts Water on Display" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">我們都遇過想幫加濕器加水，卻得掀開蓋子或瞇眼看那個小到不行的塑膠視窗。Morus Muon 4 直接掀桌不玩了，它用三層隔熱玻璃把整個沸騰水箱包起來，配上底部環形燈，讓水位高低直接變成這台家電最美的視覺焦點。這其實就是工業設計裡最迷人的「功能即美學」：它沒有硬塞一塊螢幕告訴你剩 20% 的水，而是透過材質的物理特性，讓你一眼就知道狀態，同時還順便治癒了現代人的視覺焦慮。好的體驗設計，往往就是這樣少一點說教、多一點直覺。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Morus Muon 4 reimagines the steam humidifier with a three-layer insulated glass tank and ring light, transforming the water level into an intuitive visual centerpiece while simplifying refills. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/graphic-design-valeria-duques-embroidered-photographs/" target="_blank" rel="noopener">在風景照上「刺繡像素」：哥倫比亞攝影師的不完美實驗</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Graphic Design: Valeria Duque’s Embroidered Photographs</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_how-valeria-duque-embroiders-her-photographs-creative-boom.jpg" alt="Graphic Design: Valeria Duque’s Embroidered Photographs" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">拍了二十年商業攝影的 Valeria Duque，為了打破追求完美的職業病，跑去學了自己完全不擅長的刺繡，結果意外把十字繡當成「實體像素」縫進風景照裡。近看是一塊塊立體的線條色塊，退後一步畫面又重新拼湊起來。這種數位攝影與手工藝的撞擊之所以迷人，是因為我們現在正處於 AI 生成圖片氾濫到讓人麻木的時代，一切都太光滑、太無瑕了。反而這種帶著針孔張力、手作誤差與時間感的「慢設計」，更能狠狠抓住觀眾的眼球與情感共鳴。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Colombian photographer Valeria Duque stitches cross-stitch threads directly onto nature prints, using physical pixels to add tactile texture and embrace imperfection in her graphic art. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://abduzeedo.com/oura-app-intuitive-health-uiux-design-instrument/" target="_blank" rel="noopener">ŌURA App 改版啟示錄：當健康數據多到爆炸，UI 設計師怎麼幫你減壓？</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">ŌURA App: Intuitive Health UI/UX Design by Instrument</div>
+            <img class="item-image" src="https://cms.abduzeedo.com/sites/default/files/originals/hero_designing-more-intuitive-ura-app-www-instrument-com.jpg" alt="ŌURA App: Intuitive Health UI/UX Design by Instrument" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">穿戴式裝置越做越強，但副作用就是 App 開始「被自己的數據壓垮」，使用者打開螢幕只覺得一堆數字在尖叫，根本不知道自己今天該早睡還是該運動。設計團隊 Instrument 接手 ŌURA 改版後，聰明地運用了「漸進式揭露」和統一的語意色彩系統：第一眼只給你當下最需要知道的狀態，想挖細節再點進去。這其實點出了數位產品設計的一個大轉向——以前我們比誰給的資訊多，現在比誰更懂「幫大腦減負」。能讓人一眼看懂「所以我現在該怎麼辦」的介面，才是真正的好設計。 <span class="src">— Abduzeedo</span></div>
+            <div class="item-sentence-en lang-en-only">Design studio Instrument redesigned the ŌURA app using progressive disclosure, unified semantic colors, and tiered charts to turn overwhelming biometric data into clear, actionable health insights. <span class="src">— Abduzeedo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list-block">
+      <div class="section-heading">🏛️ 公共治理、社會創新與數位政府 · Governance, Civic Innovation & Digital Gov</div>
+      <div class="item-grid">
+        <div class="item">
+          <div class="item-num">01</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1QY0R0U1hUaTNMRkZFZjdrMkgzZlliRnlYaXZqcENPbm1nRjE2c1k0ZjlCYVRmZ3JPYmluUDdfWThsWjU4LTFLTnkxcVpBX1JXczZ6cHFFaExaOENBWE5JWTFkQ3V0VDFqQTR4OUZnallVTGVoeHN4d0RKaEFrUQ?oc=5" target="_blank" rel="noopener">倒數計時開始：歐盟 AI 法案 2027 死線逼近，企業不能再裝睡了</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">EU AI Act 2027 Deadline: What Firms Must Do by December 2 - FourWeekMBA</div>
+            <div class="item-sentence lang-zh-only">歐盟 AI 法案（EU AI Act）的關鍵合規期限落在 2027 年 12 月，這意味著過去兩年大家還在紙上談兵、寫寫道德宣言的日子正式結束。對企業來說，這不再只是法務部門的頭痛問題，而是直接牽動產品設計與商業模式的存亡戰。你用的模型合不合規？高風險應用有沒有足夠的透明度與人類監督機制？與其等死線到了才手忙腳亂打補丁，聰明的團隊早就開始把「合規」當成產品信任度的一部分來經營，因為在 AI 時代，能證明自己安全透明，本身就是最強的護城河。 <span class="src">— FourWeekMBA</span></div>
+            <div class="item-sentence-en lang-en-only">With the EU AI Act&#x27;s December 2027 deadline approaching, businesses must move beyond theoretical ethics and implement concrete compliance measures across their AI systems and workflows. <span class="src">— FourWeekMBA</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">02</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://statescoop.com/new-year-new-priorities-state-cios-share-their-resolutions-for-2027/" target="_blank" rel="noopener">美國各州技術長的新年願望：拜託，讓 2027 年的政府科技「無聊一點」</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">New year, new priorities: State CIOs share their resolutions for 2027</div>
+            <img class="item-image" src="https://statescoop.com/wp-content/uploads/sites/6/2026/12/GettyImages-2287805265.jpg" alt="New year, new priorities: State CIOs share their resolutions for 2027" loading="lazy" onerror="this.style.display='none'">
+            <div class="item-sentence lang-zh-only">經歷了 2026 年 AI 狂飆、資安威脅與政策大轉彎，一位美國州政府技術長（CIO）許下了最誠實的新年願望：希望今年的科技能「稍微無聊一點」。這句話真的說出所有第一線治理者的心聲！公共服務跟新創公司不一樣，市民不需要政府每天端出炫酷的新名詞，他們需要的是系統不要當機、資安別出包、數位服務穩定到你根本忘記它的存在。2027 年公部門的關鍵字不再是盲目追新，而是回頭把韌性、資安和基礎設施的馬步蹲穩。 <span class="src">— StateScoop</span></div>
+            <div class="item-sentence-en lang-en-only">Entering 2027, U.S. state CIOs are shifting focus from chasing hype to building resilient, secure, and reliable digital services, with one leader wishing for technology to be &#x27;a little more boring.&#x27; <span class="src">— StateScoop</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">03</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRkpFWDZQRmc0WHZ2LUs0TFNaNkpuUlFXbkwza1pFTVo3OHU0SHZDNkg1QWxHMzd5SUhzLXRBNTFiMHY0U1IxWmpOd1VpN1U0dmZnOHJBZUh0THpwMnN6MnhVUktIVURuT2ktS19UTXo1UTJRWTI0VENnemxRbjloZlVFQzdsR0JESlNNMlJTb0RSZnZIY0liZXgta1VxOEgyMXdXaEJZYWRDTW12a1JQZGktaXYzQ3p1Z19zcDR2MkFjM3YwcUVOMk5pa005Uk9WWUE0QlpEelY?oc=5" target="_blank" rel="noopener">菲律賓加速衝刺 AI 基建：東南亞的數位轉型正在從「補課」變「超車」</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Philippines advances AI infrastructure, digital governance and cybersecurity - ET CIO SEA</div>
+            <div class="item-sentence lang-zh-only">菲律賓近期同步推進 AI 基礎設施、數位治理與資安佈局，這其實是整個東南亞新興經濟體的縮影。這些國家往往沒有歐美那種沉重的舊系統包袱，反而能在政府服務數位化和 AI 應用上跑得更靈活。但真正考驗治理智慧的，是如何一邊衝刺算力與網路基建、一邊把資安防線拉起來，避免數位化反而變成詐騙或個資外洩的溫床。這提醒我們，數位治理的競賽已經不是少數科技強國的專利，誰能先把信任與基礎設施打包好，誰就能搶下區域經濟的關鍵話語權。 <span class="src">— ET CIO SEA</span></div>
+            <div class="item-sentence-en lang-en-only">The Philippines is accelerating investments in AI infrastructure, digital governance, and cybersecurity to modernize public services and strengthen its regional digital economy. <span class="src">— ET CIO SEA</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">04</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa2Y1VnFXbFFrd2RyNHVkZ2ZyczU2REJPREczdkgwaWItZVhEMmNJNTg0UlhWZW9ONHI3aHZsTUNLMUpneGdqSFBJbmpOUHhHYzNtUDRlRGpKbHhLNlR4VXFjNndMRzBpRmZSc2hFZGNMQ0M2Vmw3aGhxUlJhbUR5dERBT2lmQ2phRjl4U2g4QnRpdGsta0F6ZU90anlGZjVpaVJrbGFHQ3V3V1BZc2djSS1waWpybGJaeDBqS1VtZDA5ZGd5cW1aOXZVYXhIR1JjV0p0R2Jwd3g?oc=5" target="_blank" rel="noopener">把數位治理搬進印度農村：科技不只是高樓大廈裡的 AI，更是參與式規劃</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">Panchayati Raj Ministry expands digital governance, participatory planning and rural development initiatives in 2026 - DD News</div>
+            <div class="item-sentence lang-zh-only">談到數位治理，大家腦海裡常浮現智慧城市或無人機，但印度地方自治部門（Panchayati Raj Ministry）把重心放在擴大農村的數位治理與「參與式規劃」。這背後的洞見非常深刻：如果科技只服務都市白領，它只會擴大城鄉鴻溝；真正的社會創新，是讓資源最有限的鄉村社區，也能透過數位工具透明地參與公共預算分配與發展規劃。治理的本質從來不是「由上而下管理」，而是善用工具讓原本沒有聲音的人，也能坐上決策的餐桌。 <span class="src">— DD News</span></div>
+            <div class="item-sentence-en lang-en-only">India&#x27;s Panchayati Raj Ministry expanded digital governance and participatory planning initiatives in 2026 to boost transparency and empower rural communities in local development. <span class="src">— DD News</span></div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num">05</div>
+          <div class="item-body">
+            <div class="item-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQamtNNzh0d3VhTEZDamVJX2xOMk1NS3VRejk4YmtHSnFYUVY3NmVwR0prSEVaZHJjejdRckQ3bjNrLUhobU9KM1h1V05xQmk5ZWtFN2dzRGlNaC1SUnR0LTYxMFRCNXhCSldIdDlrczZtaHJVOXZVbS12RVBZMEtqeDdJVWgyWTVrNUZFdl9aQkx4Zw?oc=5" target="_blank" rel="noopener">2027 成為「AI 稽核元年」：光說自己很負責任已經沒人信了</a></div>
+            <div class="item-original-title" style="font-size: 0.85rem; color: #888; margin-bottom: 8px;">2027 Is the Year AI Governance Gets Audited: Four Predictions - VMblog</div>
+            <div class="item-sentence lang-zh-only">VMblog 的預測直指核心：2027 年將會是 AI 治理正式「被稽核」的一年。過去幾年，企業只要在官網放一頁漂漂亮亮的「負責任 AI 原則」就能交差；但現在監管機關、客戶甚至保險公司都要看實證——你的模型有沒有經過紅隊測試？決策邏輯能不能被第三方驗證？這代表 AI 治理正在從公關領域，全面轉移到財務與風控領域。就像當年企業不得不接受財報會計師查帳一樣，未來誰能拿出一份經得起考驗的 AI 稽核報告，誰才拿得到商業世界的入場券。 <span class="src">— VMblog</span></div>
+            <div class="item-sentence-en lang-en-only">Industry predictions indicate that 2027 will mark the shift from voluntary AI principles to formal auditing, forcing organizations to provide verifiable proof of AI safety and compliance. <span class="src">— VMblog</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 頁尾生成資訊欄位 (模型與時間戳記) -->
+    <footer class="page-footer">
+      <div class="meta-item">
+        <span>🤖 生成模型：</span>
+        <span class="meta-pill">RSS + Gemini Helium</span>
+      </div>
+      <div class="meta-item">
+        <span>⏱️ 生成時間戳記：</span>
+        <span class="meta-pill">2027-01-02 08:01:32 (UTC+8)</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+let currentFontSize = parseInt(localStorage.getItem('brief_font_size')) || 16;
+applyFontSize(currentFontSize);
+
+function changeFontSize(delta) {
+  currentFontSize = Math.min(Math.max(currentFontSize + delta * 2, 14), 26);
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function resetFontSize() {
+  currentFontSize = 16;
+  localStorage.setItem('brief_font_size', currentFontSize);
+  applyFontSize(currentFontSize);
+}
+
+function applyFontSize(size) {
+  document.documentElement.style.setProperty('--base-font-size', size + 'px');
+}
+
+let currentLang = localStorage.getItem('brief_lang') || 'both';
+setLanguage(currentLang);
+
+function setLanguage(mode) {
+  document.body.classList.remove('lang-both-mode', 'lang-zh-mode', 'lang-en-mode');
+  document.body.classList.add('lang-' + mode + '-mode');
+  
+  document.querySelectorAll('.controls-group .btn-ctrl').forEach(b => b.classList.remove('active'));
+  const activeBtn = document.getElementById('btn-lang-' + mode);
+  if (activeBtn) activeBtn.classList.add('active');
+  
+  localStorage.setItem('brief_lang', mode);
+}
+</script>
+
+</body>
+</html>

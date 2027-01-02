@@ -1,0 +1,949 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:01:32.573104+00:00",
+  "model_used": "Gemini Helium",
+  "total_raw_articles": 262,
+  "total_verified": 20,
+  "total_failed": 242,
+  "selected_design": 5,
+  "selected_gov": 5,
+  "source_stats": {
+    "design/none/UX Collective": {
+      "raw": 10,
+      "verified": 0,
+      "og_image": 0
+    },
+    "design/none/Abduzeedo": {
+      "raw": 50,
+      "verified": 3,
+      "og_image": 3
+    },
+    "design/none/Codrops": {
+      "raw": 3,
+      "verified": 0,
+      "og_image": 0
+    },
+    "design/none/Smashing Magazine": {
+      "raw": 2,
+      "verified": 1,
+      "og_image": 1
+    },
+    "design/jp/JDN (Japan Design Net)": {
+      "raw": 2,
+      "verified": 1,
+      "og_image": 1
+    },
+    "design/jp/AXIS Web": {
+      "raw": 5,
+      "verified": 2,
+      "og_image": 2
+    },
+    "gov/us/Tech Policy Press": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Dark Reading": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/ChannelE2E": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Tulsa World": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/www.hospitalnews.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Mediate.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/CDO Magazine": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/The Timberjay": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Queer Kentucky": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Automation.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/CISO Mag": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Healthcare IT News": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/azcentral.com and The Arizona Republic": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/VMblog": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Friedrich-Naumann-Stiftung": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/HackerNoon": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Medium": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Legal 500": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Hickory Daily Record": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Vietnam Investment Review - VIR": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/www.marketscreener.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/ET CIO SEA": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/IT Brief Australia": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Rediff.com": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/The Tribune": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Manila Standard": {
+      "raw": 3,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/巴士的報": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Global South Opportunities": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/朝日新聞": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/DD India": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Business Standard": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Magzter": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/India Today": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/The Annapurna Express": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/bfsi.economictimes.indiatimes.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Bilyonaryo Business": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/The Manila Times": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/THISDAYLIVE": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/CXO Digitalpulse": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Ahmedabad Mirror": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/NammaWard": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Mena FN": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/DD News": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/وكالة الانباء الاردنية": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Business News Nigeria": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/FlipItMoney": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/The Times of India": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/The Financial Express": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Elets Technomedia": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Hindustan Times": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Medical Buyer": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/The Business Times": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/ThePrint": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Daily Trust": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Nasscom": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/News Today": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/NST Online": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Μακεδονικό Πρακτορείο Ειδήσεων": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Vietnam.vn": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/INDToday": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/IT Voice Media": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/HERALD EXPRESS | Baguio City": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/The Week": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/TechTrendsKE": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/varindia": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Howl.Link": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/TOKENPOST": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/NewsBreak: Local News & Alerts": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/JournalArta": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Times Now": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/openPR.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Dosya Haber": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Dailyhunt": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/UrduPoint": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Daily Times": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/us/Urban Acres": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Legal 500": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Deloitte": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Dark Reading": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Global South Opportunities": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/ChannelE2E": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/CDO Magazine": {
+      "raw": 1,
+      "verified": 1,
+      "og_image": 1
+    },
+    "gov/eu/Friedrich-Naumann-Stiftung": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/IT Brief Australia": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/www.hospitalnews.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Tech Policy Press": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Security Boulevard": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/巴士的報": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/explainx.ai": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Mediate.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Medium": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/HackerNoon": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/VMblog": {
+      "raw": 2,
+      "verified": 1,
+      "og_image": 1
+    },
+    "gov/eu/Vietnam Investment Review - VIR": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Pasquale Pillitteri": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Automation.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/CISO Mag": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/THISDAYLIVE": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Tallahassee Democrat": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/www.marketscreener.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Business Standard": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/ET CIO SEA": {
+      "raw": 1,
+      "verified": 1,
+      "og_image": 1
+    },
+    "gov/eu/Rediff.com": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/bfsi.economictimes.indiatimes.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Mena FN": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Tulsa World": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Healthcare IT News": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/CXO Digitalpulse": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/DD India": {
+      "raw": 2,
+      "verified": 1,
+      "og_image": 1
+    },
+    "gov/eu/Startup Fortune": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Ahmedabad Mirror": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/DD News": {
+      "raw": 2,
+      "verified": 1,
+      "og_image": 1
+    },
+    "gov/eu/Business News Nigeria": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Knoxville News Sentinel": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/The Timberjay": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/朝日新聞": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/The Tribune": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/NammaWard": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Hindustan Times": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/وكالة الانباء الاردنية": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Daily Trust": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Bilyonaryo Business": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/The Times of India": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/The Financial Express": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/ThePrint": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Manila Standard": {
+      "raw": 3,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Μακεδονικό Πρακτορείο Ειδήσεων": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/FourWeekMBA": {
+      "raw": 1,
+      "verified": 1,
+      "og_image": 1
+    },
+    "gov/eu/The Annapurna Express": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Magzter": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/The Manila Times": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Medical Buyer": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/The Business Times": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Nasscom": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Queer Kentucky": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Elets Technomedia": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Vietnam.vn": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/IT Voice Media": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/The Week": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Hickory Daily Record": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/NST Online": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/FlipItMoney": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/India Today": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/INDToday": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/The Franklin News Post": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/HERALD EXPRESS | Baguio City": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/varindia": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/TechTrendsKE": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Howl.Link": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/TOKENPOST": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/JournalArta": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Dosya Haber": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Times Now": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/openPR.com": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/UrduPoint": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/NewsBreak: Local News & Alerts": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Dailyhunt": {
+      "raw": 2,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Urban Acres": {
+      "raw": 1,
+      "verified": 0,
+      "og_image": 0
+    },
+    "gov/eu/Daily Times": {
+      "raw": 1,
+      "verified": 1,
+      "og_image": 1
+    },
+    "gov/insight/GovTech": {
+      "raw": 1,
+      "verified": 1,
+      "og_image": 1
+    },
+    "gov/insight/StateScoop": {
+      "raw": 7,
+      "verified": 5,
+      "og_image": 3
+    }
+  },
+  "selected_articles": [
+    {
+      "title": "2026年AXIS Webで反響を呼んだ記事10選",
+      "url": "https://www.axismag.jp/posts/2026/12/736034.html",
+      "source": "AXIS Web",
+      "category": "design",
+      "region": "jp",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2026-12-31T13:22:04+00:00"
+    },
+    {
+      "title": "JDN編集部の「そういえば、」 | 編集部の「そういえば、」―12 Visions 1 Year",
+      "url": "https://www.japandesign.ne.jp/column/souieba202612/",
+      "source": "JDN (Japan Design Net)",
+      "category": "design",
+      "region": "jp",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2026-12-31T10:00:15+00:00"
+    },
+    {
+      "title": "Morus Muon 4: Industrial Design That Puts Water on Display",
+      "url": "https://abduzeedo.com/morus-muon-4-industrial-design-puts-water-display/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2027-01-01T22:01:12+00:00"
+    },
+    {
+      "title": "Graphic Design: Valeria Duque’s Embroidered Photographs",
+      "url": "https://abduzeedo.com/graphic-design-valeria-duques-embroidered-photographs/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2027-01-01T09:01:16+00:00"
+    },
+    {
+      "title": "ŌURA App: Intuitive Health UI/UX Design by Instrument",
+      "url": "https://abduzeedo.com/oura-app-intuitive-health-uiux-design-instrument/",
+      "source": "Abduzeedo",
+      "category": "design",
+      "region": "none",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2027-01-01T04:02:59+00:00"
+    },
+    {
+      "title": "EU AI Act 2027 Deadline: What Firms Must Do by December 2 - FourWeekMBA",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QY0R0U1hUaTNMRkZFZjdrMkgzZlliRnlYaXZqcENPbm1nRjE2c1k0ZjlCYVRmZ3JPYmluUDdfWThsWjU4LTFLTnkxcVpBX1JXczZ6cHFFaExaOENBWE5JWTFkQ3V0VDFqQTR4OUZnallVTGVoeHN4d0RKaEFrUQ?oc=5",
+      "source": "FourWeekMBA",
+      "category": "gov",
+      "region": "eu",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2027-01-01T21:46:22+00:00"
+    },
+    {
+      "title": "New year, new priorities: State CIOs share their resolutions for 2027",
+      "url": "https://statescoop.com/new-year-new-priorities-state-cios-share-their-resolutions-for-2027/",
+      "source": "StateScoop",
+      "category": "gov",
+      "region": "insight",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2026-12-31T16:12:48+00:00"
+    },
+    {
+      "title": "Philippines advances AI infrastructure, digital governance and cybersecurity - ET CIO SEA",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRkpFWDZQRmc0WHZ2LUs0TFNaNkpuUlFXbkwza1pFTVo3OHU0SHZDNkg1QWxHMzd5SUhzLXRBNTFiMHY0U1IxWmpOd1VpN1U0dmZnOHJBZUh0THpwMnN6MnhVUktIVURuT2ktS19UTXo1UTJRWTI0VENnemxRbjloZlVFQzdsR0JESlNNMlJTb0RSZnZIY0liZXgta1VxOEgyMXdXaEJZYWRDTW12a1JQZGktaXYzQ3p1Z19zcDR2MkFjM3YwcUVOMk5pa005Uk9WWUE0QlpEelY?oc=5",
+      "source": "ET CIO SEA",
+      "category": "gov",
+      "region": "eu",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2027-01-01T17:08:08+00:00"
+    },
+    {
+      "title": "Panchayati Raj Ministry expands digital governance, participatory planning and rural development initiatives in 2026 - DD News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa2Y1VnFXbFFrd2RyNHVkZ2ZyczU2REJPREczdkgwaWItZVhEMmNJNTg0UlhWZW9ONHI3aHZsTUNLMUpneGdqSFBJbmpOUHhHYzNtUDRlRGpKbHhLNlR4VXFjNndMRzBpRmZSc2hFZGNMQ0M2Vmw3aGhxUlJhbUR5dERBT2lmQ2phRjl4U2g4QnRpdGsta0F6ZU90anlGZjVpaVJrbGFHQ3V3V1BZc2djSS1waWpybGJaeDBqS1VtZDA5ZGd5cW1aOXZVYXhIR1JjV0p0R2Jwd3g?oc=5",
+      "source": "DD News",
+      "category": "gov",
+      "region": "eu",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2027-01-01T16:08:53+00:00"
+    },
+    {
+      "title": "2027 Is the Year AI Governance Gets Audited: Four Predictions - VMblog",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQamtNNzh0d3VhTEZDamVJX2xOMk1NS3VRejk4YmtHSnFYUVY3NmVwR0prSEVaZHJjejdRckQ3bjNrLUhobU9KM1h1V05xQmk5ZWtFN2dzRGlNaC1SUnR0LTYxMFRCNXhCSldIdDlrczZtaHJVOXZVbS12RVBZMEtqeDdJVWgyWTVrNUZFdl9aQkx4Zw?oc=5",
+      "source": "VMblog",
+      "category": "gov",
+      "region": "eu",
+      "has_og_image": true,
+      "has_body_excerpt": true,
+      "pub_date": "2027-01-01T14:48:31+00:00"
+    }
+  ]
+}
